@@ -1,0 +1,9 @@
+warehouse_id,warehouse_name,city,country,latitude,longitude,region,capacity_units,operating_cost_monthly_usd,opened_date
+WH-01,Chicago Hub,Chicago,US,41.88,-87.63,North America,2400,1200,2019-03-28
+WH-02,Dallas Hub,Dallas,US,32.78,-96.8,North America,2200,1300,2021-11-26
+WH-03,Rotterdam DC,Rotterdam,NL,51.92,4.48,Europe,2300,1200,2020-08-25
+WH-04,Frankfurt DC,Frankfurt,DE,50.11,8.68,Europe,2600,1500,2021-05-29
+WH-05,Singapore DC,Singapore,SG,1.35,103.82,Asia Pacific,1100,400,2018-12-23
+WH-06,Mumbai DC,Mumbai,IN,19.08,72.88,Asia Pacific,1400,600,2020-06-04
+WH-07,Sydney DC,Sydney,AU,-33.87,151.21,Asia Pacific,1900,1000,2018-10-04
+WH-08,Sao Paulo DC,Sao Paulo,BR,-23.55,-46.63,Latin America,2300,800,2020-02-21

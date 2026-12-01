@@ -1,0 +1,3 @@
+{ "name": "SmartChain", "dataColors": ["#00798C", "#EDAE49", "#D1495B", "#30638E", "#003D5B", "#8CB369", "#6D597A", "#F4A259"],
+  "background": "#FFFFFF", "foreground": "#1F2D3D", "tableAccent": "#00798C",
+  "textClasses": { "title": { "fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1F2D3D" }, "label": { "fontFace": "Segoe UI", "fontSize": 10, "color": "#555555" } } }

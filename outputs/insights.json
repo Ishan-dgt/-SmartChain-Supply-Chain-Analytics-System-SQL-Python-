@@ -1,0 +1,52 @@
+[
+ {
+  "q": "1. Which products frequently experience stockouts?",
+  "a": "A small group of SKUs drives most stockouts. The worst ten run at 18%-34% of orders hit by a shortage versus 2.7% for the rest of the catalogue. Worst three: Blender Basic (34%), Sneakers Plus (27%), Power Bank Pro (26%). Overall 8.5% of product-warehouse positions are at zero stock today.",
+  "action": "Raise safety stock and shorten replenishment cycles on these ten SKUs first; review whether their supplier lead times are being under-estimated in the ERP."
+ },
+ {
+  "q": "2. Which suppliers have the highest delivery delays?",
+  "a": "8 of 37 suppliers score 'At Risk' (<70/100). The three slowest are Falcon Manufacturing (Poland, 6.0 days late on average), Sunrise Partners (5.9 days) and Zenith Industries (5.6 days). These 8 suppliers receive 24% of PO value, and they also average a 6.2% defect rate versus 1.5% for the other suppliers.",
+  "action": "Put At-Risk suppliers on a corrective-action plan with a 90-day review, dual-source their top SKUs, and build their real (not promised) lead time into reorder points."
+ },
+ {
+  "q": "3. Which warehouses operate at maximum capacity?",
+  "a": "Chicago Hub, Dallas Hub, Singapore DC, Mumbai DC are above the 90% threshold. Chicago Hub, Dallas Hub, Mumbai DC are the ones that actually suffer: their delivery-delay rate is 27% versus 9% elsewhere, and order-to-ship averages 2.6 days versus 1.9-2.0 days at the other sites. The remaining critical site is only just over the line. Most spare capacity is at Sydney DC (64%) and Rotterdam DC (70%).",
+  "action": "Rebalance slow movers and overstock out of the congested hubs (the lowest-utilisation sites have headroom), and add dispatch shifts or overflow space in Chicago, Dallas and Mumbai before the Q4 peak."
+ },
+ {
+  "q": "4. What is the average order fulfilment time?",
+  "a": "2.2 days from order to ship and 8.2 days from order to delivery. Orders that hit a stockout wait 4.1 days to ship versus 2.1 for normal orders - almost double.",
+  "action": "Treat stockouts as a fulfilment-speed problem, not only a lost-sales problem; target order-to-ship under 2 days at every hub."
+ },
+ {
+  "q": "5. Which transportation methods are most expensive?",
+  "a": "Air is the most expensive at $393 per shipment ($7.36/kg), then Sea at $132 (cross-region, $2.05/kg), Road $61 and Rail $55. Air carries 22% of shipments but 63% of freight spend. Sea is far cheaper per kg than air on cross-region lanes but slowest (24 days) and least reliable (73% on time).",
+  "action": "Move non-urgent cross-region replenishment from air to sea and keep air for stockout recovery only."
+ },
+ {
+  "q": "6. Which products have the highest inventory turnover?",
+  "a": "Overall turnover is 6.2x a year. Highest by SKU: Ergonomic Chair Basic (243x), Smart Speaker Plus (151x), Snack Hamper Pro (66x). Caution: turns above ~20x here reflect almost no stock on hand, i.e. under-stocking, not excellence. Slowest: Puzzle 1000pc Basic (3.2x), Camping Tent Basic (2.9x), Face Serum Basic (2.5x).",
+  "action": "Use turnover together with stockout rate: high turns + high stockouts = raise stock; low turns + overstock = cut orders and liquidate."
+ },
+ {
+  "q": "7. How much money is lost to delayed deliveries and excess inventory?",
+  "a": "Delays: 946 late shipments carrying $1,753,292 of orders; at an assumed 4% penalty (credits, refunds, expedites) that is $70,132. Excess inventory: 2,766 units above max level worth $108,841 of tied-up capital, costing about $41,722 in carrying cost over the period. Biggest single leak is stockouts: $304,687 of revenue lost to short-shipped or cancelled orders.",
+  "action": "Prioritise stockout prevention (largest loss), then delay reduction. Penalty and carrying-cost rates are assumptions - replace with finance actuals."
+ },
+ {
+  "q": "8. What products should be reordered?",
+  "a": "The demand-driven reorder engine flags 303 product-warehouse lines for replenishment: 35 already stocked out (P1) and 33 with less than half a lead time of cover (P2). Recommended order volume is 21,061 units, about $925,451 at cost. Full list: outputs/reorder_recommendations.csv and the 'Reorder List' sheet.",
+  "action": "Raise P1/P2 purchase orders this week; stagger the P3 lines. Reorder point = avg daily demand x (promised + observed supplier delay) + 1.65 x demand volatility x sqrt(lead time)."
+ },
+ {
+  "q": "9. What is the predicted demand for the next three months?",
+  "a": "Forecast units: 2026-12: 10,067, 2027-01: 9,343, 2027-02: 8,408 (November actual: 10,600). Largest category is Home & Kitchen. Hold-out test on Sep-Nov 2026: total-demand error (MAPE) 9.6%, category-level average 25% versus 30% for a seasonal-naive baseline. Against current stock, 14,752 units (~$563,286 at cost) of the 3-month demand is not yet covered.",
+  "action": "Use the total and large-category forecasts for planning; treat small-category and SKU-level numbers as indicative. With only 23 months of history, retrain monthly and add promotions/price data to improve."
+ },
+ {
+  "q": "10. How can the company reduce overall supply chain costs?",
+  "a": "Six levers worth roughly $195,447 (~4.9% of total cost) on the stated assumptions: (1) fulfil more orders in-region - 10% of shipments cross regions today ($53,355); (2) shift 30% of cross-region air freight to sea ($43,016); (3) cut stockout lost sales by a third ($31,992 margin); (4) reduce delay penalties by 40% ($28,053); (5) redistribute/liquidate 60% of excess stock ($25,033); (6) fix At-Risk suppliers ($13,998).",
+  "action": "Sequence: stockout fix and warehouse rebalancing first (fast, low capital), supplier programme second, freight-mode changes third. Procurement is 71% of total cost, so a 1% price improvement through supplier consolidation is worth $28,334."
+ }
+]

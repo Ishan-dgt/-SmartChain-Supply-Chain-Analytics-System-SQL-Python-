@@ -1,0 +1,801 @@
+customer_id,customer_name,segment,city,country,region,latitude,longitude,signup_date
+CUS-0001,Customer 0001,Enterprise,Paris,FR,Europe,48.86,2.35,2022-04-10
+CUS-0002,Customer 0002,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-04-14
+CUS-0003,Customer 0003,Consumer,Dallas,US,North America,32.78,-96.8,2025-03-04
+CUS-0004,Customer 0004,Small Business,London,GB,Europe,51.51,-0.13,2024-12-20
+CUS-0005,Customer 0005,Small Business,Dallas,US,North America,32.78,-96.8,2025-05-20
+CUS-0006,Customer 0006,Small Business,Dallas,US,North America,32.78,-96.8,2024-01-01
+CUS-0007,Customer 0007,Consumer,Dallas,US,North America,32.78,-96.8,2023-09-19
+CUS-0008,Customer 0008,Consumer,New York,US,North America,40.71,-74.01,2023-10-17
+CUS-0009,Customer 0009,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2025-01-20
+CUS-0010,Customer 0010,Consumer,Paris,FR,Europe,48.86,2.35,2022-08-03
+CUS-0011,Customer 0011,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2025-03-24
+CUS-0012,Customer 0012,Enterprise,Milan,IT,Europe,45.46,9.19,2024-08-18
+CUS-0013,Customer 0013,Small Business,Milan,IT,Europe,45.46,9.19,2022-04-19
+CUS-0014,Customer 0014,Consumer,Berlin,DE,Europe,52.52,13.4,2023-03-07
+CUS-0015,Customer 0015,Enterprise,Dallas,US,North America,32.78,-96.8,2024-08-22
+CUS-0016,Customer 0016,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2023-02-18
+CUS-0017,Customer 0017,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2023-02-10
+CUS-0018,Customer 0018,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2024-05-20
+CUS-0019,Customer 0019,Consumer,London,GB,Europe,51.51,-0.13,2024-05-22
+CUS-0020,Customer 0020,Small Business,Chicago,US,North America,41.88,-87.63,2024-08-28
+CUS-0021,Customer 0021,Consumer,Buenos Aires,AR,Latin America,-34.6,-58.38,2024-08-13
+CUS-0022,Customer 0022,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-09-18
+CUS-0023,Customer 0023,Consumer,Dallas,US,North America,32.78,-96.8,2022-05-02
+CUS-0024,Customer 0024,Small Business,Berlin,DE,Europe,52.52,13.4,2023-09-10
+CUS-0025,Customer 0025,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2022-11-28
+CUS-0026,Customer 0026,Small Business,Kolkata,IN,Asia Pacific,22.57,88.36,2024-02-04
+CUS-0027,Customer 0027,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2023-10-24
+CUS-0028,Customer 0028,Enterprise,Mumbai,IN,Asia Pacific,19.08,72.88,2024-05-17
+CUS-0029,Customer 0029,Consumer,Toronto,CA,North America,43.65,-79.38,2023-11-20
+CUS-0030,Customer 0030,Small Business,Buenos Aires,AR,Latin America,-34.6,-58.38,2024-04-22
+CUS-0031,Customer 0031,Consumer,London,GB,Europe,51.51,-0.13,2022-04-11
+CUS-0032,Customer 0032,Enterprise,Singapore,SG,Asia Pacific,1.35,103.82,2023-11-06
+CUS-0033,Customer 0033,Consumer,Chicago,US,North America,41.88,-87.63,2023-11-22
+CUS-0034,Customer 0034,Consumer,Bogota,CO,Latin America,4.71,-74.07,2025-09-09
+CUS-0035,Customer 0035,Consumer,Dallas,US,North America,32.78,-96.8,2022-09-11
+CUS-0036,Customer 0036,Consumer,New York,US,North America,40.71,-74.01,2022-05-14
+CUS-0037,Customer 0037,Small Business,Madrid,ES,Europe,40.42,-3.7,2023-08-28
+CUS-0038,Customer 0038,Consumer,Dallas,US,North America,32.78,-96.8,2024-10-23
+CUS-0039,Customer 0039,Consumer,Chicago,US,North America,41.88,-87.63,2024-03-08
+CUS-0040,Customer 0040,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2025-08-10
+CUS-0041,Customer 0041,Consumer,Paris,FR,Europe,48.86,2.35,2024-05-27
+CUS-0042,Customer 0042,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2024-06-17
+CUS-0043,Customer 0043,Consumer,Chicago,US,North America,41.88,-87.63,2024-11-29
+CUS-0044,Customer 0044,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2025-06-22
+CUS-0045,Customer 0045,Small Business,London,GB,Europe,51.51,-0.13,2024-11-24
+CUS-0046,Customer 0046,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2025-10-30
+CUS-0047,Customer 0047,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-02-06
+CUS-0048,Customer 0048,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-01-04
+CUS-0049,Customer 0049,Enterprise,Bogota,CO,Latin America,4.71,-74.07,2025-10-22
+CUS-0050,Customer 0050,Small Business,London,GB,Europe,51.51,-0.13,2024-01-08
+CUS-0051,Customer 0051,Enterprise,Los Angeles,US,North America,34.05,-118.24,2025-04-18
+CUS-0052,Customer 0052,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-10-13
+CUS-0053,Customer 0053,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2025-03-11
+CUS-0054,Customer 0054,Enterprise,Toronto,CA,North America,43.65,-79.38,2023-09-08
+CUS-0055,Customer 0055,Enterprise,Paris,FR,Europe,48.86,2.35,2025-10-11
+CUS-0056,Customer 0056,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2025-01-22
+CUS-0057,Customer 0057,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2023-03-26
+CUS-0058,Customer 0058,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2024-02-25
+CUS-0059,Customer 0059,Consumer,Madrid,ES,Europe,40.42,-3.7,2024-06-10
+CUS-0060,Customer 0060,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2024-11-14
+CUS-0061,Customer 0061,Consumer,Dallas,US,North America,32.78,-96.8,2023-04-08
+CUS-0062,Customer 0062,Enterprise,Mexico City,MX,Latin America,19.43,-99.13,2022-09-22
+CUS-0063,Customer 0063,Consumer,Milan,IT,Europe,45.46,9.19,2023-09-17
+CUS-0064,Customer 0064,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2024-11-29
+CUS-0065,Customer 0065,Consumer,Berlin,DE,Europe,52.52,13.4,2022-01-30
+CUS-0066,Customer 0066,Small Business,London,GB,Europe,51.51,-0.13,2022-09-05
+CUS-0067,Customer 0067,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2023-01-21
+CUS-0068,Customer 0068,Consumer,London,GB,Europe,51.51,-0.13,2022-03-18
+CUS-0069,Customer 0069,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2022-01-31
+CUS-0070,Customer 0070,Small Business,London,GB,Europe,51.51,-0.13,2022-08-06
+CUS-0071,Customer 0071,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2023-09-15
+CUS-0072,Customer 0072,Small Business,Paris,FR,Europe,48.86,2.35,2022-04-11
+CUS-0073,Customer 0073,Consumer,Madrid,ES,Europe,40.42,-3.7,2025-06-04
+CUS-0074,Customer 0074,Enterprise,Madrid,ES,Europe,40.42,-3.7,2022-09-08
+CUS-0075,Customer 0075,Consumer,Chicago,US,North America,41.88,-87.63,2024-02-09
+CUS-0076,Customer 0076,Small Business,Toronto,CA,North America,43.65,-79.38,2022-10-11
+CUS-0077,Customer 0077,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2024-10-11
+CUS-0078,Customer 0078,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2025-08-27
+CUS-0079,Customer 0079,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2023-02-25
+CUS-0080,Customer 0080,Consumer,Los Angeles,US,North America,34.05,-118.24,2023-05-19
+CUS-0081,Customer 0081,Consumer,Amsterdam,NL,Europe,52.37,4.9,2022-03-06
+CUS-0082,Customer 0082,Consumer,Dallas,US,North America,32.78,-96.8,2024-09-22
+CUS-0083,Customer 0083,Small Business,Bengaluru,IN,Asia Pacific,12.97,77.59,2023-09-07
+CUS-0084,Customer 0084,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2024-05-04
+CUS-0085,Customer 0085,Small Business,Dallas,US,North America,32.78,-96.8,2025-02-08
+CUS-0086,Customer 0086,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2022-05-24
+CUS-0087,Customer 0087,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-04-24
+CUS-0088,Customer 0088,Consumer,New York,US,North America,40.71,-74.01,2022-03-01
+CUS-0089,Customer 0089,Consumer,Dallas,US,North America,32.78,-96.8,2023-09-29
+CUS-0090,Customer 0090,Small Business,New York,US,North America,40.71,-74.01,2022-09-05
+CUS-0091,Customer 0091,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2025-07-19
+CUS-0092,Customer 0092,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2025-07-25
+CUS-0093,Customer 0093,Enterprise,Chicago,US,North America,41.88,-87.63,2025-07-18
+CUS-0094,Customer 0094,Small Business,Madrid,ES,Europe,40.42,-3.7,2022-01-17
+CUS-0095,Customer 0095,Enterprise,Tokyo,JP,Asia Pacific,35.68,139.69,2025-09-20
+CUS-0096,Customer 0096,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2025-09-20
+CUS-0097,Customer 0097,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2022-04-20
+CUS-0098,Customer 0098,Small Business,New York,US,North America,40.71,-74.01,2024-05-09
+CUS-0099,Customer 0099,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2023-08-08
+CUS-0100,Customer 0100,Small Business,Madrid,ES,Europe,40.42,-3.7,2022-08-04
+CUS-0101,Customer 0101,Small Business,Buenos Aires,AR,Latin America,-34.6,-58.38,2022-04-16
+CUS-0102,Customer 0102,Consumer,Berlin,DE,Europe,52.52,13.4,2025-04-03
+CUS-0103,Customer 0103,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2023-12-15
+CUS-0104,Customer 0104,Small Business,Toronto,CA,North America,43.65,-79.38,2025-09-19
+CUS-0105,Customer 0105,Consumer,London,GB,Europe,51.51,-0.13,2023-06-01
+CUS-0106,Customer 0106,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-11-04
+CUS-0107,Customer 0107,Small Business,Singapore,SG,Asia Pacific,1.35,103.82,2025-08-12
+CUS-0108,Customer 0108,Enterprise,London,GB,Europe,51.51,-0.13,2022-10-29
+CUS-0109,Customer 0109,Enterprise,Buenos Aires,AR,Latin America,-34.6,-58.38,2023-06-14
+CUS-0110,Customer 0110,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2022-12-05
+CUS-0111,Customer 0111,Consumer,Paris,FR,Europe,48.86,2.35,2025-07-21
+CUS-0112,Customer 0112,Enterprise,London,GB,Europe,51.51,-0.13,2024-08-28
+CUS-0113,Customer 0113,Consumer,Madrid,ES,Europe,40.42,-3.7,2022-07-30
+CUS-0114,Customer 0114,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2024-08-01
+CUS-0115,Customer 0115,Consumer,Berlin,DE,Europe,52.52,13.4,2022-04-10
+CUS-0116,Customer 0116,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-11-21
+CUS-0117,Customer 0117,Small Business,Kolkata,IN,Asia Pacific,22.57,88.36,2023-04-15
+CUS-0118,Customer 0118,Small Business,Buenos Aires,AR,Latin America,-34.6,-58.38,2023-12-30
+CUS-0119,Customer 0119,Enterprise,Mumbai,IN,Asia Pacific,19.08,72.88,2023-09-17
+CUS-0120,Customer 0120,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2024-06-30
+CUS-0121,Customer 0121,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2025-05-24
+CUS-0122,Customer 0122,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2022-07-18
+CUS-0123,Customer 0123,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2024-08-20
+CUS-0124,Customer 0124,Consumer,Madrid,ES,Europe,40.42,-3.7,2023-02-06
+CUS-0125,Customer 0125,Consumer,Berlin,DE,Europe,52.52,13.4,2023-09-10
+CUS-0126,Customer 0126,Consumer,Dallas,US,North America,32.78,-96.8,2024-01-01
+CUS-0127,Customer 0127,Small Business,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-02-14
+CUS-0128,Customer 0128,Small Business,Chicago,US,North America,41.88,-87.63,2023-06-08
+CUS-0129,Customer 0129,Consumer,Los Angeles,US,North America,34.05,-118.24,2022-06-02
+CUS-0130,Customer 0130,Consumer,Paris,FR,Europe,48.86,2.35,2022-12-14
+CUS-0131,Customer 0131,Small Business,Berlin,DE,Europe,52.52,13.4,2023-07-06
+CUS-0132,Customer 0132,Consumer,New York,US,North America,40.71,-74.01,2023-06-13
+CUS-0133,Customer 0133,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2024-04-10
+CUS-0134,Customer 0134,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2023-12-23
+CUS-0135,Customer 0135,Consumer,Toronto,CA,North America,43.65,-79.38,2023-08-13
+CUS-0136,Customer 0136,Enterprise,New York,US,North America,40.71,-74.01,2024-12-31
+CUS-0137,Customer 0137,Small Business,Berlin,DE,Europe,52.52,13.4,2022-02-01
+CUS-0138,Customer 0138,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2024-12-05
+CUS-0139,Customer 0139,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2025-01-07
+CUS-0140,Customer 0140,Enterprise,Chicago,US,North America,41.88,-87.63,2025-07-24
+CUS-0141,Customer 0141,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2022-03-01
+CUS-0142,Customer 0142,Consumer,Toronto,CA,North America,43.65,-79.38,2024-02-05
+CUS-0143,Customer 0143,Enterprise,Amsterdam,NL,Europe,52.37,4.9,2023-04-16
+CUS-0144,Customer 0144,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-01-23
+CUS-0145,Customer 0145,Consumer,New York,US,North America,40.71,-74.01,2025-03-25
+CUS-0146,Customer 0146,Enterprise,New York,US,North America,40.71,-74.01,2023-11-03
+CUS-0147,Customer 0147,Consumer,Berlin,DE,Europe,52.52,13.4,2023-10-27
+CUS-0148,Customer 0148,Enterprise,Delhi,IN,Asia Pacific,28.61,77.21,2022-03-14
+CUS-0149,Customer 0149,Consumer,Bogota,CO,Latin America,4.71,-74.07,2023-01-08
+CUS-0150,Customer 0150,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-05-07
+CUS-0151,Customer 0151,Consumer,New York,US,North America,40.71,-74.01,2025-07-26
+CUS-0152,Customer 0152,Consumer,Toronto,CA,North America,43.65,-79.38,2025-09-21
+CUS-0153,Customer 0153,Enterprise,Sydney,AU,Asia Pacific,-33.87,151.21,2023-12-08
+CUS-0154,Customer 0154,Consumer,New York,US,North America,40.71,-74.01,2023-09-20
+CUS-0155,Customer 0155,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2025-04-12
+CUS-0156,Customer 0156,Enterprise,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-01-14
+CUS-0157,Customer 0157,Consumer,Chicago,US,North America,41.88,-87.63,2022-09-19
+CUS-0158,Customer 0158,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2022-02-13
+CUS-0159,Customer 0159,Small Business,Dallas,US,North America,32.78,-96.8,2022-10-08
+CUS-0160,Customer 0160,Small Business,Paris,FR,Europe,48.86,2.35,2022-09-11
+CUS-0161,Customer 0161,Consumer,Paris,FR,Europe,48.86,2.35,2023-01-04
+CUS-0162,Customer 0162,Small Business,Paris,FR,Europe,48.86,2.35,2023-05-04
+CUS-0163,Customer 0163,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2023-10-16
+CUS-0164,Customer 0164,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2025-04-08
+CUS-0165,Customer 0165,Enterprise,Mexico City,MX,Latin America,19.43,-99.13,2022-10-27
+CUS-0166,Customer 0166,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2023-04-25
+CUS-0167,Customer 0167,Consumer,Madrid,ES,Europe,40.42,-3.7,2023-11-24
+CUS-0168,Customer 0168,Small Business,Toronto,CA,North America,43.65,-79.38,2022-11-30
+CUS-0169,Customer 0169,Small Business,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-07-03
+CUS-0170,Customer 0170,Small Business,Bogota,CO,Latin America,4.71,-74.07,2025-08-04
+CUS-0171,Customer 0171,Small Business,New York,US,North America,40.71,-74.01,2024-09-21
+CUS-0172,Customer 0172,Consumer,Amsterdam,NL,Europe,52.37,4.9,2025-10-21
+CUS-0173,Customer 0173,Consumer,Madrid,ES,Europe,40.42,-3.7,2022-08-16
+CUS-0174,Customer 0174,Consumer,Toronto,CA,North America,43.65,-79.38,2024-01-17
+CUS-0175,Customer 0175,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2024-05-08
+CUS-0176,Customer 0176,Consumer,London,GB,Europe,51.51,-0.13,2025-07-22
+CUS-0177,Customer 0177,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2022-02-25
+CUS-0178,Customer 0178,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2022-12-03
+CUS-0179,Customer 0179,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2022-02-15
+CUS-0180,Customer 0180,Consumer,Berlin,DE,Europe,52.52,13.4,2022-09-28
+CUS-0181,Customer 0181,Consumer,Paris,FR,Europe,48.86,2.35,2023-06-24
+CUS-0182,Customer 0182,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2023-04-05
+CUS-0183,Customer 0183,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2022-02-05
+CUS-0184,Customer 0184,Enterprise,Berlin,DE,Europe,52.52,13.4,2024-11-25
+CUS-0185,Customer 0185,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2025-07-23
+CUS-0186,Customer 0186,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-01-15
+CUS-0187,Customer 0187,Small Business,Mumbai,IN,Asia Pacific,19.08,72.88,2024-12-19
+CUS-0188,Customer 0188,Enterprise,Los Angeles,US,North America,34.05,-118.24,2025-03-27
+CUS-0189,Customer 0189,Small Business,New York,US,North America,40.71,-74.01,2023-09-01
+CUS-0190,Customer 0190,Consumer,Amsterdam,NL,Europe,52.37,4.9,2025-02-02
+CUS-0191,Customer 0191,Consumer,New York,US,North America,40.71,-74.01,2025-07-24
+CUS-0192,Customer 0192,Small Business,Toronto,CA,North America,43.65,-79.38,2025-10-23
+CUS-0193,Customer 0193,Small Business,New York,US,North America,40.71,-74.01,2022-05-11
+CUS-0194,Customer 0194,Small Business,London,GB,Europe,51.51,-0.13,2022-02-17
+CUS-0195,Customer 0195,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2025-01-23
+CUS-0196,Customer 0196,Consumer,Dallas,US,North America,32.78,-96.8,2025-04-14
+CUS-0197,Customer 0197,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2023-01-22
+CUS-0198,Customer 0198,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2022-03-01
+CUS-0199,Customer 0199,Consumer,Dallas,US,North America,32.78,-96.8,2023-01-07
+CUS-0200,Customer 0200,Enterprise,Toronto,CA,North America,43.65,-79.38,2023-08-19
+CUS-0201,Customer 0201,Enterprise,Delhi,IN,Asia Pacific,28.61,77.21,2023-01-14
+CUS-0202,Customer 0202,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2023-08-20
+CUS-0203,Customer 0203,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-12-05
+CUS-0204,Customer 0204,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2022-12-27
+CUS-0205,Customer 0205,Consumer,New York,US,North America,40.71,-74.01,2022-08-01
+CUS-0206,Customer 0206,Consumer,Madrid,ES,Europe,40.42,-3.7,2024-03-03
+CUS-0207,Customer 0207,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2025-02-27
+CUS-0208,Customer 0208,Small Business,Los Angeles,US,North America,34.05,-118.24,2025-09-19
+CUS-0209,Customer 0209,Small Business,Kolkata,IN,Asia Pacific,22.57,88.36,2025-09-16
+CUS-0210,Customer 0210,Consumer,London,GB,Europe,51.51,-0.13,2022-07-18
+CUS-0211,Customer 0211,Small Business,Kolkata,IN,Asia Pacific,22.57,88.36,2022-08-26
+CUS-0212,Customer 0212,Consumer,Berlin,DE,Europe,52.52,13.4,2024-03-28
+CUS-0213,Customer 0213,Consumer,London,GB,Europe,51.51,-0.13,2025-07-25
+CUS-0214,Customer 0214,Small Business,Chicago,US,North America,41.88,-87.63,2024-02-29
+CUS-0215,Customer 0215,Consumer,Chicago,US,North America,41.88,-87.63,2022-03-24
+CUS-0216,Customer 0216,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2025-02-16
+CUS-0217,Customer 0217,Consumer,Dallas,US,North America,32.78,-96.8,2023-12-19
+CUS-0218,Customer 0218,Consumer,New York,US,North America,40.71,-74.01,2024-07-17
+CUS-0219,Customer 0219,Enterprise,Chicago,US,North America,41.88,-87.63,2025-08-04
+CUS-0220,Customer 0220,Consumer,Chicago,US,North America,41.88,-87.63,2022-09-18
+CUS-0221,Customer 0221,Small Business,Mumbai,IN,Asia Pacific,19.08,72.88,2024-04-02
+CUS-0222,Customer 0222,Consumer,Paris,FR,Europe,48.86,2.35,2023-09-12
+CUS-0223,Customer 0223,Enterprise,Buenos Aires,AR,Latin America,-34.6,-58.38,2022-05-26
+CUS-0224,Customer 0224,Enterprise,Los Angeles,US,North America,34.05,-118.24,2023-09-30
+CUS-0225,Customer 0225,Enterprise,Delhi,IN,Asia Pacific,28.61,77.21,2023-11-07
+CUS-0226,Customer 0226,Consumer,Milan,IT,Europe,45.46,9.19,2022-05-03
+CUS-0227,Customer 0227,Enterprise,Madrid,ES,Europe,40.42,-3.7,2025-07-25
+CUS-0228,Customer 0228,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2023-03-17
+CUS-0229,Customer 0229,Consumer,Buenos Aires,AR,Latin America,-34.6,-58.38,2023-09-26
+CUS-0230,Customer 0230,Enterprise,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-09-24
+CUS-0231,Customer 0231,Small Business,Toronto,CA,North America,43.65,-79.38,2022-12-21
+CUS-0232,Customer 0232,Consumer,Los Angeles,US,North America,34.05,-118.24,2022-04-05
+CUS-0233,Customer 0233,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2024-07-04
+CUS-0234,Customer 0234,Consumer,Dallas,US,North America,32.78,-96.8,2024-07-06
+CUS-0235,Customer 0235,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2025-08-22
+CUS-0236,Customer 0236,Consumer,Paris,FR,Europe,48.86,2.35,2025-05-11
+CUS-0237,Customer 0237,Consumer,Milan,IT,Europe,45.46,9.19,2023-03-25
+CUS-0238,Customer 0238,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2024-01-23
+CUS-0239,Customer 0239,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2022-03-26
+CUS-0240,Customer 0240,Consumer,Dallas,US,North America,32.78,-96.8,2022-12-23
+CUS-0241,Customer 0241,Consumer,New York,US,North America,40.71,-74.01,2022-10-03
+CUS-0242,Customer 0242,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-05-27
+CUS-0243,Customer 0243,Consumer,Berlin,DE,Europe,52.52,13.4,2023-04-29
+CUS-0244,Customer 0244,Consumer,Toronto,CA,North America,43.65,-79.38,2024-12-16
+CUS-0245,Customer 0245,Enterprise,Berlin,DE,Europe,52.52,13.4,2024-04-02
+CUS-0246,Customer 0246,Enterprise,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-01-01
+CUS-0247,Customer 0247,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2025-01-16
+CUS-0248,Customer 0248,Small Business,Amsterdam,NL,Europe,52.37,4.9,2023-08-24
+CUS-0249,Customer 0249,Consumer,Madrid,ES,Europe,40.42,-3.7,2025-10-13
+CUS-0250,Customer 0250,Consumer,New York,US,North America,40.71,-74.01,2022-05-10
+CUS-0251,Customer 0251,Small Business,London,GB,Europe,51.51,-0.13,2022-06-27
+CUS-0252,Customer 0252,Small Business,New York,US,North America,40.71,-74.01,2023-12-12
+CUS-0253,Customer 0253,Small Business,Milan,IT,Europe,45.46,9.19,2025-05-02
+CUS-0254,Customer 0254,Small Business,Sydney,AU,Asia Pacific,-33.87,151.21,2024-05-07
+CUS-0255,Customer 0255,Enterprise,Dallas,US,North America,32.78,-96.8,2025-03-25
+CUS-0256,Customer 0256,Consumer,New York,US,North America,40.71,-74.01,2022-02-21
+CUS-0257,Customer 0257,Enterprise,Los Angeles,US,North America,34.05,-118.24,2022-10-30
+CUS-0258,Customer 0258,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2024-06-26
+CUS-0259,Customer 0259,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2022-09-21
+CUS-0260,Customer 0260,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-09-12
+CUS-0261,Customer 0261,Enterprise,Singapore,SG,Asia Pacific,1.35,103.82,2022-05-12
+CUS-0262,Customer 0262,Consumer,Amsterdam,NL,Europe,52.37,4.9,2024-12-05
+CUS-0263,Customer 0263,Enterprise,Berlin,DE,Europe,52.52,13.4,2023-02-14
+CUS-0264,Customer 0264,Small Business,Sao Paulo,BR,Latin America,-23.55,-46.63,2024-09-18
+CUS-0265,Customer 0265,Consumer,Chicago,US,North America,41.88,-87.63,2023-03-07
+CUS-0266,Customer 0266,Small Business,Los Angeles,US,North America,34.05,-118.24,2022-02-25
+CUS-0267,Customer 0267,Consumer,Madrid,ES,Europe,40.42,-3.7,2022-03-02
+CUS-0268,Customer 0268,Enterprise,Toronto,CA,North America,43.65,-79.38,2024-10-18
+CUS-0269,Customer 0269,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-11-25
+CUS-0270,Customer 0270,Consumer,Chicago,US,North America,41.88,-87.63,2023-11-12
+CUS-0271,Customer 0271,Consumer,New York,US,North America,40.71,-74.01,2023-03-31
+CUS-0272,Customer 0272,Consumer,Dallas,US,North America,32.78,-96.8,2023-08-27
+CUS-0273,Customer 0273,Enterprise,Madrid,ES,Europe,40.42,-3.7,2025-06-11
+CUS-0274,Customer 0274,Consumer,Toronto,CA,North America,43.65,-79.38,2022-04-21
+CUS-0275,Customer 0275,Consumer,New York,US,North America,40.71,-74.01,2022-09-10
+CUS-0276,Customer 0276,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2023-02-07
+CUS-0277,Customer 0277,Consumer,London,GB,Europe,51.51,-0.13,2024-12-05
+CUS-0278,Customer 0278,Consumer,Madrid,ES,Europe,40.42,-3.7,2025-07-10
+CUS-0279,Customer 0279,Consumer,Toronto,CA,North America,43.65,-79.38,2022-04-04
+CUS-0280,Customer 0280,Consumer,Amsterdam,NL,Europe,52.37,4.9,2022-04-23
+CUS-0281,Customer 0281,Consumer,Chicago,US,North America,41.88,-87.63,2025-10-12
+CUS-0282,Customer 0282,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2022-10-05
+CUS-0283,Customer 0283,Consumer,Dallas,US,North America,32.78,-96.8,2023-11-29
+CUS-0284,Customer 0284,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2023-06-12
+CUS-0285,Customer 0285,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2022-07-14
+CUS-0286,Customer 0286,Enterprise,New York,US,North America,40.71,-74.01,2024-08-23
+CUS-0287,Customer 0287,Consumer,Toronto,CA,North America,43.65,-79.38,2023-06-02
+CUS-0288,Customer 0288,Consumer,Los Angeles,US,North America,34.05,-118.24,2022-04-07
+CUS-0289,Customer 0289,Small Business,Singapore,SG,Asia Pacific,1.35,103.82,2022-04-07
+CUS-0290,Customer 0290,Small Business,Toronto,CA,North America,43.65,-79.38,2023-02-08
+CUS-0291,Customer 0291,Enterprise,Mumbai,IN,Asia Pacific,19.08,72.88,2022-04-03
+CUS-0292,Customer 0292,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2025-03-15
+CUS-0293,Customer 0293,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-02-03
+CUS-0294,Customer 0294,Consumer,Madrid,ES,Europe,40.42,-3.7,2025-04-10
+CUS-0295,Customer 0295,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2024-02-07
+CUS-0296,Customer 0296,Consumer,Chicago,US,North America,41.88,-87.63,2025-01-18
+CUS-0297,Customer 0297,Enterprise,London,GB,Europe,51.51,-0.13,2023-12-02
+CUS-0298,Customer 0298,Small Business,Paris,FR,Europe,48.86,2.35,2022-07-30
+CUS-0299,Customer 0299,Consumer,Bogota,CO,Latin America,4.71,-74.07,2022-03-14
+CUS-0300,Customer 0300,Small Business,London,GB,Europe,51.51,-0.13,2025-05-25
+CUS-0301,Customer 0301,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2024-08-17
+CUS-0302,Customer 0302,Consumer,Toronto,CA,North America,43.65,-79.38,2023-08-10
+CUS-0303,Customer 0303,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2024-01-01
+CUS-0304,Customer 0304,Consumer,Paris,FR,Europe,48.86,2.35,2023-04-03
+CUS-0305,Customer 0305,Consumer,Amsterdam,NL,Europe,52.37,4.9,2022-12-18
+CUS-0306,Customer 0306,Enterprise,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-07-29
+CUS-0307,Customer 0307,Consumer,Berlin,DE,Europe,52.52,13.4,2024-04-22
+CUS-0308,Customer 0308,Small Business,Paris,FR,Europe,48.86,2.35,2024-08-29
+CUS-0309,Customer 0309,Consumer,London,GB,Europe,51.51,-0.13,2022-11-29
+CUS-0310,Customer 0310,Consumer,Dallas,US,North America,32.78,-96.8,2022-01-13
+CUS-0311,Customer 0311,Enterprise,Berlin,DE,Europe,52.52,13.4,2024-12-03
+CUS-0312,Customer 0312,Small Business,Chicago,US,North America,41.88,-87.63,2022-03-04
+CUS-0313,Customer 0313,Consumer,New York,US,North America,40.71,-74.01,2022-04-11
+CUS-0314,Customer 0314,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-11-24
+CUS-0315,Customer 0315,Consumer,Madrid,ES,Europe,40.42,-3.7,2022-01-16
+CUS-0316,Customer 0316,Consumer,Berlin,DE,Europe,52.52,13.4,2025-10-19
+CUS-0317,Customer 0317,Consumer,Paris,FR,Europe,48.86,2.35,2022-09-23
+CUS-0318,Customer 0318,Consumer,Paris,FR,Europe,48.86,2.35,2024-02-17
+CUS-0319,Customer 0319,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2025-01-14
+CUS-0320,Customer 0320,Small Business,Mexico City,MX,Latin America,19.43,-99.13,2025-06-03
+CUS-0321,Customer 0321,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-12-13
+CUS-0322,Customer 0322,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-02-21
+CUS-0323,Customer 0323,Small Business,Madrid,ES,Europe,40.42,-3.7,2025-07-28
+CUS-0324,Customer 0324,Consumer,Milan,IT,Europe,45.46,9.19,2025-09-26
+CUS-0325,Customer 0325,Consumer,Berlin,DE,Europe,52.52,13.4,2024-01-23
+CUS-0326,Customer 0326,Consumer,Paris,FR,Europe,48.86,2.35,2022-05-31
+CUS-0327,Customer 0327,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2024-01-09
+CUS-0328,Customer 0328,Consumer,Milan,IT,Europe,45.46,9.19,2025-07-28
+CUS-0329,Customer 0329,Small Business,London,GB,Europe,51.51,-0.13,2022-10-05
+CUS-0330,Customer 0330,Enterprise,Milan,IT,Europe,45.46,9.19,2022-05-16
+CUS-0331,Customer 0331,Consumer,Milan,IT,Europe,45.46,9.19,2024-10-12
+CUS-0332,Customer 0332,Small Business,New York,US,North America,40.71,-74.01,2024-08-26
+CUS-0333,Customer 0333,Small Business,Chicago,US,North America,41.88,-87.63,2024-11-26
+CUS-0334,Customer 0334,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2024-10-02
+CUS-0335,Customer 0335,Small Business,Paris,FR,Europe,48.86,2.35,2023-03-28
+CUS-0336,Customer 0336,Consumer,New York,US,North America,40.71,-74.01,2025-09-01
+CUS-0337,Customer 0337,Consumer,Berlin,DE,Europe,52.52,13.4,2024-07-19
+CUS-0338,Customer 0338,Enterprise,Singapore,SG,Asia Pacific,1.35,103.82,2024-11-24
+CUS-0339,Customer 0339,Consumer,Dallas,US,North America,32.78,-96.8,2022-08-13
+CUS-0340,Customer 0340,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2024-01-26
+CUS-0341,Customer 0341,Consumer,Bogota,CO,Latin America,4.71,-74.07,2024-03-11
+CUS-0342,Customer 0342,Consumer,Paris,FR,Europe,48.86,2.35,2023-07-20
+CUS-0343,Customer 0343,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2024-03-30
+CUS-0344,Customer 0344,Small Business,Los Angeles,US,North America,34.05,-118.24,2024-10-05
+CUS-0345,Customer 0345,Small Business,Mexico City,MX,Latin America,19.43,-99.13,2025-01-11
+CUS-0346,Customer 0346,Small Business,Milan,IT,Europe,45.46,9.19,2024-01-23
+CUS-0347,Customer 0347,Consumer,Bogota,CO,Latin America,4.71,-74.07,2022-05-22
+CUS-0348,Customer 0348,Enterprise,Milan,IT,Europe,45.46,9.19,2024-01-09
+CUS-0349,Customer 0349,Consumer,Dallas,US,North America,32.78,-96.8,2024-08-08
+CUS-0350,Customer 0350,Consumer,Chicago,US,North America,41.88,-87.63,2024-04-09
+CUS-0351,Customer 0351,Small Business,Mumbai,IN,Asia Pacific,19.08,72.88,2024-10-24
+CUS-0352,Customer 0352,Consumer,Paris,FR,Europe,48.86,2.35,2024-04-10
+CUS-0353,Customer 0353,Consumer,Chicago,US,North America,41.88,-87.63,2023-04-20
+CUS-0354,Customer 0354,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2025-04-24
+CUS-0355,Customer 0355,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2023-12-29
+CUS-0356,Customer 0356,Consumer,Berlin,DE,Europe,52.52,13.4,2022-03-12
+CUS-0357,Customer 0357,Consumer,Paris,FR,Europe,48.86,2.35,2022-09-28
+CUS-0358,Customer 0358,Consumer,Toronto,CA,North America,43.65,-79.38,2025-08-14
+CUS-0359,Customer 0359,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2022-11-25
+CUS-0360,Customer 0360,Small Business,Berlin,DE,Europe,52.52,13.4,2023-04-19
+CUS-0361,Customer 0361,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2023-06-21
+CUS-0362,Customer 0362,Consumer,Amsterdam,NL,Europe,52.37,4.9,2025-01-28
+CUS-0363,Customer 0363,Enterprise,Milan,IT,Europe,45.46,9.19,2024-05-02
+CUS-0364,Customer 0364,Consumer,New York,US,North America,40.71,-74.01,2023-07-17
+CUS-0365,Customer 0365,Enterprise,Toronto,CA,North America,43.65,-79.38,2025-07-16
+CUS-0366,Customer 0366,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2024-01-01
+CUS-0367,Customer 0367,Small Business,Madrid,ES,Europe,40.42,-3.7,2022-10-24
+CUS-0368,Customer 0368,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-11-30
+CUS-0369,Customer 0369,Enterprise,Buenos Aires,AR,Latin America,-34.6,-58.38,2024-08-14
+CUS-0370,Customer 0370,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2025-03-06
+CUS-0371,Customer 0371,Enterprise,Tokyo,JP,Asia Pacific,35.68,139.69,2022-03-16
+CUS-0372,Customer 0372,Consumer,Los Angeles,US,North America,34.05,-118.24,2025-08-04
+CUS-0373,Customer 0373,Consumer,Amsterdam,NL,Europe,52.37,4.9,2024-06-18
+CUS-0374,Customer 0374,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2023-08-11
+CUS-0375,Customer 0375,Consumer,Berlin,DE,Europe,52.52,13.4,2022-05-16
+CUS-0376,Customer 0376,Consumer,Chicago,US,North America,41.88,-87.63,2025-03-17
+CUS-0377,Customer 0377,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2022-11-14
+CUS-0378,Customer 0378,Consumer,Milan,IT,Europe,45.46,9.19,2022-10-29
+CUS-0379,Customer 0379,Consumer,Paris,FR,Europe,48.86,2.35,2024-02-28
+CUS-0380,Customer 0380,Enterprise,Bogota,CO,Latin America,4.71,-74.07,2024-05-26
+CUS-0381,Customer 0381,Enterprise,Kolkata,IN,Asia Pacific,22.57,88.36,2022-07-31
+CUS-0382,Customer 0382,Small Business,London,GB,Europe,51.51,-0.13,2025-06-17
+CUS-0383,Customer 0383,Small Business,Berlin,DE,Europe,52.52,13.4,2024-06-02
+CUS-0384,Customer 0384,Small Business,Madrid,ES,Europe,40.42,-3.7,2024-06-13
+CUS-0385,Customer 0385,Enterprise,Dallas,US,North America,32.78,-96.8,2022-01-24
+CUS-0386,Customer 0386,Small Business,Sydney,AU,Asia Pacific,-33.87,151.21,2024-03-30
+CUS-0387,Customer 0387,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2023-06-13
+CUS-0388,Customer 0388,Consumer,Toronto,CA,North America,43.65,-79.38,2023-12-15
+CUS-0389,Customer 0389,Consumer,New York,US,North America,40.71,-74.01,2023-09-04
+CUS-0390,Customer 0390,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2022-12-16
+CUS-0391,Customer 0391,Enterprise,Toronto,CA,North America,43.65,-79.38,2023-06-10
+CUS-0392,Customer 0392,Consumer,Paris,FR,Europe,48.86,2.35,2022-08-31
+CUS-0393,Customer 0393,Consumer,Milan,IT,Europe,45.46,9.19,2023-02-16
+CUS-0394,Customer 0394,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2023-11-30
+CUS-0395,Customer 0395,Consumer,Los Angeles,US,North America,34.05,-118.24,2025-08-23
+CUS-0396,Customer 0396,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2024-08-27
+CUS-0397,Customer 0397,Consumer,Berlin,DE,Europe,52.52,13.4,2023-01-03
+CUS-0398,Customer 0398,Small Business,Sydney,AU,Asia Pacific,-33.87,151.21,2022-02-13
+CUS-0399,Customer 0399,Small Business,Los Angeles,US,North America,34.05,-118.24,2024-08-07
+CUS-0400,Customer 0400,Small Business,Berlin,DE,Europe,52.52,13.4,2023-12-25
+CUS-0401,Customer 0401,Consumer,Berlin,DE,Europe,52.52,13.4,2023-07-09
+CUS-0402,Customer 0402,Small Business,Los Angeles,US,North America,34.05,-118.24,2022-05-20
+CUS-0403,Customer 0403,Consumer,New York,US,North America,40.71,-74.01,2025-10-25
+CUS-0404,Customer 0404,Small Business,Los Angeles,US,North America,34.05,-118.24,2024-02-20
+CUS-0405,Customer 0405,Consumer,Paris,FR,Europe,48.86,2.35,2025-03-03
+CUS-0406,Customer 0406,Small Business,New York,US,North America,40.71,-74.01,2024-05-17
+CUS-0407,Customer 0407,Consumer,Bogota,CO,Latin America,4.71,-74.07,2025-04-17
+CUS-0408,Customer 0408,Consumer,London,GB,Europe,51.51,-0.13,2025-07-20
+CUS-0409,Customer 0409,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2025-03-16
+CUS-0410,Customer 0410,Consumer,Buenos Aires,AR,Latin America,-34.6,-58.38,2022-09-30
+CUS-0411,Customer 0411,Consumer,Los Angeles,US,North America,34.05,-118.24,2023-09-16
+CUS-0412,Customer 0412,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2022-08-21
+CUS-0413,Customer 0413,Small Business,Mumbai,IN,Asia Pacific,19.08,72.88,2023-07-18
+CUS-0414,Customer 0414,Small Business,Singapore,SG,Asia Pacific,1.35,103.82,2025-06-04
+CUS-0415,Customer 0415,Consumer,Milan,IT,Europe,45.46,9.19,2022-06-24
+CUS-0416,Customer 0416,Consumer,Amsterdam,NL,Europe,52.37,4.9,2025-07-02
+CUS-0417,Customer 0417,Enterprise,Chicago,US,North America,41.88,-87.63,2023-07-24
+CUS-0418,Customer 0418,Consumer,Madrid,ES,Europe,40.42,-3.7,2025-08-23
+CUS-0419,Customer 0419,Consumer,Bogota,CO,Latin America,4.71,-74.07,2024-07-23
+CUS-0420,Customer 0420,Consumer,Buenos Aires,AR,Latin America,-34.6,-58.38,2024-11-20
+CUS-0421,Customer 0421,Small Business,New York,US,North America,40.71,-74.01,2022-07-21
+CUS-0422,Customer 0422,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2022-11-22
+CUS-0423,Customer 0423,Enterprise,New York,US,North America,40.71,-74.01,2023-05-07
+CUS-0424,Customer 0424,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2025-02-20
+CUS-0425,Customer 0425,Consumer,Chicago,US,North America,41.88,-87.63,2024-12-18
+CUS-0426,Customer 0426,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2023-11-23
+CUS-0427,Customer 0427,Small Business,Bengaluru,IN,Asia Pacific,12.97,77.59,2025-04-20
+CUS-0428,Customer 0428,Enterprise,Toronto,CA,North America,43.65,-79.38,2025-06-17
+CUS-0429,Customer 0429,Consumer,Toronto,CA,North America,43.65,-79.38,2025-09-05
+CUS-0430,Customer 0430,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2025-07-28
+CUS-0431,Customer 0431,Consumer,New York,US,North America,40.71,-74.01,2023-08-15
+CUS-0432,Customer 0432,Consumer,Paris,FR,Europe,48.86,2.35,2023-04-25
+CUS-0433,Customer 0433,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2022-12-04
+CUS-0434,Customer 0434,Enterprise,Madrid,ES,Europe,40.42,-3.7,2023-11-27
+CUS-0435,Customer 0435,Consumer,Madrid,ES,Europe,40.42,-3.7,2024-06-01
+CUS-0436,Customer 0436,Consumer,Berlin,DE,Europe,52.52,13.4,2023-08-24
+CUS-0437,Customer 0437,Small Business,Los Angeles,US,North America,34.05,-118.24,2022-10-20
+CUS-0438,Customer 0438,Small Business,Mexico City,MX,Latin America,19.43,-99.13,2022-10-05
+CUS-0439,Customer 0439,Consumer,Toronto,CA,North America,43.65,-79.38,2024-11-29
+CUS-0440,Customer 0440,Consumer,Chicago,US,North America,41.88,-87.63,2025-04-23
+CUS-0441,Customer 0441,Small Business,Toronto,CA,North America,43.65,-79.38,2025-05-19
+CUS-0442,Customer 0442,Small Business,Bogota,CO,Latin America,4.71,-74.07,2025-01-23
+CUS-0443,Customer 0443,Enterprise,New York,US,North America,40.71,-74.01,2025-03-30
+CUS-0444,Customer 0444,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2023-08-12
+CUS-0445,Customer 0445,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-11-08
+CUS-0446,Customer 0446,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2025-07-21
+CUS-0447,Customer 0447,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2024-03-02
+CUS-0448,Customer 0448,Small Business,Tokyo,JP,Asia Pacific,35.68,139.69,2022-11-13
+CUS-0449,Customer 0449,Consumer,Buenos Aires,AR,Latin America,-34.6,-58.38,2023-07-10
+CUS-0450,Customer 0450,Consumer,Dallas,US,North America,32.78,-96.8,2022-12-11
+CUS-0451,Customer 0451,Enterprise,Kolkata,IN,Asia Pacific,22.57,88.36,2025-02-02
+CUS-0452,Customer 0452,Consumer,Madrid,ES,Europe,40.42,-3.7,2022-04-09
+CUS-0453,Customer 0453,Small Business,Paris,FR,Europe,48.86,2.35,2023-10-17
+CUS-0454,Customer 0454,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2023-09-19
+CUS-0455,Customer 0455,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2023-10-23
+CUS-0456,Customer 0456,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2023-12-03
+CUS-0457,Customer 0457,Small Business,Amsterdam,NL,Europe,52.37,4.9,2025-02-18
+CUS-0458,Customer 0458,Small Business,London,GB,Europe,51.51,-0.13,2023-04-23
+CUS-0459,Customer 0459,Consumer,Madrid,ES,Europe,40.42,-3.7,2025-04-10
+CUS-0460,Customer 0460,Consumer,London,GB,Europe,51.51,-0.13,2024-03-26
+CUS-0461,Customer 0461,Consumer,Amsterdam,NL,Europe,52.37,4.9,2024-10-31
+CUS-0462,Customer 0462,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-07-28
+CUS-0463,Customer 0463,Enterprise,Dallas,US,North America,32.78,-96.8,2023-12-17
+CUS-0464,Customer 0464,Enterprise,Bengaluru,IN,Asia Pacific,12.97,77.59,2023-06-18
+CUS-0465,Customer 0465,Enterprise,Berlin,DE,Europe,52.52,13.4,2025-10-13
+CUS-0466,Customer 0466,Small Business,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-08-21
+CUS-0467,Customer 0467,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2022-02-15
+CUS-0468,Customer 0468,Small Business,Toronto,CA,North America,43.65,-79.38,2025-05-04
+CUS-0469,Customer 0469,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-01-16
+CUS-0470,Customer 0470,Small Business,Los Angeles,US,North America,34.05,-118.24,2025-02-11
+CUS-0471,Customer 0471,Enterprise,Sao Paulo,BR,Latin America,-23.55,-46.63,2023-10-18
+CUS-0472,Customer 0472,Consumer,Chicago,US,North America,41.88,-87.63,2022-11-18
+CUS-0473,Customer 0473,Enterprise,Madrid,ES,Europe,40.42,-3.7,2024-06-18
+CUS-0474,Customer 0474,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-12-13
+CUS-0475,Customer 0475,Enterprise,Bogota,CO,Latin America,4.71,-74.07,2022-07-15
+CUS-0476,Customer 0476,Consumer,Toronto,CA,North America,43.65,-79.38,2022-11-13
+CUS-0477,Customer 0477,Consumer,Dallas,US,North America,32.78,-96.8,2025-10-19
+CUS-0478,Customer 0478,Consumer,Dallas,US,North America,32.78,-96.8,2024-02-19
+CUS-0479,Customer 0479,Consumer,Toronto,CA,North America,43.65,-79.38,2025-02-04
+CUS-0480,Customer 0480,Consumer,Los Angeles,US,North America,34.05,-118.24,2023-07-29
+CUS-0481,Customer 0481,Small Business,Berlin,DE,Europe,52.52,13.4,2024-11-03
+CUS-0482,Customer 0482,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-07-11
+CUS-0483,Customer 0483,Consumer,Madrid,ES,Europe,40.42,-3.7,2025-06-04
+CUS-0484,Customer 0484,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2023-02-23
+CUS-0485,Customer 0485,Consumer,New York,US,North America,40.71,-74.01,2023-04-13
+CUS-0486,Customer 0486,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2023-10-07
+CUS-0487,Customer 0487,Small Business,Mumbai,IN,Asia Pacific,19.08,72.88,2024-01-12
+CUS-0488,Customer 0488,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2024-03-16
+CUS-0489,Customer 0489,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2025-03-28
+CUS-0490,Customer 0490,Consumer,Berlin,DE,Europe,52.52,13.4,2024-12-06
+CUS-0491,Customer 0491,Consumer,Dallas,US,North America,32.78,-96.8,2024-12-31
+CUS-0492,Customer 0492,Consumer,Los Angeles,US,North America,34.05,-118.24,2022-09-19
+CUS-0493,Customer 0493,Consumer,Milan,IT,Europe,45.46,9.19,2022-02-16
+CUS-0494,Customer 0494,Small Business,Sao Paulo,BR,Latin America,-23.55,-46.63,2024-10-10
+CUS-0495,Customer 0495,Enterprise,London,GB,Europe,51.51,-0.13,2022-04-24
+CUS-0496,Customer 0496,Enterprise,Bengaluru,IN,Asia Pacific,12.97,77.59,2025-01-21
+CUS-0497,Customer 0497,Small Business,Madrid,ES,Europe,40.42,-3.7,2024-09-04
+CUS-0498,Customer 0498,Small Business,Dallas,US,North America,32.78,-96.8,2024-01-06
+CUS-0499,Customer 0499,Consumer,Amsterdam,NL,Europe,52.37,4.9,2025-07-10
+CUS-0500,Customer 0500,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2023-03-19
+CUS-0501,Customer 0501,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2025-08-15
+CUS-0502,Customer 0502,Small Business,London,GB,Europe,51.51,-0.13,2024-08-03
+CUS-0503,Customer 0503,Consumer,Toronto,CA,North America,43.65,-79.38,2025-10-19
+CUS-0504,Customer 0504,Enterprise,Bengaluru,IN,Asia Pacific,12.97,77.59,2025-01-24
+CUS-0505,Customer 0505,Small Business,New York,US,North America,40.71,-74.01,2022-03-10
+CUS-0506,Customer 0506,Small Business,Buenos Aires,AR,Latin America,-34.6,-58.38,2023-05-12
+CUS-0507,Customer 0507,Consumer,Dallas,US,North America,32.78,-96.8,2023-12-21
+CUS-0508,Customer 0508,Consumer,Dallas,US,North America,32.78,-96.8,2022-07-09
+CUS-0509,Customer 0509,Small Business,Amsterdam,NL,Europe,52.37,4.9,2022-05-25
+CUS-0510,Customer 0510,Consumer,Berlin,DE,Europe,52.52,13.4,2023-05-07
+CUS-0511,Customer 0511,Small Business,Amsterdam,NL,Europe,52.37,4.9,2024-08-26
+CUS-0512,Customer 0512,Enterprise,Amsterdam,NL,Europe,52.37,4.9,2024-01-25
+CUS-0513,Customer 0513,Small Business,Mexico City,MX,Latin America,19.43,-99.13,2023-06-24
+CUS-0514,Customer 0514,Small Business,Amsterdam,NL,Europe,52.37,4.9,2022-04-16
+CUS-0515,Customer 0515,Small Business,Berlin,DE,Europe,52.52,13.4,2025-10-15
+CUS-0516,Customer 0516,Small Business,London,GB,Europe,51.51,-0.13,2024-03-22
+CUS-0517,Customer 0517,Small Business,Toronto,CA,North America,43.65,-79.38,2023-05-10
+CUS-0518,Customer 0518,Enterprise,Amsterdam,NL,Europe,52.37,4.9,2024-12-14
+CUS-0519,Customer 0519,Consumer,New York,US,North America,40.71,-74.01,2023-11-21
+CUS-0520,Customer 0520,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2024-04-14
+CUS-0521,Customer 0521,Consumer,Chicago,US,North America,41.88,-87.63,2022-12-09
+CUS-0522,Customer 0522,Consumer,Buenos Aires,AR,Latin America,-34.6,-58.38,2024-10-20
+CUS-0523,Customer 0523,Consumer,Milan,IT,Europe,45.46,9.19,2022-08-21
+CUS-0524,Customer 0524,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2025-05-07
+CUS-0525,Customer 0525,Consumer,Paris,FR,Europe,48.86,2.35,2022-02-25
+CUS-0526,Customer 0526,Consumer,Dallas,US,North America,32.78,-96.8,2024-02-22
+CUS-0527,Customer 0527,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2024-04-15
+CUS-0528,Customer 0528,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2025-07-16
+CUS-0529,Customer 0529,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2024-08-08
+CUS-0530,Customer 0530,Enterprise,Milan,IT,Europe,45.46,9.19,2025-08-31
+CUS-0531,Customer 0531,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2024-10-31
+CUS-0532,Customer 0532,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2022-11-04
+CUS-0533,Customer 0533,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2024-10-27
+CUS-0534,Customer 0534,Consumer,Milan,IT,Europe,45.46,9.19,2023-09-24
+CUS-0535,Customer 0535,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2025-03-02
+CUS-0536,Customer 0536,Small Business,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-06-19
+CUS-0537,Customer 0537,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2023-01-14
+CUS-0538,Customer 0538,Small Business,Madrid,ES,Europe,40.42,-3.7,2022-03-05
+CUS-0539,Customer 0539,Consumer,Paris,FR,Europe,48.86,2.35,2023-08-30
+CUS-0540,Customer 0540,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2022-12-10
+CUS-0541,Customer 0541,Consumer,Paris,FR,Europe,48.86,2.35,2024-04-02
+CUS-0542,Customer 0542,Small Business,Singapore,SG,Asia Pacific,1.35,103.82,2022-03-31
+CUS-0543,Customer 0543,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-06-12
+CUS-0544,Customer 0544,Small Business,Chicago,US,North America,41.88,-87.63,2023-08-27
+CUS-0545,Customer 0545,Small Business,Bengaluru,IN,Asia Pacific,12.97,77.59,2023-03-26
+CUS-0546,Customer 0546,Small Business,Chicago,US,North America,41.88,-87.63,2025-08-08
+CUS-0547,Customer 0547,Small Business,Toronto,CA,North America,43.65,-79.38,2023-08-28
+CUS-0548,Customer 0548,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2023-10-04
+CUS-0549,Customer 0549,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2024-01-06
+CUS-0550,Customer 0550,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2022-05-26
+CUS-0551,Customer 0551,Consumer,Toronto,CA,North America,43.65,-79.38,2022-06-23
+CUS-0552,Customer 0552,Enterprise,Los Angeles,US,North America,34.05,-118.24,2024-02-19
+CUS-0553,Customer 0553,Small Business,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-02-20
+CUS-0554,Customer 0554,Consumer,Toronto,CA,North America,43.65,-79.38,2023-10-03
+CUS-0555,Customer 0555,Consumer,Dallas,US,North America,32.78,-96.8,2022-12-16
+CUS-0556,Customer 0556,Consumer,Toronto,CA,North America,43.65,-79.38,2022-10-31
+CUS-0557,Customer 0557,Consumer,London,GB,Europe,51.51,-0.13,2023-07-16
+CUS-0558,Customer 0558,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2022-01-02
+CUS-0559,Customer 0559,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2022-05-11
+CUS-0560,Customer 0560,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2023-04-06
+CUS-0561,Customer 0561,Consumer,Chicago,US,North America,41.88,-87.63,2022-11-07
+CUS-0562,Customer 0562,Consumer,Paris,FR,Europe,48.86,2.35,2025-08-10
+CUS-0563,Customer 0563,Consumer,Amsterdam,NL,Europe,52.37,4.9,2022-06-27
+CUS-0564,Customer 0564,Small Business,Toronto,CA,North America,43.65,-79.38,2025-10-05
+CUS-0565,Customer 0565,Enterprise,Los Angeles,US,North America,34.05,-118.24,2024-05-04
+CUS-0566,Customer 0566,Enterprise,Los Angeles,US,North America,34.05,-118.24,2022-05-04
+CUS-0567,Customer 0567,Small Business,Dallas,US,North America,32.78,-96.8,2022-10-13
+CUS-0568,Customer 0568,Consumer,Madrid,ES,Europe,40.42,-3.7,2023-08-12
+CUS-0569,Customer 0569,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2025-07-27
+CUS-0570,Customer 0570,Consumer,Dallas,US,North America,32.78,-96.8,2025-10-27
+CUS-0571,Customer 0571,Enterprise,Amsterdam,NL,Europe,52.37,4.9,2024-06-27
+CUS-0572,Customer 0572,Enterprise,Singapore,SG,Asia Pacific,1.35,103.82,2022-03-22
+CUS-0573,Customer 0573,Small Business,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-03-05
+CUS-0574,Customer 0574,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2022-07-28
+CUS-0575,Customer 0575,Consumer,London,GB,Europe,51.51,-0.13,2024-07-31
+CUS-0576,Customer 0576,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-08-05
+CUS-0577,Customer 0577,Consumer,Chicago,US,North America,41.88,-87.63,2025-04-11
+CUS-0578,Customer 0578,Enterprise,Berlin,DE,Europe,52.52,13.4,2024-09-19
+CUS-0579,Customer 0579,Consumer,Dallas,US,North America,32.78,-96.8,2022-01-11
+CUS-0580,Customer 0580,Consumer,London,GB,Europe,51.51,-0.13,2024-08-01
+CUS-0581,Customer 0581,Small Business,Berlin,DE,Europe,52.52,13.4,2024-04-05
+CUS-0582,Customer 0582,Consumer,Dallas,US,North America,32.78,-96.8,2024-04-03
+CUS-0583,Customer 0583,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-09-03
+CUS-0584,Customer 0584,Consumer,Dallas,US,North America,32.78,-96.8,2022-10-18
+CUS-0585,Customer 0585,Small Business,Los Angeles,US,North America,34.05,-118.24,2025-05-19
+CUS-0586,Customer 0586,Consumer,Los Angeles,US,North America,34.05,-118.24,2023-10-23
+CUS-0587,Customer 0587,Consumer,Amsterdam,NL,Europe,52.37,4.9,2022-05-01
+CUS-0588,Customer 0588,Enterprise,Los Angeles,US,North America,34.05,-118.24,2022-01-16
+CUS-0589,Customer 0589,Small Business,Milan,IT,Europe,45.46,9.19,2022-11-08
+CUS-0590,Customer 0590,Consumer,Toronto,CA,North America,43.65,-79.38,2022-08-25
+CUS-0591,Customer 0591,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2023-08-09
+CUS-0592,Customer 0592,Enterprise,Buenos Aires,AR,Latin America,-34.6,-58.38,2025-01-22
+CUS-0593,Customer 0593,Consumer,Madrid,ES,Europe,40.42,-3.7,2025-05-10
+CUS-0594,Customer 0594,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2024-12-23
+CUS-0595,Customer 0595,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2025-07-02
+CUS-0596,Customer 0596,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2023-04-16
+CUS-0597,Customer 0597,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2022-01-17
+CUS-0598,Customer 0598,Small Business,Singapore,SG,Asia Pacific,1.35,103.82,2025-07-03
+CUS-0599,Customer 0599,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2025-09-19
+CUS-0600,Customer 0600,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2024-04-09
+CUS-0601,Customer 0601,Consumer,Milan,IT,Europe,45.46,9.19,2024-01-31
+CUS-0602,Customer 0602,Consumer,Toronto,CA,North America,43.65,-79.38,2023-02-01
+CUS-0603,Customer 0603,Consumer,Toronto,CA,North America,43.65,-79.38,2022-09-14
+CUS-0604,Customer 0604,Consumer,Berlin,DE,Europe,52.52,13.4,2024-06-30
+CUS-0605,Customer 0605,Consumer,Berlin,DE,Europe,52.52,13.4,2025-07-26
+CUS-0606,Customer 0606,Small Business,Paris,FR,Europe,48.86,2.35,2025-02-21
+CUS-0607,Customer 0607,Small Business,Amsterdam,NL,Europe,52.37,4.9,2024-09-21
+CUS-0608,Customer 0608,Small Business,Madrid,ES,Europe,40.42,-3.7,2025-05-10
+CUS-0609,Customer 0609,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2023-01-25
+CUS-0610,Customer 0610,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-04-28
+CUS-0611,Customer 0611,Consumer,Los Angeles,US,North America,34.05,-118.24,2022-12-04
+CUS-0612,Customer 0612,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2024-02-08
+CUS-0613,Customer 0613,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2024-05-04
+CUS-0614,Customer 0614,Consumer,Bogota,CO,Latin America,4.71,-74.07,2025-02-24
+CUS-0615,Customer 0615,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2024-02-08
+CUS-0616,Customer 0616,Small Business,Mumbai,IN,Asia Pacific,19.08,72.88,2023-10-25
+CUS-0617,Customer 0617,Enterprise,New York,US,North America,40.71,-74.01,2022-10-22
+CUS-0618,Customer 0618,Small Business,Amsterdam,NL,Europe,52.37,4.9,2022-05-18
+CUS-0619,Customer 0619,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-04-11
+CUS-0620,Customer 0620,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2024-11-09
+CUS-0621,Customer 0621,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2024-12-20
+CUS-0622,Customer 0622,Consumer,Madrid,ES,Europe,40.42,-3.7,2022-06-05
+CUS-0623,Customer 0623,Consumer,Amsterdam,NL,Europe,52.37,4.9,2024-11-17
+CUS-0624,Customer 0624,Small Business,Chicago,US,North America,41.88,-87.63,2025-05-30
+CUS-0625,Customer 0625,Consumer,Dallas,US,North America,32.78,-96.8,2024-09-04
+CUS-0626,Customer 0626,Enterprise,Toronto,CA,North America,43.65,-79.38,2024-09-19
+CUS-0627,Customer 0627,Consumer,Chicago,US,North America,41.88,-87.63,2022-05-09
+CUS-0628,Customer 0628,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2022-11-25
+CUS-0629,Customer 0629,Consumer,Paris,FR,Europe,48.86,2.35,2024-11-05
+CUS-0630,Customer 0630,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2024-03-10
+CUS-0631,Customer 0631,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-07-17
+CUS-0632,Customer 0632,Small Business,Toronto,CA,North America,43.65,-79.38,2025-04-18
+CUS-0633,Customer 0633,Small Business,Los Angeles,US,North America,34.05,-118.24,2023-06-14
+CUS-0634,Customer 0634,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-04-01
+CUS-0635,Customer 0635,Enterprise,Chicago,US,North America,41.88,-87.63,2022-11-19
+CUS-0636,Customer 0636,Small Business,Mumbai,IN,Asia Pacific,19.08,72.88,2024-09-15
+CUS-0637,Customer 0637,Consumer,Toronto,CA,North America,43.65,-79.38,2022-01-07
+CUS-0638,Customer 0638,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2024-06-08
+CUS-0639,Customer 0639,Small Business,Delhi,IN,Asia Pacific,28.61,77.21,2025-07-17
+CUS-0640,Customer 0640,Small Business,Dallas,US,North America,32.78,-96.8,2023-09-19
+CUS-0641,Customer 0641,Consumer,Chicago,US,North America,41.88,-87.63,2025-09-27
+CUS-0642,Customer 0642,Enterprise,Mexico City,MX,Latin America,19.43,-99.13,2024-06-18
+CUS-0643,Customer 0643,Enterprise,Los Angeles,US,North America,34.05,-118.24,2022-12-15
+CUS-0644,Customer 0644,Small Business,Paris,FR,Europe,48.86,2.35,2022-05-17
+CUS-0645,Customer 0645,Small Business,London,GB,Europe,51.51,-0.13,2024-12-31
+CUS-0646,Customer 0646,Small Business,Toronto,CA,North America,43.65,-79.38,2023-11-25
+CUS-0647,Customer 0647,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2022-08-01
+CUS-0648,Customer 0648,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2023-01-13
+CUS-0649,Customer 0649,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-09-11
+CUS-0650,Customer 0650,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2025-05-20
+CUS-0651,Customer 0651,Consumer,New York,US,North America,40.71,-74.01,2023-09-17
+CUS-0652,Customer 0652,Small Business,Los Angeles,US,North America,34.05,-118.24,2022-09-12
+CUS-0653,Customer 0653,Consumer,London,GB,Europe,51.51,-0.13,2023-09-20
+CUS-0654,Customer 0654,Small Business,Buenos Aires,AR,Latin America,-34.6,-58.38,2025-09-11
+CUS-0655,Customer 0655,Enterprise,Dallas,US,North America,32.78,-96.8,2024-10-09
+CUS-0656,Customer 0656,Consumer,New York,US,North America,40.71,-74.01,2025-06-23
+CUS-0657,Customer 0657,Small Business,London,GB,Europe,51.51,-0.13,2024-05-05
+CUS-0658,Customer 0658,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2023-01-10
+CUS-0659,Customer 0659,Small Business,Chicago,US,North America,41.88,-87.63,2022-06-09
+CUS-0660,Customer 0660,Small Business,Berlin,DE,Europe,52.52,13.4,2024-12-29
+CUS-0661,Customer 0661,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2023-03-19
+CUS-0662,Customer 0662,Consumer,Paris,FR,Europe,48.86,2.35,2023-09-28
+CUS-0663,Customer 0663,Enterprise,Los Angeles,US,North America,34.05,-118.24,2025-07-10
+CUS-0664,Customer 0664,Enterprise,New York,US,North America,40.71,-74.01,2025-07-06
+CUS-0665,Customer 0665,Consumer,Paris,FR,Europe,48.86,2.35,2025-09-12
+CUS-0666,Customer 0666,Consumer,Milan,IT,Europe,45.46,9.19,2022-03-08
+CUS-0667,Customer 0667,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2023-07-01
+CUS-0668,Customer 0668,Enterprise,Delhi,IN,Asia Pacific,28.61,77.21,2022-08-26
+CUS-0669,Customer 0669,Enterprise,Delhi,IN,Asia Pacific,28.61,77.21,2022-10-01
+CUS-0670,Customer 0670,Small Business,Buenos Aires,AR,Latin America,-34.6,-58.38,2024-12-01
+CUS-0671,Customer 0671,Consumer,London,GB,Europe,51.51,-0.13,2024-08-04
+CUS-0672,Customer 0672,Consumer,Amsterdam,NL,Europe,52.37,4.9,2024-06-23
+CUS-0673,Customer 0673,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2025-08-05
+CUS-0674,Customer 0674,Small Business,Los Angeles,US,North America,34.05,-118.24,2022-12-24
+CUS-0675,Customer 0675,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2024-07-08
+CUS-0676,Customer 0676,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2024-06-04
+CUS-0677,Customer 0677,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-07-31
+CUS-0678,Customer 0678,Consumer,Milan,IT,Europe,45.46,9.19,2023-01-17
+CUS-0679,Customer 0679,Consumer,Toronto,CA,North America,43.65,-79.38,2023-04-11
+CUS-0680,Customer 0680,Consumer,Los Angeles,US,North America,34.05,-118.24,2023-09-28
+CUS-0681,Customer 0681,Consumer,Amsterdam,NL,Europe,52.37,4.9,2022-09-28
+CUS-0682,Customer 0682,Small Business,Chicago,US,North America,41.88,-87.63,2022-06-30
+CUS-0683,Customer 0683,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2025-08-14
+CUS-0684,Customer 0684,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2025-06-15
+CUS-0685,Customer 0685,Small Business,Singapore,SG,Asia Pacific,1.35,103.82,2022-03-02
+CUS-0686,Customer 0686,Small Business,Dallas,US,North America,32.78,-96.8,2024-12-01
+CUS-0687,Customer 0687,Small Business,Dallas,US,North America,32.78,-96.8,2022-03-21
+CUS-0688,Customer 0688,Consumer,New York,US,North America,40.71,-74.01,2023-06-12
+CUS-0689,Customer 0689,Enterprise,Dallas,US,North America,32.78,-96.8,2022-08-31
+CUS-0690,Customer 0690,Small Business,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-03-31
+CUS-0691,Customer 0691,Small Business,Paris,FR,Europe,48.86,2.35,2024-06-14
+CUS-0692,Customer 0692,Enterprise,New York,US,North America,40.71,-74.01,2024-09-23
+CUS-0693,Customer 0693,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-09-15
+CUS-0694,Customer 0694,Consumer,London,GB,Europe,51.51,-0.13,2024-04-17
+CUS-0695,Customer 0695,Consumer,Toronto,CA,North America,43.65,-79.38,2022-06-23
+CUS-0696,Customer 0696,Consumer,Dallas,US,North America,32.78,-96.8,2023-04-10
+CUS-0697,Customer 0697,Enterprise,Tokyo,JP,Asia Pacific,35.68,139.69,2022-03-21
+CUS-0698,Customer 0698,Enterprise,Kolkata,IN,Asia Pacific,22.57,88.36,2023-03-13
+CUS-0699,Customer 0699,Consumer,New York,US,North America,40.71,-74.01,2025-09-12
+CUS-0700,Customer 0700,Small Business,Mumbai,IN,Asia Pacific,19.08,72.88,2024-09-27
+CUS-0701,Customer 0701,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2024-08-24
+CUS-0702,Customer 0702,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2022-09-21
+CUS-0703,Customer 0703,Enterprise,Toronto,CA,North America,43.65,-79.38,2024-04-25
+CUS-0704,Customer 0704,Small Business,Los Angeles,US,North America,34.05,-118.24,2024-07-29
+CUS-0705,Customer 0705,Small Business,Kolkata,IN,Asia Pacific,22.57,88.36,2025-10-10
+CUS-0706,Customer 0706,Enterprise,Chicago,US,North America,41.88,-87.63,2022-02-26
+CUS-0707,Customer 0707,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2023-05-26
+CUS-0708,Customer 0708,Enterprise,Mumbai,IN,Asia Pacific,19.08,72.88,2023-12-12
+CUS-0709,Customer 0709,Consumer,Los Angeles,US,North America,34.05,-118.24,2022-12-27
+CUS-0710,Customer 0710,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2022-09-01
+CUS-0711,Customer 0711,Small Business,Bogota,CO,Latin America,4.71,-74.07,2022-04-23
+CUS-0712,Customer 0712,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2025-04-24
+CUS-0713,Customer 0713,Consumer,Madrid,ES,Europe,40.42,-3.7,2023-02-08
+CUS-0714,Customer 0714,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2022-02-07
+CUS-0715,Customer 0715,Small Business,Paris,FR,Europe,48.86,2.35,2024-09-06
+CUS-0716,Customer 0716,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2023-06-28
+CUS-0717,Customer 0717,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2022-05-12
+CUS-0718,Customer 0718,Small Business,Kolkata,IN,Asia Pacific,22.57,88.36,2025-07-28
+CUS-0719,Customer 0719,Enterprise,Chicago,US,North America,41.88,-87.63,2025-07-15
+CUS-0720,Customer 0720,Enterprise,Los Angeles,US,North America,34.05,-118.24,2024-06-28
+CUS-0721,Customer 0721,Consumer,Toronto,CA,North America,43.65,-79.38,2023-08-07
+CUS-0722,Customer 0722,Consumer,Berlin,DE,Europe,52.52,13.4,2022-03-29
+CUS-0723,Customer 0723,Consumer,Milan,IT,Europe,45.46,9.19,2022-05-14
+CUS-0724,Customer 0724,Small Business,Berlin,DE,Europe,52.52,13.4,2024-09-08
+CUS-0725,Customer 0725,Consumer,Milan,IT,Europe,45.46,9.19,2024-04-06
+CUS-0726,Customer 0726,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2024-11-13
+CUS-0727,Customer 0727,Consumer,Singapore,SG,Asia Pacific,1.35,103.82,2022-01-19
+CUS-0728,Customer 0728,Consumer,New York,US,North America,40.71,-74.01,2023-04-08
+CUS-0729,Customer 0729,Small Business,Kolkata,IN,Asia Pacific,22.57,88.36,2025-02-10
+CUS-0730,Customer 0730,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-08-31
+CUS-0731,Customer 0731,Small Business,Amsterdam,NL,Europe,52.37,4.9,2025-02-04
+CUS-0732,Customer 0732,Small Business,Dallas,US,North America,32.78,-96.8,2022-09-30
+CUS-0733,Customer 0733,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2023-11-08
+CUS-0734,Customer 0734,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-06-06
+CUS-0735,Customer 0735,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-05-20
+CUS-0736,Customer 0736,Enterprise,Mumbai,IN,Asia Pacific,19.08,72.88,2022-07-05
+CUS-0737,Customer 0737,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2023-02-03
+CUS-0738,Customer 0738,Enterprise,Amsterdam,NL,Europe,52.37,4.9,2023-03-27
+CUS-0739,Customer 0739,Enterprise,Sydney,AU,Asia Pacific,-33.87,151.21,2024-02-28
+CUS-0740,Customer 0740,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-02-24
+CUS-0741,Customer 0741,Consumer,Bogota,CO,Latin America,4.71,-74.07,2024-02-18
+CUS-0742,Customer 0742,Enterprise,Chicago,US,North America,41.88,-87.63,2025-01-27
+CUS-0743,Customer 0743,Enterprise,Berlin,DE,Europe,52.52,13.4,2023-10-24
+CUS-0744,Customer 0744,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2024-02-14
+CUS-0745,Customer 0745,Consumer,Toronto,CA,North America,43.65,-79.38,2023-11-16
+CUS-0746,Customer 0746,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2025-01-30
+CUS-0747,Customer 0747,Consumer,Amsterdam,NL,Europe,52.37,4.9,2023-03-09
+CUS-0748,Customer 0748,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2022-03-02
+CUS-0749,Customer 0749,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2024-09-01
+CUS-0750,Customer 0750,Consumer,New York,US,North America,40.71,-74.01,2023-10-30
+CUS-0751,Customer 0751,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2022-11-16
+CUS-0752,Customer 0752,Enterprise,Milan,IT,Europe,45.46,9.19,2024-12-04
+CUS-0753,Customer 0753,Enterprise,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-07-16
+CUS-0754,Customer 0754,Small Business,Bengaluru,IN,Asia Pacific,12.97,77.59,2024-04-12
+CUS-0755,Customer 0755,Small Business,Singapore,SG,Asia Pacific,1.35,103.82,2024-09-20
+CUS-0756,Customer 0756,Consumer,Dallas,US,North America,32.78,-96.8,2025-02-21
+CUS-0757,Customer 0757,Consumer,Dallas,US,North America,32.78,-96.8,2024-01-17
+CUS-0758,Customer 0758,Small Business,Sydney,AU,Asia Pacific,-33.87,151.21,2022-05-28
+CUS-0759,Customer 0759,Consumer,Paris,FR,Europe,48.86,2.35,2022-02-17
+CUS-0760,Customer 0760,Consumer,London,GB,Europe,51.51,-0.13,2022-05-12
+CUS-0761,Customer 0761,Small Business,Toronto,CA,North America,43.65,-79.38,2024-06-13
+CUS-0762,Customer 0762,Consumer,London,GB,Europe,51.51,-0.13,2023-08-13
+CUS-0763,Customer 0763,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2023-08-30
+CUS-0764,Customer 0764,Consumer,Los Angeles,US,North America,34.05,-118.24,2024-10-05
+CUS-0765,Customer 0765,Consumer,Madrid,ES,Europe,40.42,-3.7,2023-11-20
+CUS-0766,Customer 0766,Small Business,Sao Paulo,BR,Latin America,-23.55,-46.63,2025-09-14
+CUS-0767,Customer 0767,Consumer,Toronto,CA,North America,43.65,-79.38,2023-11-27
+CUS-0768,Customer 0768,Enterprise,Mumbai,IN,Asia Pacific,19.08,72.88,2022-02-07
+CUS-0769,Customer 0769,Consumer,Dallas,US,North America,32.78,-96.8,2023-03-23
+CUS-0770,Customer 0770,Small Business,Sydney,AU,Asia Pacific,-33.87,151.21,2025-10-31
+CUS-0771,Customer 0771,Consumer,Bengaluru,IN,Asia Pacific,12.97,77.59,2022-03-08
+CUS-0772,Customer 0772,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2022-02-05
+CUS-0773,Customer 0773,Enterprise,Chicago,US,North America,41.88,-87.63,2022-04-11
+CUS-0774,Customer 0774,Consumer,Amsterdam,NL,Europe,52.37,4.9,2025-08-04
+CUS-0775,Customer 0775,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2024-05-13
+CUS-0776,Customer 0776,Small Business,Dallas,US,North America,32.78,-96.8,2022-03-31
+CUS-0777,Customer 0777,Consumer,Toronto,CA,North America,43.65,-79.38,2022-05-23
+CUS-0778,Customer 0778,Consumer,Los Angeles,US,North America,34.05,-118.24,2023-03-12
+CUS-0779,Customer 0779,Small Business,Bogota,CO,Latin America,4.71,-74.07,2023-08-31
+CUS-0780,Customer 0780,Small Business,Mumbai,IN,Asia Pacific,19.08,72.88,2025-01-26
+CUS-0781,Customer 0781,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2025-03-31
+CUS-0782,Customer 0782,Consumer,Mumbai,IN,Asia Pacific,19.08,72.88,2025-04-03
+CUS-0783,Customer 0783,Enterprise,Madrid,ES,Europe,40.42,-3.7,2022-11-09
+CUS-0784,Customer 0784,Consumer,Paris,FR,Europe,48.86,2.35,2023-01-20
+CUS-0785,Customer 0785,Consumer,London,GB,Europe,51.51,-0.13,2022-12-06
+CUS-0786,Customer 0786,Consumer,Delhi,IN,Asia Pacific,28.61,77.21,2023-05-07
+CUS-0787,Customer 0787,Consumer,Dallas,US,North America,32.78,-96.8,2025-05-21
+CUS-0788,Customer 0788,Consumer,Sydney,AU,Asia Pacific,-33.87,151.21,2023-12-31
+CUS-0789,Customer 0789,Consumer,Tokyo,JP,Asia Pacific,35.68,139.69,2025-02-24
+CUS-0790,Customer 0790,Consumer,Berlin,DE,Europe,52.52,13.4,2022-05-25
+CUS-0791,Customer 0791,Small Business,Paris,FR,Europe,48.86,2.35,2024-07-29
+CUS-0792,Customer 0792,Small Business,New York,US,North America,40.71,-74.01,2024-04-05
+CUS-0793,Customer 0793,Consumer,Mexico City,MX,Latin America,19.43,-99.13,2023-07-04
+CUS-0794,Customer 0794,Consumer,Kolkata,IN,Asia Pacific,22.57,88.36,2022-06-12
+CUS-0795,Customer 0795,Consumer,Sao Paulo,BR,Latin America,-23.55,-46.63,2023-04-06
+CUS-0796,Customer 0796,Consumer,Berlin,DE,Europe,52.52,13.4,2023-05-14
+CUS-0797,Customer 0797,Small Business,Toronto,CA,North America,43.65,-79.38,2023-11-04
+CUS-0798,Customer 0798,Consumer,New York,US,North America,40.71,-74.01,2024-07-22
+CUS-0799,Customer 0799,Consumer,New York,US,North America,40.71,-74.01,2023-04-30
+CUS-0800,Customer 0800,Consumer,Toronto,CA,North America,43.65,-79.38,2024-04-15

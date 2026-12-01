@@ -1,0 +1,120 @@
+category,product_id,product_name,quantity,share,fc_2026_12,fc_2027_01,fc_2027_02,fc_3m_units,stock_on_hand,projected_gap_units,unit_cost,gap_cost
+Home & Kitchen,PRD-0017,Air Fryer Plus,6744,0.5,1366.1,1334.0,1208.4,3908.6,2875.0,1034.0,33.7,34887.2
+Grocery & Gourmet,PRD-0055,Tea Box Basic,1812,0.3,496.5,452.2,489.8,1438.5,494.0,944.0,16.4,15481.6
+Sports & Outdoors,PRD-0095,Dumbbell Set Plus,1802,0.4,415.5,361.0,309.2,1085.7,248.0,838.0,34.9,29279.7
+Electronics,PRD-0014,Smartwatch Plus,1590,0.2,298.9,290.1,199.1,788.0,463.0,325.0,136.9,44495.8
+Office Supplies,PRD-0120,Stapler Set Pro,1356,0.2,204.9,302.8,214.1,721.8,224.0,498.0,5.2,2564.7
+Grocery & Gourmet,PRD-0054,Protein Bars Pro,864,0.1,236.8,215.6,233.5,685.9,366.0,320.0,4.8,1539.2
+Grocery & Gourmet,PRD-0056,Tea Box Plus,854,0.1,234.0,213.1,230.8,678.0,233.0,445.0,9.4,4205.2
+Toys & Games,PRD-0065,Board Game Plus,1040,0.2,306.8,105.5,231.3,643.6,156.0,488.0,15.3,7451.8
+Home & Kitchen,PRD-0027,Vacuum Bottle Pro,1102,0.1,223.2,218.0,197.5,638.7,432.0,207.0,52.2,10815.8
+Grocery & Gourmet,PRD-0050,Olive Oil Plus,621,0.1,170.2,155.0,167.9,493.0,140.0,353.0,16.7,5888.0
+Office Supplies,PRD-0116,Printer Paper Plus,892,0.2,134.8,199.2,140.8,474.8,214.0,261.0,65.1,17001.5
+Apparel,PRD-0037,Sneakers Basic,1040,0.2,181.6,166.4,100.8,448.9,57.0,392.0,40.4,15856.4
+Home & Kitchen,PRD-0016,Air Fryer Basic,721,0.1,146.1,142.6,129.2,417.9,490.0,0.0,24.8,0.0
+Home & Kitchen,PRD-0020,Blender Plus,673,0.1,136.3,133.1,120.6,390.0,133.0,257.0,37.9,9745.4
+Office Supplies,PRD-0107,Notebook Pack Plus,728,0.1,110.0,162.6,114.9,387.5,167.0,221.0,89.8,19850.2
+Sports & Outdoors,PRD-0094,Dumbbell Set Basic,638,0.1,147.1,127.8,109.5,384.4,191.0,193.0,43.7,8430.2
+Sports & Outdoors,PRD-0098,Camping Tent Plus,635,0.1,146.4,127.2,109.0,382.6,198.0,185.0,58.0,10728.2
+Apparel,PRD-0031,Jacket Basic,880,0.2,153.7,140.8,85.3,379.8,197.0,183.0,27.8,5085.6
+Home & Kitchen,PRD-0024,Cookware Set Pro,610,0.0,123.6,120.7,109.3,353.5,142.0,212.0,27.9,5906.3
+Grocery & Gourmet,PRD-0048,Coffee Beans Pro,433,0.1,118.6,108.0,117.0,343.7,54.0,290.0,14.0,4071.6
+Toys & Games,PRD-0072,Puzzle 1000pc Pro,552,0.1,162.8,56.0,122.8,341.6,104.0,238.0,16.0,3800.9
+Electronics,PRD-0015,Smartwatch Pro,683,0.1,128.4,124.6,85.5,338.5,165.0,174.0,36.7,6385.8
+Office Supplies,PRD-0114,Desk Lamp Pro,632,0.1,95.5,141.1,99.8,336.4,60.0,276.0,26.9,7418.9
+Electronics,PRD-0013,Smartwatch Basic,607,0.1,114.1,110.7,76.0,300.8,124.0,177.0,73.5,13009.5
+Home & Kitchen,PRD-0028,Knife Set Basic,515,0.0,104.3,101.9,92.3,298.5,21.0,277.0,34.9,9656.2
+Home & Kitchen,PRD-0026,Vacuum Bottle Plus,510,0.0,103.3,100.9,91.4,295.6,149.0,147.0,89.2,13113.9
+Electronics,PRD-0008,Power Bank Plus,580,0.1,109.0,105.8,72.6,287.5,144.0,143.0,98.3,14062.6
+Sports & Outdoors,PRD-0097,Camping Tent Basic,461,0.1,106.3,92.4,79.1,277.7,162.0,116.0,34.4,3993.9
+Toys & Games,PRD-0064,Board Game Basic,426,0.1,125.7,43.2,94.8,263.6,165.0,99.0,13.0,1288.0
+Home & Kitchen,PRD-0025,Vacuum Bottle Basic,448,0.0,90.8,88.6,80.3,259.6,72.0,188.0,71.3,13402.5
+Toys & Games,PRD-0073,Plush Toy Basic,418,0.1,123.3,42.4,93.0,258.7,70.0,189.0,24.0,4537.9
+Toys & Games,PRD-0061,Building Blocks Basic,397,0.1,117.1,40.3,88.3,245.7,178.0,68.0,25.4,1728.6
+Office Supplies,PRD-0119,Stapler Set Plus,458,0.1,69.2,102.3,72.3,243.8,86.0,158.0,33.8,5345.1
+Apparel,PRD-0035,Denim Jeans Plus,561,0.1,98.0,89.7,54.4,242.1,72.0,170.0,22.6,3838.6
+Electronics,PRD-0006,Smart Speaker Pro,454,0.1,85.3,82.8,56.8,225.0,278.0,0.0,81.9,0.0
+Office Supplies,PRD-0108,Notebook Pack Pro,422,0.1,63.8,94.2,66.6,224.6,159.0,66.0,86.9,5738.0
+Office Supplies,PRD-0113,Desk Lamp Plus,406,0.1,61.4,90.7,64.1,216.1,54.0,162.0,15.6,2528.8
+Health & Beauty,PRD-0077,Face Serum Plus,420,0.1,64.2,80.2,68.4,212.8,158.0,55.0,30.5,1675.8
+Electronics,PRD-0012,Webcam Pro,400,0.1,75.2,73.0,50.1,198.2,54.0,144.0,187.0,26932.3
+Health & Beauty,PRD-0089,Sunscreen Plus,384,0.1,58.7,73.3,62.5,194.5,91.0,104.0,7.1,741.5
+Electronics,PRD-0009,Power Bank Pro,383,0.1,72.0,69.9,48.0,189.8,58.0,132.0,143.8,18986.9
+Sports & Outdoors,PRD-0093,Yoga Mat Pro,309,0.1,71.2,61.9,53.0,186.2,150.0,36.0,82.5,2968.9
+Health & Beauty,PRD-0083,Vitamin Pack Plus,364,0.1,55.6,69.5,59.3,184.4,53.0,131.0,32.1,4210.3
+Grocery & Gourmet,PRD-0049,Olive Oil Basic,226,0.0,61.9,56.4,61.1,179.4,100.0,79.0,17.1,1352.5
+Grocery & Gourmet,PRD-0058,Snack Hamper Basic,220,0.0,60.3,54.9,59.5,174.6,23.0,152.0,15.4,2348.4
+Health & Beauty,PRD-0082,Vitamin Pack Basic,334,0.1,51.0,63.8,54.4,169.2,34.0,135.0,22.4,3020.0
+Apparel,PRD-0040,T-Shirt Pack Basic,392,0.1,68.5,62.7,38.0,169.2,88.0,81.0,29.5,2391.9
+Apparel,PRD-0036,Denim Jeans Pro,387,0.1,67.6,61.9,37.5,167.0,183.0,0.0,56.8,0.0
+Health & Beauty,PRD-0090,Sunscreen Pro,328,0.1,50.1,62.6,53.4,166.1,86.0,80.0,37.5,2998.4
+Toys & Games,PRD-0067,RC Car Basic,268,0.1,79.1,27.2,59.6,165.9,24.0,142.0,29.7,4214.6
+Toys & Games,PRD-0075,Plush Toy Pro,261,0.1,77.0,26.5,58.1,161.5,113.0,49.0,20.4,998.1
+Apparel,PRD-0044,Hoodie Plus,374,0.1,65.3,59.8,36.3,161.4,69.0,92.0,37.0,3408.6
+Apparel,PRD-0039,Sneakers Pro,370,0.1,64.6,59.2,35.9,159.7,95.0,65.0,14.5,941.8
+Grocery & Gourmet,PRD-0060,Snack Hamper Pro,200,0.0,54.8,49.9,54.1,158.8,6.0,153.0,24.9,3811.2
+Electronics,PRD-0011,Webcam Plus,309,0.0,58.1,56.4,38.7,153.1,43.0,110.0,69.2,7613.1
+Health & Beauty,PRD-0081,Shampoo Pro,302,0.1,46.2,57.6,49.2,153.0,183.0,0.0,25.0,0.0
+Toys & Games,PRD-0071,Puzzle 1000pc Plus,247,0.1,72.9,25.1,54.9,152.9,50.0,103.0,9.5,979.5
+Electronics,PRD-0005,Smart Speaker Plus,308,0.0,57.9,56.2,38.6,152.6,2.0,151.0,76.0,11483.6
+Electronics,PRD-0001,Headphones Basic,297,0.0,55.8,54.2,37.2,147.2,20.0,127.0,31.3,3970.0
+Grocery & Gourmet,PRD-0046,Coffee Beans Basic,178,0.0,48.8,44.4,48.1,141.3,59.0,82.0,13.1,1076.7
+Home & Kitchen,PRD-0030,Knife Set Pro,240,0.0,48.6,47.5,43.0,139.1,55.0,84.0,35.2,2958.5
+Apparel,PRD-0032,Jacket Plus,322,0.1,56.2,51.5,31.2,139.0,240.0,0.0,17.9,0.0
+Grocery & Gourmet,PRD-0059,Snack Hamper Plus,174,0.0,47.7,43.4,47.0,138.1,113.0,25.0,3.0,74.5
+Toys & Games,PRD-0063,Building Blocks Pro,219,0.1,64.6,22.2,48.7,135.5,91.0,45.0,50.6,2279.2
+Home & Kitchen,PRD-0018,Air Fryer Pro,231,0.0,46.8,45.7,41.4,133.9,130.0,4.0,98.6,394.3
+Electronics,PRD-0003,Headphones Pro,265,0.0,49.8,48.3,33.2,131.3,54.0,77.0,74.7,5754.2
+Electronics,PRD-0004,Smart Speaker Basic,261,0.0,49.1,47.6,32.7,129.4,38.0,91.0,83.8,7626.7
+Electronics,PRD-0002,Headphones Plus,258,0.0,48.5,47.1,32.3,127.9,32.0,96.0,85.3,8191.7
+Sports & Outdoors,PRD-0102,Cycling Helmet Pro,200,0.0,46.1,40.1,34.3,120.5,57.0,63.0,91.6,5770.8
+Office Supplies,PRD-0115,Printer Paper Basic,225,0.0,34.0,50.2,35.5,119.8,16.0,104.0,2.0,202.8
+Sports & Outdoors,PRD-0105,Water Bottle Pro,197,0.0,45.4,39.5,33.8,118.7,34.0,85.0,44.5,3783.4
+Health & Beauty,PRD-0080,Shampoo Plus,229,0.1,35.0,43.7,37.3,116.0,17.0,99.0,23.8,2354.2
+Apparel,PRD-0043,Hoodie Basic,261,0.0,45.6,41.8,25.3,112.6,97.0,16.0,5.1,81.4
+Home & Kitchen,PRD-0019,Blender Basic,194,0.0,39.3,38.4,34.8,112.4,28.0,84.0,16.5,1384.3
+Office Supplies,PRD-0112,Desk Lamp Basic,210,0.0,31.7,46.9,33.2,111.8,48.0,64.0,29.0,1856.0
+Sports & Outdoors,PRD-0096,Dumbbell Set Pro,181,0.0,41.7,36.3,31.1,109.1,36.0,73.0,78.2,5711.5
+Home & Kitchen,PRD-0029,Knife Set Plus,186,0.0,37.7,36.8,33.3,107.8,65.0,43.0,22.8,982.1
+Office Supplies,PRD-0106,Notebook Pack Basic,201,0.0,30.4,44.9,31.7,107.0,10.0,97.0,53.7,5212.8
+Health & Beauty,PRD-0087,Trimmer Pro,209,0.1,31.9,39.9,34.0,105.9,64.0,42.0,15.7,661.1
+Grocery & Gourmet,PRD-0053,Protein Bars Plus,127,0.0,34.8,31.7,34.3,100.8,32.0,69.0,21.6,1487.6
+Home & Kitchen,PRD-0021,Blender Pro,172,0.0,34.8,34.0,30.8,99.7,8.0,92.0,92.7,8529.3
+Health & Beauty,PRD-0076,Face Serum Basic,188,0.1,28.7,35.9,30.6,95.2,97.0,0.0,12.0,0.0
+Apparel,PRD-0041,T-Shirt Pack Plus,210,0.0,36.7,33.6,20.4,90.6,20.0,71.0,15.4,1092.7
+Apparel,PRD-0034,Denim Jeans Basic,205,0.0,35.8,32.8,19.9,88.5,20.0,68.0,7.1,481.4
+Health & Beauty,PRD-0088,Sunscreen Basic,171,0.1,26.1,32.6,27.8,86.6,0.0,87.0,17.7,1538.2
+Home & Kitchen,PRD-0023,Cookware Set Plus,146,0.0,29.6,28.9,26.2,84.6,43.0,42.0,8.9,373.0
+Office Supplies,PRD-0110,Ergonomic Chair Plus,148,0.0,22.4,33.1,23.4,78.8,13.0,66.0,39.4,2601.7
+Grocery & Gourmet,PRD-0057,Tea Box Pro,98,0.0,26.9,24.5,26.5,77.8,5.0,73.0,20.2,1471.7
+Home & Kitchen,PRD-0022,Cookware Set Basic,126,0.0,25.5,24.9,22.6,73.0,31.0,42.0,52.7,2212.1
+Toys & Games,PRD-0070,Puzzle 1000pc Basic,115,0.0,33.9,11.7,25.6,71.2,76.0,0.0,16.1,0.0
+Toys & Games,PRD-0062,Building Blocks Plus,109,0.0,32.2,11.1,24.2,67.5,10.0,57.0,40.7,2321.0
+Office Supplies,PRD-0109,Ergonomic Chair Basic,125,0.0,18.9,27.9,19.7,66.5,1.0,66.0,29.0,1916.6
+Sports & Outdoors,PRD-0100,Cycling Helmet Basic,104,0.0,24.0,20.8,17.8,62.7,58.0,5.0,4.8,24.2
+Apparel,PRD-0042,T-Shirt Pack Pro,145,0.0,25.3,23.2,14.1,62.6,39.0,24.0,36.4,872.4
+Health & Beauty,PRD-0086,Trimmer Plus,117,0.0,17.9,22.3,19.0,59.3,29.0,30.0,38.5,1155.3
+Office Supplies,PRD-0117,Printer Paper Pro,110,0.0,16.6,24.6,17.4,58.6,2.0,57.0,126.2,7194.0
+Grocery & Gourmet,PRD-0047,Coffee Beans Plus,73,0.0,20.0,18.2,19.7,58.0,76.0,0.0,19.3,0.0
+Apparel,PRD-0033,Jacket Pro,120,0.0,21.0,19.2,11.6,51.8,20.0,32.0,49.2,1572.8
+Toys & Games,PRD-0069,RC Car Pro,70,0.0,20.6,7.1,15.6,43.3,50.0,0.0,58.4,0.0
+Apparel,PRD-0045,Hoodie Pro,99,0.0,17.3,15.8,9.6,42.7,32.0,11.0,38.2,420.4
+Sports & Outdoors,PRD-0099,Camping Tent Pro,69,0.0,15.9,13.8,11.8,41.6,21.0,21.0,13.6,285.2
+Health & Beauty,PRD-0079,Shampoo Basic,78,0.0,11.9,14.9,12.7,39.5,73.0,0.0,7.0,0.0
+Toys & Games,PRD-0066,Board Game Pro,63,0.0,18.6,6.4,14.0,39.0,41.0,0.0,9.7,0.0
+Sports & Outdoors,PRD-0092,Yoga Mat Plus,62,0.0,14.3,12.4,10.6,37.4,8.0,29.0,17.9,518.8
+Apparel,PRD-0038,Sneakers Plus,79,0.0,13.8,12.6,7.7,34.1,13.0,21.0,22.7,476.5
+Electronics,PRD-0007,Power Bank Basic,54,0.0,10.2,9.9,6.8,26.8,15.0,12.0,68.3,819.1
+Electronics,PRD-0010,Webcam Basic,52,0.0,9.8,9.5,6.5,25.8,74.0,0.0,76.8,0.0
+Health & Beauty,PRD-0078,Face Serum Pro,48,0.0,7.3,9.2,7.8,24.3,15.0,9.0,18.3,164.7
+Grocery & Gourmet,PRD-0051,Olive Oil Pro,23,0.0,6.3,5.7,6.2,18.3,0.0,18.0,5.8,104.8
+Sports & Outdoors,PRD-0101,Cycling Helmet Plus,30,0.0,6.9,6.0,5.1,18.1,5.0,13.0,17.7,230.4
+Grocery & Gourmet,PRD-0052,Protein Bars Basic,20,0.0,5.5,5.0,5.4,15.9,0.0,16.0,9.4,151.0
+Sports & Outdoors,PRD-0104,Water Bottle Plus,23,0.0,5.3,4.6,3.9,13.9,0.0,14.0,23.7,332.1
+Office Supplies,PRD-0118,Stapler Set Basic,24,0.0,3.6,5.4,3.8,12.8,13.0,0.0,25.2,0.0
+Health & Beauty,PRD-0085,Trimmer Basic,24,0.0,3.7,4.6,3.9,12.2,12.0,0.0,17.6,0.0
+Sports & Outdoors,PRD-0103,Water Bottle Basic,17,0.0,3.9,3.4,2.9,10.2,0.0,10.0,4.4,44.4
+Health & Beauty,PRD-0084,Vitamin Pack Pro,10,0.0,1.5,1.9,1.6,5.1,0.0,5.0,8.8,44.0
+Toys & Games,PRD-0074,Plush Toy Plus,5,0.0,1.5,0.5,1.1,3.1,14.0,0.0,43.3,0.0
+Office Supplies,PRD-0111,Ergonomic Chair Pro,5,0.0,0.8,1.1,0.8,2.7,0.0,3.0,104.4,313.3
+Sports & Outdoors,PRD-0091,Yoga Mat Basic,4,0.0,0.9,0.8,0.7,2.4,10.0,0.0,40.3,0.0

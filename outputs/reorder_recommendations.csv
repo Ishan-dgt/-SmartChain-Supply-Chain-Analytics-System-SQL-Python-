@@ -1,0 +1,304 @@
+inventory_id,product_id,product_name,warehouse_id,supplier_name,stock_on_hand,open_po_qty,avg_daily_demand,lead_time,calc_safety_stock,calc_reorder_point,reorder_qty,reorder_cost,days_of_cover,priority
+INV-0023,PRD-0005,Smart Speaker Plus,WH-01,Ardent Trading Co.,0,0.0,3.13,13.26,71.0,113.0,207,15742.35,0.0,P1 - Stocked out
+INV-0025,PRD-0005,Smart Speaker Plus,WH-08,Ardent Trading Co.,0,0.0,0.22,13.26,18.0,21.0,28,2129.4,0.0,P1 - Stocked out
+INV-0045,PRD-0009,Power Bank Pro,WH-02,Prime Goods,0,0.0,0.11,27.64,30.0,34.0,38,5465.92,0.0,P1 - Stocked out
+INV-0050,PRD-0009,Power Bank Pro,WH-07,Prime Goods,0,0.0,0.83,27.64,48.0,72.0,97,13952.48,0.0,P1 - Stocked out
+INV-0121,PRD-0019,Blender Basic,WH-04,Ardent Goods,0,0.0,0.17,20.08,28.0,32.0,37,609.76,0.0,P1 - Stocked out
+INV-0124,PRD-0019,Blender Basic,WH-08,Ardent Goods,0,0.0,0.69,20.08,42.0,56.0,77,1268.96,0.0,P1 - Stocked out
+INV-0148,PRD-0024,Cookware Set Pro,WH-06,Falcon Components,0,0.0,1.02,13.5,42.0,56.0,87,2423.82,0.0,P1 - Stocked out
+INV-0152,PRD-0025,Vacuum Bottle Basic,WH-04,Apex Components,0,0.0,2.26,15.39,93.0,128.0,196,13972.84,0.0,P1 - Stocked out
+INV-0176,PRD-0028,Knife Set Basic,WH-05,Global Industries,0,0.0,0.06,11.24,8.0,9.0,11,383.46,0.0,P1 - Stocked out
+INV-0200,PRD-0032,Jacket Plus,WH-01,Summit Industries,0,0.0,0.08,30.1,0.0,3.0,6,107.64,0.0,P1 - Stocked out
+INV-0231,PRD-0037,Sneakers Basic,WH-02,Lotus Supplies,0,0.0,0.4,35.68,41.0,56.0,68,2750.6,0.0,P1 - Stocked out
+INV-0232,PRD-0037,Sneakers Basic,WH-03,Lotus Supplies,0,0.0,1.06,35.68,99.0,137.0,169,6836.05,0.0,P1 - Stocked out
+INV-0325,PRD-0055,Tea Box Basic,WH-06,Nova Manufacturing,0,0.0,0.16,26.56,27.0,32.0,37,606.8,0.0,P1 - Stocked out
+INV-0337,PRD-0058,Snack Hamper Basic,WH-01,Lotus Supplies,0,0.0,0.01,35.68,22.0,23.0,24,370.8,0.0,P1 - Stocked out
+INV-0353,PRD-0060,Snack Hamper Pro,WH-06,Orient Industries,0,0.0,0.03,8.43,28.0,29.0,30,747.3,0.0,P1 - Stocked out
+INV-0366,PRD-0063,Building Blocks Pro,WH-02,Lotus Partners,0,0.0,0.01,4.13,0.0,1.0,2,101.3,0.0,P1 - Stocked out
+INV-0381,PRD-0065,Board Game Plus,WH-02,Apex Components,0,0.0,1.73,15.39,76.0,103.0,155,2366.85,0.0,P1 - Stocked out
+INV-0418,PRD-0073,Plush Toy Basic,WH-07,Prime Goods,0,0.0,0.07,27.64,6.0,8.0,10,240.1,0.0,P1 - Stocked out
+INV-0449,PRD-0080,Shampoo Plus,WH-02,Vertex Trading Co.,0,0.0,0.04,11.36,57.0,58.0,60,1426.8,0.0,P1 - Stocked out
+INV-0450,PRD-0080,Shampoo Plus,WH-03,Vertex Trading Co.,0,0.0,0.88,11.36,52.0,62.0,89,2116.42,0.0,P1 - Stocked out
+INV-0452,PRD-0080,Shampoo Plus,WH-07,Vertex Trading Co.,0,0.0,0.01,11.36,0.0,1.0,2,47.56,0.0,P1 - Stocked out
+INV-0466,PRD-0082,Vitamin Pack Basic,WH-06,Apex Components,0,0.0,1.31,15.39,68.0,89.0,129,2885.73,0.0,P1 - Stocked out
+INV-0525,PRD-0095,Dumbbell Set Plus,WH-05,Nova Components,0,0.0,2.58,6.29,42.0,59.0,137,4786.78,0.0,P1 - Stocked out
+INV-0547,PRD-0099,Camping Tent Pro,WH-03,Lotus Partners,0,0.0,0.08,4.13,2.0,3.0,6,81.48,0.0,P1 - Stocked out
+INV-0585,PRD-0110,Ergonomic Chair Plus,WH-04,Sunrise Partners,0,0.0,0.21,24.95,0.0,6.0,13,512.46,0.0,P1 - Stocked out
+INV-0606,PRD-0114,Desk Lamp Pro,WH-08,Prime Trading Co.,0,0.0,1.32,12.2,0.0,17.0,57,1532.16,0.0,P1 - Stocked out
+INV-0621,PRD-0119,Stapler Set Plus,WH-03,Lotus Partners,0,0.0,0.08,4.13,3.0,4.0,7,236.81,0.0,P1 - Stocked out
+INV-0627,PRD-0120,Stapler Set Pro,WH-01,Ardent Goods,0,0.0,0.57,20.08,120.0,132.0,149,767.35,0.0,P1 - Stocked out
+INV-0051,PRD-0009,Power Bank Pro,WH-08,Prime Goods,0,0.0,0.0,27.64,8.0,8.0,8,1150.72,,P1 - Stocked out
+INV-0131,PRD-0020,Blender Plus,WH-07,Nova Components,0,0.0,0.0,6.29,15.0,15.0,15,568.8,,P1 - Stocked out
+INV-0214,PRD-0034,Denim Jeans Basic,WH-06,Summit Logistics Ltd,0,0.0,0.0,6.57,112.0,112.0,112,792.96,,P1 - Stocked out
+INV-0216,PRD-0034,Denim Jeans Basic,WH-08,Summit Logistics Ltd,0,0.0,0.0,6.57,29.0,29.0,29,205.32,,P1 - Stocked out
+INV-0239,PRD-0038,Sneakers Plus,WH-03,Titan Trading Co.,0,40.0,0.0,31.2,64.0,64.0,24,544.56,,P1 - Stocked out
+INV-0303,PRD-0050,Olive Oil Plus,WH-04,Falcon Components,0,0.0,0.0,13.5,119.0,119.0,119,1984.92,,P1 - Stocked out
+INV-0578,PRD-0108,Notebook Pack Pro,WH-05,Apex Manufacturing,0,0.0,0.0,27.49,255.0,255.0,255,22169.7,,P1 - Stocked out
+INV-0407,PRD-0072,Puzzle 1000pc Pro,WH-04,Summit Logistics Ltd,1,0.0,1.78,6.57,63.0,75.0,128,2044.16,0.56,P2 - Below half lead time
+INV-0062,PRD-0011,Webcam Plus,WH-08,Lotus Partners,1,0.0,0.97,4.13,63.0,67.0,95,6574.95,1.03,P2 - Below half lead time
+INV-0613,PRD-0116,Printer Paper Plus,WH-05,Crest Logistics Ltd,2,0.0,1.26,8.64,73.0,84.0,120,7816.8,1.59,P2 - Below half lead time
+INV-0233,PRD-0037,Sneakers Basic,WH-04,Lotus Supplies,3,0.0,1.68,35.68,83.0,143.0,191,7725.95,1.79,P2 - Below half lead time
+INV-0030,PRD-0006,Smart Speaker Pro,WH-05,Bluewave Manufacturing,1,0.0,0.56,8.36,39.0,44.0,60,4915.8,1.8,P2 - Below half lead time
+INV-0597,PRD-0113,Desk Lamp Plus,WH-06,Horizon Trading Co.,3,0.0,1.47,12.32,42.0,61.0,102,1592.22,2.05,P2 - Below half lead time
+INV-0122,PRD-0019,Blender Basic,WH-05,Ardent Goods,3,0.0,1.4,20.08,93.0,122.0,161,2653.28,2.14,P2 - Below half lead time
+INV-0132,PRD-0020,Blender Plus,WH-08,Nova Components,5,0.0,1.92,6.29,52.0,65.0,118,4474.56,2.6,P2 - Below half lead time
+INV-0331,PRD-0056,Tea Box Plus,WH-04,Crest Logistics Ltd,2,0.0,0.64,8.64,48.0,54.0,72,680.4,3.1,P2 - Below half lead time
+INV-0354,PRD-0060,Snack Hamper Pro,WH-07,Orient Industries,2,0.0,0.58,8.43,29.0,34.0,50,1245.5,3.46,P2 - Below half lead time
+INV-0037,PRD-0008,Power Bank Plus,WH-02,Everest Partners,4,0.0,1.14,15.3,56.0,74.0,105,10325.7,3.5,P2 - Below half lead time
+INV-0173,PRD-0028,Knife Set Basic,WH-02,Global Industries,1,0.0,0.27,11.24,0.0,3.0,10,348.6,3.75,P2 - Below half lead time
+INV-0328,PRD-0056,Tea Box Plus,WH-01,Crest Logistics Ltd,8,0.0,2.1,8.64,58.0,77.0,132,1247.4,3.81,P2 - Below half lead time
+INV-0292,PRD-0048,Coffee Beans Pro,WH-07,Everest Supplies,5,0.0,1.3,7.96,83.0,94.0,128,1797.12,3.85,P2 - Below half lead time
+INV-0230,PRD-0037,Sneakers Basic,WH-01,Lotus Supplies,9,0.0,1.98,35.68,151.0,222.0,273,11042.85,4.55,P2 - Below half lead time
+INV-0486,PRD-0089,Sunscreen Plus,WH-02,Apex Manufacturing,3,0.0,0.62,27.49,40.0,58.0,74,527.62,4.82,P2 - Below half lead time
+INV-0269,PRD-0044,Hoodie Plus,WH-01,Vertex Goods,5,0.0,0.92,11.74,37.0,48.0,71,2630.55,5.42,P2 - Below half lead time
+INV-0605,PRD-0114,Desk Lamp Pro,WH-07,Prime Trading Co.,9,0.0,1.62,12.2,138.0,158.0,198,5322.24,5.55,P2 - Below half lead time
+INV-0298,PRD-0049,Olive Oil Basic,WH-07,Everest Partners,3,0.0,0.53,15.3,30.0,39.0,52,890.24,5.62,P2 - Below half lead time
+INV-0434,PRD-0077,Face Serum Plus,WH-04,Falcon Components,5,0.0,0.82,13.5,71.0,83.0,103,3138.41,6.08,P2 - Below half lead time
+INV-0064,PRD-0012,Webcam Pro,WH-02,Ardent Goods,6,0.0,0.82,20.08,77.0,94.0,113,21134.39,7.3,P2 - Below half lead time
+INV-0180,PRD-0029,Knife Set Plus,WH-01,Pioneer Partners,5,0.0,0.62,21.31,60.0,74.0,88,2009.92,8.04,P2 - Below half lead time
+INV-0234,PRD-0037,Sneakers Basic,WH-05,Lotus Supplies,12,40.0,1.36,35.68,99.0,148.0,137,5541.65,8.85,P2 - Below half lead time
+INV-0489,PRD-0089,Sunscreen Plus,WH-05,Apex Manufacturing,5,0.0,0.56,27.49,0.0,16.0,28,199.64,9.0,P2 - Below half lead time
+INV-0044,PRD-0009,Power Bank Pro,WH-01,Prime Goods,8,0.0,0.83,27.64,119.0,143.0,160,23014.4,9.6,P2 - Below half lead time
+INV-0340,PRD-0058,Snack Hamper Basic,WH-05,Lotus Supplies,6,0.0,0.6,35.68,63.0,85.0,97,1498.65,10.0,P2 - Below half lead time
+INV-0485,PRD-0089,Sunscreen Plus,WH-01,Apex Manufacturing,5,0.0,0.47,27.49,37.0,50.0,59,420.67,10.71,P2 - Below half lead time
+INV-0562,PRD-0105,Water Bottle Pro,WH-02,Sunrise Partners,13,0.0,1.21,24.95,122.0,153.0,177,7878.27,10.73,P2 - Below half lead time
+INV-0416,PRD-0073,Plush Toy Basic,WH-05,Prime Goods,15,0.0,1.26,27.64,67.0,102.0,125,3001.25,11.95,P2 - Below half lead time
+INV-0206,PRD-0032,Jacket Plus,WH-07,Summit Industries,8,0.0,0.63,30.1,100.0,120.0,131,2350.14,12.63,P2 - Below half lead time
+INV-0202,PRD-0032,Jacket Plus,WH-03,Summit Industries,9,0.0,0.71,30.1,59.0,81.0,94,1686.36,12.66,P2 - Below half lead time
+INV-0316,PRD-0054,Protein Bars Pro,WH-05,Zenith Industries,8,0.0,0.62,38.58,59.0,84.0,95,456.95,12.86,P2 - Below half lead time
+INV-0513,PRD-0094,Dumbbell Set Basic,WH-01,Meridian Manufacturing,14,0.0,1.07,30.24,107.0,140.0,158,6901.44,13.12,P2 - Below half lead time
+INV-0330,PRD-0056,Tea Box Plus,WH-03,Crest Logistics Ltd,9,0.0,1.86,8.64,76.0,93.0,140,1323.0,4.85,P3 - Below reorder point
+INV-0617,PRD-0117,Printer Paper Pro,WH-03,Lotus Partners,2,0.0,0.41,4.13,26.0,28.0,39,4922.19,4.86,P3 - Below reorder point
+INV-0175,PRD-0028,Knife Set Basic,WH-04,Global Industries,1,0.0,0.18,11.24,11.0,13.0,18,627.48,5.62,P3 - Below reorder point
+INV-0160,PRD-0026,Vacuum Bottle Plus,WH-05,Summit Logistics Ltd,1,0.0,0.17,6.57,0.0,2.0,6,535.26,6.0,P3 - Below reorder point
+INV-0409,PRD-0072,Puzzle 1000pc Pro,WH-06,Summit Logistics Ltd,10,0.0,1.66,6.57,56.0,67.0,107,1708.79,6.04,P3 - Below reorder point
+INV-0411,PRD-0072,Puzzle 1000pc Pro,WH-08,Summit Logistics Ltd,4,0.0,0.64,6.57,15.0,20.0,36,574.92,6.21,P3 - Below reorder point
+INV-0172,PRD-0028,Knife Set Basic,WH-01,Global Industries,9,0.0,1.28,11.24,64.0,79.0,109,3799.74,7.04,P3 - Below reorder point
+INV-0410,PRD-0072,Puzzle 1000pc Pro,WH-07,Summit Logistics Ltd,6,0.0,0.84,6.57,19.0,25.0,45,718.65,7.11,P3 - Below reorder point
+INV-0545,PRD-0098,Camping Tent Plus,WH-07,Orient Industries,9,0.0,1.19,8.43,53.0,64.0,91,5277.09,7.57,P3 - Below reorder point
+INV-0011,PRD-0003,Headphones Pro,WH-02,Vertex Trading Co.,7,0.0,0.91,11.36,0.0,11.0,32,2391.36,7.68,P3 - Below reorder point
+INV-0607,PRD-0115,Printer Paper Basic,WH-01,Everest Partners,12,0.0,1.49,15.3,81.0,104.0,137,267.15,8.06,P3 - Below reorder point
+INV-0599,PRD-0113,Desk Lamp Plus,WH-08,Horizon Trading Co.,10,0.0,1.2,12.32,0.0,15.0,41,640.01,8.33,P3 - Below reorder point
+INV-0218,PRD-0035,Denim Jeans Plus,WH-02,Sunrise Supplies,7,0.0,0.83,15.23,0.0,13.0,31,699.98,8.4,P3 - Below reorder point
+INV-0193,PRD-0031,Jacket Basic,WH-02,Apex Components,9,0.0,1.04,15.39,39.0,56.0,79,2195.41,8.62,P3 - Below reorder point
+INV-0127,PRD-0020,Blender Plus,WH-03,Nova Components,8,0.0,0.92,6.29,30.0,36.0,56,2123.52,8.67,P3 - Below reorder point
+INV-0386,PRD-0065,Board Game Plus,WH-07,Apex Components,4,0.0,0.44,15.39,25.0,32.0,42,641.34,9.0,P3 - Below reorder point
+INV-0210,PRD-0033,Jacket Pro,WH-06,Falcon Manufacturing,12,0.0,1.28,17.02,0.0,22.0,49,2408.35,9.39,P3 - Below reorder point
+INV-0574,PRD-0107,Notebook Pack Plus,WH-08,Falcon Manufacturing,7,0.0,0.74,17.02,48.0,61.0,77,6916.14,9.4,P3 - Below reorder point
+INV-0186,PRD-0030,Knife Set Pro,WH-01,Vertex Goods,12,0.0,1.24,11.74,79.0,94.0,120,4226.4,9.64,P3 - Below reorder point
+INV-0465,PRD-0082,Vitamin Pack Basic,WH-05,Apex Components,12,0.0,1.21,15.39,74.0,93.0,118,2639.66,9.91,P3 - Below reorder point
+INV-0443,PRD-0079,Shampoo Basic,WH-03,Vertex Trading Co.,6,0.0,0.59,11.36,0.0,7.0,19,133.0,10.19,P3 - Below reorder point
+INV-0395,PRD-0067,RC Car Basic,WH-05,Zenith Logistics Ltd,4,0.0,0.39,16.11,63.0,70.0,78,2315.04,10.29,P3 - Below reorder point
+INV-0611,PRD-0116,Printer Paper Plus,WH-03,Crest Logistics Ltd,6,0.0,0.58,8.64,37.0,42.0,54,3517.56,10.38,P3 - Below reorder point
+INV-0101,PRD-0016,Air Fryer Basic,WH-08,Ardent Goods,11,0.0,1.06,20.08,139.0,161.0,182,4515.42,10.42,P3 - Below reorder point
+INV-0220,PRD-0035,Denim Jeans Plus,WH-04,Sunrise Supplies,15,0.0,1.43,15.23,45.0,67.0,95,2145.1,10.47,P3 - Below reorder point
+INV-0020,PRD-0004,Smart Speaker Basic,WH-06,Crest Industries,12,0.0,1.13,7.17,46.0,55.0,77,6453.37,10.59,P3 - Below reorder point
+INV-0086,PRD-0015,Smartwatch Pro,WH-01,Zenith Logistics Ltd,16,0.0,1.5,16.11,88.0,113.0,142,5211.4,10.67,P3 - Below reorder point
+INV-0603,PRD-0114,Desk Lamp Pro,WH-05,Prime Trading Co.,9,0.0,0.83,12.2,37.0,48.0,64,1720.32,10.8,P3 - Below reorder point
+INV-0125,PRD-0020,Blender Plus,WH-01,Nova Components,10,0.0,0.92,6.29,15.0,21.0,39,1478.88,10.84,P3 - Below reorder point
+INV-0003,PRD-0001,Headphones Basic,WH-03,Apex Components,1,0.0,0.09,15.39,5.0,7.0,9,281.34,11.25,P3 - Below reorder point
+INV-0007,PRD-0002,Headphones Plus,WH-01,Crest Industries,3,0.0,0.27,7.17,19.0,21.0,26,2218.58,11.25,P3 - Below reorder point
+INV-0092,PRD-0015,Smartwatch Pro,WH-07,Zenith Logistics Ltd,1,0.0,0.09,16.11,0.0,2.0,4,146.8,11.25,P3 - Below reorder point
+INV-0126,PRD-0020,Blender Plus,WH-02,Nova Components,19,0.0,1.67,6.29,43.0,54.0,85,3223.2,11.4,P3 - Below reorder point
+INV-0059,PRD-0011,Webcam Plus,WH-02,Lotus Partners,15,0.0,1.28,4.13,33.0,39.0,63,4360.23,11.74,P3 - Below reorder point
+INV-0117,PRD-0018,Air Fryer Pro,WH-08,Ardent Trading Co.,6,0.0,0.51,13.26,45.0,52.0,62,6111.96,11.74,P3 - Below reorder point
+INV-0174,PRD-0028,Knife Set Basic,WH-03,Global Industries,3,0.0,0.24,11.24,10.0,13.0,18,627.48,12.27,P3 - Below reorder point
+INV-0569,PRD-0107,Notebook Pack Plus,WH-03,Falcon Manufacturing,11,0.0,0.89,17.02,39.0,55.0,71,6377.22,12.38,P3 - Below reorder point
+INV-0217,PRD-0035,Denim Jeans Plus,WH-01,Sunrise Supplies,12,0.0,0.97,15.23,35.0,50.0,67,1512.86,12.41,P3 - Below reorder point
+INV-0155,PRD-0025,Vacuum Bottle Basic,WH-07,Apex Components,7,0.0,0.56,15.39,0.0,9.0,19,1354.51,12.6,P3 - Below reorder point
+INV-0067,PRD-0012,Webcam Pro,WH-05,Ardent Goods,10,0.0,0.79,20.08,110.0,126.0,140,26184.2,12.68,P3 - Below reorder point
+INV-0271,PRD-0044,Hoodie Plus,WH-03,Vertex Goods,5,0.0,0.38,11.74,15.0,20.0,27,1000.35,13.24,P3 - Below reorder point
+INV-0382,PRD-0065,Board Game Plus,WH-03,Apex Components,9,0.0,0.68,15.39,25.0,36.0,48,732.96,13.28,P3 - Below reorder point
+INV-0609,PRD-0116,Printer Paper Plus,WH-01,Crest Logistics Ltd,18,0.0,1.36,8.64,70.0,82.0,105,6839.7,13.28,P3 - Below reorder point
+INV-0158,PRD-0026,Vacuum Bottle Plus,WH-02,Summit Logistics Ltd,17,0.0,1.24,6.57,57.0,66.0,87,7761.27,13.66,P3 - Below reorder point
+INV-0477,PRD-0087,Trimmer Pro,WH-01,Zenith Logistics Ltd,29,0.0,2.12,16.11,111.0,146.0,181,2848.94,13.66,P3 - Below reorder point
+INV-0471,PRD-0083,Vitamin Pack Plus,WH-04,Sunrise Supplies,15,0.0,1.09,15.23,101.0,118.0,136,4371.04,13.78,P3 - Below reorder point
+INV-0243,PRD-0039,Sneakers Pro,WH-01,Lotus Partners,16,0.0,1.11,4.13,23.0,28.0,46,666.54,14.4,P3 - Below reorder point
+INV-0002,PRD-0001,Headphones Basic,WH-02,Apex Components,4,0.0,0.27,15.39,13.0,18.0,22,687.72,15.0,P3 - Below reorder point
+INV-0305,PRD-0050,Olive Oil Plus,WH-06,Falcon Components,1,0.0,0.07,13.5,4.0,5.0,6,100.08,15.0,P3 - Below reorder point
+INV-0509,PRD-0093,Yoga Mat Pro,WH-04,Lotus Partners,2,0.0,0.13,4.13,17.0,18.0,20,1649.4,15.0,P3 - Below reorder point
+INV-0222,PRD-0035,Denim Jeans Plus,WH-07,Sunrise Supplies,6,0.0,0.39,15.23,38.0,44.0,50,1129.0,15.43,P3 - Below reorder point
+INV-0528,PRD-0095,Dumbbell Set Plus,WH-08,Nova Components,22,0.0,1.38,6.29,31.0,40.0,60,2096.4,15.97,P3 - Below reorder point
+INV-0629,PRD-0120,Stapler Set Pro,WH-03,Ardent Goods,28,0.0,1.74,20.08,49.0,85.0,110,566.5,16.05,P3 - Below reorder point
+INV-0033,PRD-0006,Smart Speaker Pro,WH-08,Bluewave Manufacturing,7,0.0,0.43,8.36,19.0,23.0,29,2375.97,16.15,P3 - Below reorder point
+INV-0111,PRD-0018,Air Fryer Pro,WH-02,Ardent Trading Co.,6,0.0,0.37,13.26,32.0,37.0,42,4140.36,16.36,P3 - Below reorder point
+INV-0519,PRD-0094,Dumbbell Set Basic,WH-07,Meridian Manufacturing,8,0.0,0.49,30.24,34.0,49.0,56,2446.08,16.36,P3 - Below reorder point
+INV-0565,PRD-0106,Notebook Pack Basic,WH-03,Lotus Partners,4,0.0,0.24,4.13,12.0,14.0,18,967.32,16.36,P3 - Below reorder point
+INV-0521,PRD-0095,Dumbbell Set Plus,WH-01,Nova Components,12,0.0,0.72,6.29,25.0,30.0,40,1397.6,16.62,P3 - Below reorder point
+INV-0520,PRD-0094,Dumbbell Set Basic,WH-08,Meridian Manufacturing,15,0.0,0.89,30.24,190.0,217.0,229,10002.72,16.88,P3 - Below reorder point
+INV-0552,PRD-0100,Cycling Helmet Basic,WH-03,Orient Industries,4,0.0,0.23,8.43,12.0,14.0,17,82.45,17.14,P3 - Below reorder point
+INV-0306,PRD-0050,Olive Oil Plus,WH-07,Falcon Components,19,0.0,1.06,13.5,97.0,112.0,125,2085.0,18.0,P3 - Below reorder point
+INV-0523,PRD-0095,Dumbbell Set Plus,WH-03,Nova Components,4,0.0,0.22,6.29,26.0,28.0,31,1083.14,18.0,P3 - Below reorder point
+INV-0039,PRD-0008,Power Bank Plus,WH-04,Everest Partners,27,0.0,1.49,15.3,55.0,78.0,96,9440.64,18.13,P3 - Below reorder point
+INV-0417,PRD-0073,Plush Toy Basic,WH-06,Prime Goods,5,0.0,0.27,27.64,32.0,40.0,43,1032.43,18.75,P3 - Below reorder point
+INV-0071,PRD-0013,Smartwatch Basic,WH-02,Everest Supplies,10,0.0,0.51,7.96,10.0,15.0,21,1543.5,19.57,P3 - Below reorder point
+INV-0380,PRD-0065,Board Game Plus,WH-01,Apex Components,75,0.0,3.78,15.39,88.0,147.0,186,2840.22,19.85,P3 - Below reorder point
+INV-0204,PRD-0032,Jacket Plus,WH-05,Summit Industries,16,0.0,0.8,30.1,53.0,78.0,86,1542.84,20.0,P3 - Below reorder point
+INV-0192,PRD-0031,Jacket Basic,WH-01,Apex Components,39,0.0,1.92,15.39,66.0,96.0,115,3195.85,20.29,P3 - Below reorder point
+INV-0296,PRD-0049,Olive Oil Basic,WH-03,Everest Partners,25,0.0,1.21,15.3,72.0,91.0,103,1763.36,20.64,P3 - Below reorder point
+INV-0359,PRD-0061,Building Blocks Basic,WH-04,Lotus Supplies,14,0.0,0.67,35.68,78.0,102.0,108,2745.36,21.0,P3 - Below reorder point
+INV-0046,PRD-0009,Power Bank Pro,WH-03,Prime Goods,11,0.0,0.52,27.64,47.0,62.0,67,9637.28,21.06,P3 - Below reorder point
+INV-0038,PRD-0008,Power Bank Plus,WH-03,Everest Partners,9,0.0,0.42,15.3,28.0,35.0,39,3835.26,21.32,P3 - Below reorder point
+INV-0494,PRD-0090,Sunscreen Pro,WH-02,Nova Manufacturing,31,0.0,1.43,26.56,120.0,159.0,171,6409.08,21.63,P3 - Below reorder point
+INV-0290,PRD-0048,Coffee Beans Pro,WH-03,Everest Supplies,12,0.0,0.53,7.96,32.0,37.0,41,575.64,22.5,P3 - Below reorder point
+INV-0070,PRD-0013,Smartwatch Basic,WH-01,Everest Supplies,17,0.0,0.73,7.96,66.0,72.0,77,5659.5,23.18,P3 - Below reorder point
+INV-0196,PRD-0031,Jacket Basic,WH-05,Apex Components,38,0.0,1.57,15.39,60.0,85.0,94,2612.26,24.26,P3 - Below reorder point
+INV-0318,PRD-0054,Protein Bars Pro,WH-07,Zenith Industries,23,0.0,0.94,38.58,94.0,131.0,137,658.97,24.35,P3 - Below reorder point
+INV-0526,PRD-0095,Dumbbell Set Plus,WH-06,Nova Components,12,0.0,0.49,6.29,42.0,46.0,49,1712.06,24.55,P3 - Below reorder point
+INV-0006,PRD-0001,Headphones Basic,WH-08,Apex Components,5,0.0,0.2,15.39,64.0,68.0,69,2156.94,25.0,P3 - Below reorder point
+INV-0079,PRD-0014,Smartwatch Plus,WH-02,Global Logistics Ltd,32,0.0,1.26,29.19,81.0,118.0,124,16976.84,25.49,P3 - Below reorder point
+INV-0573,PRD-0107,Notebook Pack Plus,WH-07,Falcon Manufacturing,23,0.0,0.9,17.02,110.0,126.0,130,11676.6,25.56,P3 - Below reorder point
+INV-0262,PRD-0043,Hoodie Basic,WH-01,Orient Logistics Ltd,16,0.0,0.62,14.0,29.0,38.0,41,208.69,25.71,P3 - Below reorder point
+INV-0403,PRD-0071,Puzzle 1000pc Plus,WH-03,Pioneer Partners,16,0.0,0.62,21.31,56.0,70.0,73,694.23,25.71,P3 - Below reorder point
+INV-0041,PRD-0008,Power Bank Plus,WH-06,Everest Partners,23,0.0,0.88,15.3,37.0,51.0,55,5408.7,26.2,P3 - Below reorder point
+INV-0090,PRD-0015,Smartwatch Pro,WH-05,Zenith Logistics Ltd,33,0.0,1.24,16.11,55.0,76.0,81,2972.7,26.52,P3 - Below reorder point
+INV-0194,PRD-0031,Jacket Basic,WH-03,Apex Components,30,0.0,1.12,15.39,41.0,59.0,63,1750.77,26.73,P3 - Below reorder point
+INV-0108,PRD-0017,Air Fryer Plus,WH-07,Prime Goods,198,0.0,7.32,27.64,162.0,365.0,387,13057.38,27.04,P3 - Below reorder point
+INV-0516,PRD-0094,Dumbbell Set Basic,WH-04,Meridian Manufacturing,30,0.0,1.09,30.24,173.0,206.0,209,9129.12,27.55,P3 - Below reorder point
+INV-0238,PRD-0038,Sneakers Plus,WH-01,Titan Trading Co.,4,0.0,0.14,31.2,13.0,18.0,19,431.11,27.69,P3 - Below reorder point
+INV-0369,PRD-0063,Building Blocks Pro,WH-06,Lotus Partners,5,0.0,0.18,4.13,5.0,6.0,7,354.55,28.12,P3 - Below reorder point
+INV-0373,PRD-0064,Board Game Basic,WH-02,Falcon Manufacturing,31,0.0,1.09,17.02,55.0,74.0,76,988.76,28.47,P3 - Below reorder point
+INV-0618,PRD-0118,Stapler Set Basic,WH-04,Vertex Goods,13,0.0,0.46,11.74,19.0,25.0,26,655.2,28.54,P3 - Below reorder point
+INV-0080,PRD-0014,Smartwatch Plus,WH-03,Global Logistics Ltd,55,0.0,1.91,29.19,139.0,195.0,198,27108.18,28.78,P3 - Below reorder point
+INV-0032,PRD-0006,Smart Speaker Pro,WH-07,Bluewave Manufacturing,8,0.0,0.28,8.36,14.0,17.0,18,1474.74,28.8,P3 - Below reorder point
+INV-0106,PRD-0017,Air Fryer Plus,WH-05,Prime Goods,135,0.0,4.66,27.64,161.0,290.0,295,9953.3,29.0,P3 - Below reorder point
+INV-0029,PRD-0006,Smart Speaker Pro,WH-04,Bluewave Manufacturing,23,0.0,0.77,8.36,44.0,51.0,51,4178.43,30.0,P3 - Below reorder point
+INV-0436,PRD-0077,Face Serum Plus,WH-06,Falcon Components,28,0.0,0.93,13.5,54.0,67.0,67,2041.49,30.0,P3 - Below reorder point
+INV-0632,PRD-0120,Stapler Set Pro,WH-06,Ardent Goods,38,0.0,1.26,20.08,76.0,102.0,102,525.3,30.27,P3 - Below reorder point
+INV-0256,PRD-0041,T-Shirt Pack Plus,WH-01,Everest Supplies,16,0.0,0.52,7.96,24.0,29.0,29,446.31,30.64,P3 - Below reorder point
+INV-0315,PRD-0054,Protein Bars Pro,WH-04,Zenith Industries,48,0.0,1.56,38.58,84.0,145.0,144,692.64,30.86,P3 - Below reorder point
+INV-0035,PRD-0007,Power Bank Basic,WH-02,Bluewave Manufacturing,8,0.0,0.26,8.36,14.0,17.0,17,1160.42,31.3,P3 - Below reorder point
+INV-0534,PRD-0097,Camping Tent Basic,WH-02,Lotus Supplies,8,0.0,0.26,35.68,29.0,39.0,39,1342.77,31.3,P3 - Below reorder point
+INV-0040,PRD-0008,Power Bank Plus,WH-05,Everest Partners,22,0.0,0.7,15.3,34.0,45.0,44,4326.96,31.43,P3 - Below reorder point
+INV-0249,PRD-0039,Sneakers Pro,WH-08,Lotus Partners,7,0.0,0.22,4.13,29.0,30.0,30,434.7,31.5,P3 - Below reorder point
+INV-0078,PRD-0014,Smartwatch Plus,WH-01,Global Logistics Ltd,81,80.0,2.56,29.19,114.0,189.0,105,14375.55,31.7,P3 - Below reorder point
+INV-0114,PRD-0018,Air Fryer Pro,WH-05,Ardent Trading Co.,16,0.0,0.5,13.26,29.0,36.0,35,3450.3,32.0,P3 - Below reorder point
+INV-0542,PRD-0098,Camping Tent Plus,WH-04,Orient Industries,49,0.0,1.51,8.43,67.0,80.0,77,4465.23,32.43,P3 - Below reorder point
+INV-0143,PRD-0024,Cookware Set Pro,WH-01,Falcon Components,26,0.0,0.8,13.5,27.0,38.0,36,1002.96,32.5,P3 - Below reorder point
+INV-0376,PRD-0064,Board Game Basic,WH-05,Falcon Manufacturing,25,0.0,0.74,17.02,39.0,52.0,50,650.5,33.58,P3 - Below reorder point
+INV-0157,PRD-0026,Vacuum Bottle Plus,WH-01,Summit Logistics Ltd,44,0.0,1.3,6.57,58.0,67.0,62,5531.02,33.85,P3 - Below reorder point
+INV-0426,PRD-0076,Face Serum Basic,WH-01,Pioneer Partners,57,0.0,1.68,21.31,126.0,162.0,156,1876.68,33.97,P3 - Below reorder point
+INV-0205,PRD-0032,Jacket Plus,WH-06,Summit Industries,27,0.0,0.79,30.1,54.0,78.0,75,1345.5,34.23,P3 - Below reorder point
+INV-0072,PRD-0013,Smartwatch Basic,WH-03,Everest Supplies,5,0.0,0.14,7.96,14.0,16.0,16,1176.0,34.62,P3 - Below reorder point
+INV-0300,PRD-0050,Olive Oil Plus,WH-01,Falcon Components,21,0.0,0.6,13.5,31.0,40.0,37,617.16,35.0,P3 - Below reorder point
+INV-0307,PRD-0050,Olive Oil Plus,WH-08,Falcon Components,23,0.0,0.64,13.5,69.0,78.0,75,1251.0,35.69,P3 - Below reorder point
+INV-0317,PRD-0054,Protein Bars Pro,WH-06,Zenith Industries,35,0.0,0.98,38.58,73.0,111.0,106,509.86,35.8,P3 - Below reorder point
+INV-0100,PRD-0016,Air Fryer Basic,WH-07,Ardent Goods,10,0.0,0.28,20.08,19.0,25.0,24,595.44,36.0,P3 - Below reorder point
+INV-0149,PRD-0024,Cookware Set Pro,WH-07,Falcon Components,4,0.0,0.11,13.5,52.0,54.0,54,1504.44,36.0,P3 - Below reorder point
+INV-0224,PRD-0036,Denim Jeans Pro,WH-02,Ardent Goods,31,0.0,0.86,20.08,61.0,79.0,74,4200.24,36.23,P3 - Below reorder point
+INV-0081,PRD-0014,Smartwatch Plus,WH-04,Global Logistics Ltd,69,0.0,1.88,29.19,82.0,137.0,125,17113.75,36.75,P3 - Below reorder point
+INV-0164,PRD-0027,Vacuum Bottle Pro,WH-01,Apex Manufacturing,66,0.0,1.77,27.49,72.0,121.0,108,5643.0,37.36,P3 - Below reorder point
+INV-0630,PRD-0120,Stapler Set Pro,WH-04,Ardent Goods,41,0.0,1.09,20.08,101.0,123.0,115,592.25,37.65,P3 - Below reorder point
+INV-0115,PRD-0018,Air Fryer Pro,WH-06,Ardent Trading Co.,13,0.0,0.34,13.26,18.0,23.0,21,2070.18,37.74,P3 - Below reorder point
+INV-0362,PRD-0061,Building Blocks Basic,WH-07,Lotus Supplies,14,0.0,0.37,35.68,51.0,65.0,62,1576.04,38.18,P3 - Below reorder point
+INV-0171,PRD-0027,Vacuum Bottle Pro,WH-08,Apex Manufacturing,6,0.0,0.16,27.49,31.0,36.0,35,1828.75,38.57,P3 - Below reorder point
+INV-0198,PRD-0031,Jacket Basic,WH-07,Apex Components,18,0.0,0.47,15.39,25.0,33.0,29,805.91,38.57,P3 - Below reorder point
+INV-0503,PRD-0092,Yoga Mat Plus,WH-05,Atlas Partners,3,0.0,0.08,11.69,5.0,6.0,6,107.34,38.57,P3 - Below reorder point
+INV-0088,PRD-0015,Smartwatch Pro,WH-03,Zenith Logistics Ltd,24,0.0,0.61,16.11,55.0,65.0,60,2202.0,39.27,P3 - Below reorder point
+INV-0322,PRD-0055,Tea Box Basic,WH-03,Nova Manufacturing,132,0.0,3.17,26.56,154.0,239.0,202,3312.8,41.68,P3 - Below reorder point
+INV-0581,PRD-0108,Notebook Pack Pro,WH-08,Apex Manufacturing,48,0.0,1.14,27.49,160.0,192.0,179,15562.26,41.94,P3 - Below reorder point
+INV-0488,PRD-0089,Sunscreen Plus,WH-04,Apex Manufacturing,32,0.0,0.76,27.49,100.0,121.0,112,798.56,42.35,P3 - Below reorder point
+INV-0320,PRD-0055,Tea Box Basic,WH-01,Nova Manufacturing,67,0.0,1.54,26.56,100.0,142.0,122,2000.8,43.38,P3 - Below reorder point
+INV-0432,PRD-0077,Face Serum Plus,WH-02,Falcon Components,47,0.0,1.06,13.5,37.0,52.0,37,1127.39,44.53,P3 - Below reorder point
+INV-0042,PRD-0008,Power Bank Plus,WH-07,Everest Partners,7,0.0,0.16,15.3,8.0,11.0,9,885.06,45.0,P3 - Below reorder point
+INV-0177,PRD-0028,Knife Set Basic,WH-06,Global Industries,4,0.0,0.09,11.24,5.0,6.0,5,174.3,45.0,P3 - Below reorder point
+INV-0258,PRD-0042,T-Shirt Pack Pro,WH-02,Horizon Trading Co.,10,0.0,0.22,12.32,37.0,40.0,37,1344.95,45.0,P3 - Below reorder point
+INV-0282,PRD-0046,Coffee Beans Basic,WH-08,Ardent Trading Co.,8,0.0,0.18,13.26,59.0,62.0,60,787.8,45.0,P3 - Below reorder point
+INV-0593,PRD-0113,Desk Lamp Plus,WH-02,Horizon Trading Co.,6,0.0,0.13,12.32,7.0,9.0,7,109.27,45.0,P3 - Below reorder point
+INV-0377,PRD-0064,Board Game Basic,WH-06,Falcon Manufacturing,26,0.0,0.56,17.02,104.0,114.0,105,1366.05,46.8,P3 - Below reorder point
+INV-0265,PRD-0043,Hoodie Basic,WH-04,Orient Logistics Ltd,12,0.0,0.26,14.0,13.0,17.0,13,66.17,46.96,P3 - Below reorder point
+INV-0518,PRD-0094,Dumbbell Set Basic,WH-06,Meridian Manufacturing,24,0.0,0.5,30.24,47.0,63.0,54,2358.72,48.0,P3 - Below reorder point
+INV-0201,PRD-0032,Jacket Plus,WH-02,Summit Industries,18,0.0,0.37,30.1,25.0,37.0,30,538.2,49.09,P3 - Below reorder point
+INV-0357,PRD-0061,Building Blocks Basic,WH-02,Lotus Supplies,50,0.0,1.01,35.68,98.0,135.0,116,2948.72,49.45,P3 - Below reorder point
+INV-0600,PRD-0114,Desk Lamp Pro,WH-01,Prime Trading Co.,21,0.0,0.42,12.2,38.0,44.0,36,967.68,49.74,P3 - Below reorder point
+INV-0219,PRD-0035,Denim Jeans Plus,WH-03,Sunrise Supplies,20,0.0,0.39,15.23,71.0,77.0,69,1558.02,51.43,P3 - Below reorder point
+INV-0453,PRD-0080,Shampoo Plus,WH-08,Vertex Trading Co.,8,0.0,0.16,11.36,12.0,14.0,11,261.58,51.43,P3 - Below reorder point
+INV-0625,PRD-0119,Stapler Set Plus,WH-07,Lotus Partners,7,0.0,0.13,4.13,26.0,27.0,24,811.92,52.5,P3 - Below reorder point
+INV-0103,PRD-0017,Air Fryer Plus,WH-02,Prime Goods,346,0.0,6.59,27.64,181.0,364.0,216,7287.84,52.51,P3 - Below reorder point
+INV-0429,PRD-0076,Face Serum Basic,WH-07,Pioneer Partners,19,0.0,0.34,21.31,26.0,34.0,26,312.78,55.16,P3 - Below reorder point
+INV-0223,PRD-0036,Denim Jeans Pro,WH-01,Ardent Goods,53,0.0,0.96,20.08,86.0,106.0,82,4654.32,55.47,P3 - Below reorder point
+INV-0099,PRD-0016,Air Fryer Basic,WH-06,Ardent Goods,56,0.0,0.97,20.08,48.0,68.0,41,1017.21,57.93,P3 - Below reorder point
+INV-0254,PRD-0040,T-Shirt Pack Basic,WH-07,Titan Goods,13,0.0,0.22,32.88,24.0,32.0,26,767.78,58.5,P3 - Below reorder point
+INV-0425,PRD-0075,Plush Toy Pro,WH-08,Bluewave Components,2,0.0,0.03,12.13,52.0,53.0,52,1059.24,60.0,P3 - Below reorder point
+INV-0084,PRD-0014,Smartwatch Plus,WH-07,Global Logistics Ltd,82,0.0,1.34,29.19,105.0,145.0,104,14238.64,60.99,P3 - Below reorder point
+INV-0168,PRD-0027,Vacuum Bottle Pro,WH-05,Apex Manufacturing,39,0.0,0.63,27.49,33.0,51.0,31,1619.75,61.58,P3 - Below reorder point
+INV-0384,PRD-0065,Board Game Plus,WH-05,Apex Components,43,0.0,0.69,15.39,48.0,59.0,37,564.99,62.42,P3 - Below reorder point
+INV-0165,PRD-0027,Vacuum Bottle Pro,WH-02,Apex Manufacturing,52,0.0,0.82,27.49,130.0,153.0,126,6583.5,63.24,P3 - Below reorder point
+INV-0517,PRD-0094,Dumbbell Set Basic,WH-05,Meridian Manufacturing,5,0.0,0.08,30.24,10.0,13.0,11,480.48,64.29,P3 - Below reorder point
+INV-0375,PRD-0064,Board Game Basic,WH-04,Falcon Manufacturing,7,0.0,0.1,17.02,9.0,11.0,7,91.07,70.0,P3 - Below reorder point
+INV-0568,PRD-0107,Notebook Pack Plus,WH-02,Falcon Manufacturing,77,0.0,1.1,17.02,100.0,119.0,75,6736.5,70.0,P3 - Below reorder point
+INV-0229,PRD-0036,Denim Jeans Pro,WH-08,Ardent Goods,15,0.0,0.21,20.08,15.0,20.0,12,681.12,71.05,P3 - Below reorder point
+INV-0309,PRD-0053,Protein Bars Plus,WH-04,Falcon Components,4,0.0,0.06,13.5,11.0,12.0,10,215.6,72.0,P3 - Below reorder point
+INV-0082,PRD-0014,Smartwatch Plus,WH-05,Global Logistics Ltd,39,0.0,0.52,29.19,63.0,79.0,56,7666.96,74.68,P3 - Below reorder point
+INV-0567,PRD-0107,Notebook Pack Plus,WH-01,Falcon Manufacturing,20,0.0,0.27,17.02,81.0,86.0,74,6646.68,75.0,P3 - Below reorder point
+INV-0492,PRD-0089,Sunscreen Plus,WH-08,Apex Manufacturing,12,0.0,0.16,27.49,11.0,16.0,9,64.17,77.14,P3 - Below reorder point
+INV-0563,PRD-0105,Water Bottle Pro,WH-03,Sunrise Partners,7,0.0,0.09,24.95,8.0,11.0,7,311.57,78.75,P3 - Below reorder point
+INV-0341,PRD-0059,Snack Hamper Plus,WH-01,Zenith Logistics Ltd,45,0.0,0.57,16.11,65.0,75.0,47,140.06,79.41,P3 - Below reorder point
+INV-0312,PRD-0054,Protein Bars Pro,WH-01,Zenith Industries,78,0.0,0.91,38.58,63.0,99.0,49,235.69,85.61,P3 - Below reorder point
+INV-0195,PRD-0031,Jacket Basic,WH-04,Apex Components,26,0.0,0.3,15.39,50.0,55.0,38,1056.02,86.67,P3 - Below reorder point
+INV-0356,PRD-0061,Building Blocks Basic,WH-01,Lotus Supplies,53,0.0,0.61,35.68,57.0,79.0,45,1143.9,86.73,P3 - Below reorder point
+INV-0021,PRD-0004,Smart Speaker Basic,WH-07,Crest Industries,5,0.0,0.06,7.17,40.0,41.0,38,3184.78,90.0,P3 - Below reorder point
+INV-0276,PRD-0045,Hoodie Pro,WH-01,Horizon Goods,16,0.0,0.18,35.0,29.0,36.0,26,993.72,90.0,P3 - Below reorder point
+INV-0626,PRD-0119,Stapler Set Plus,WH-08,Lotus Partners,5,0.0,0.06,4.13,8.0,9.0,6,202.98,90.0,P3 - Below reorder point
+INV-0087,PRD-0015,Smartwatch Pro,WH-02,Zenith Logistics Ltd,44,0.0,0.46,16.11,83.0,91.0,61,2238.7,96.59,P3 - Below reorder point
+INV-0228,PRD-0036,Denim Jeans Pro,WH-06,Ardent Goods,10,0.0,0.1,20.08,8.0,11.0,4,227.04,100.0,P3 - Below reorder point
+INV-0253,PRD-0040,T-Shirt Pack Basic,WH-04,Titan Goods,9,0.0,0.09,32.88,67.0,70.0,64,1889.92,101.25,P3 - Below reorder point
+INV-0314,PRD-0054,Protein Bars Pro,WH-03,Zenith Industries,23,0.0,0.22,38.58,89.0,98.0,82,394.42,103.5,P3 - Below reorder point
+INV-0604,PRD-0114,Desk Lamp Pro,WH-06,Prime Trading Co.,11,0.0,0.1,12.2,76.0,78.0,70,1881.6,110.0,P3 - Below reorder point
+INV-0027,PRD-0006,Smart Speaker Pro,WH-02,Bluewave Manufacturing,10,0.0,0.09,8.36,35.0,36.0,29,2375.97,112.5,P3 - Below reorder point
+INV-0257,PRD-0041,T-Shirt Pack Plus,WH-06,Everest Supplies,4,0.0,0.03,7.96,18.0,19.0,16,246.24,120.0,P3 - Below reorder point
+INV-0383,PRD-0065,Board Game Plus,WH-04,Apex Components,20,0.0,0.17,15.39,35.0,38.0,23,351.21,120.0,P3 - Below reorder point
+INV-0139,PRD-0023,Cookware Set Plus,WH-02,Falcon Manufacturing,7,0.0,0.06,17.02,57.0,58.0,53,470.64,126.0,P3 - Below reorder point
+INV-0620,PRD-0119,Stapler Set Plus,WH-02,Lotus Partners,10,0.0,0.08,4.13,27.0,28.0,21,710.43,128.57,P3 - Below reorder point
+INV-0413,PRD-0073,Plush Toy Basic,WH-02,Prime Goods,23,0.0,0.18,27.64,80.0,85.0,68,1632.68,129.38,P3 - Below reorder point
+INV-0166,PRD-0027,Vacuum Bottle Pro,WH-03,Apex Manufacturing,69,0.0,0.51,27.49,132.0,147.0,94,4911.5,135.0,P3 - Below reorder point
+INV-0601,PRD-0114,Desk Lamp Pro,WH-02,Prime Trading Co.,6,0.0,0.04,12.2,17.0,18.0,14,376.32,135.0,P3 - Below reorder point
+INV-0272,PRD-0044,Hoodie Plus,WH-04,Vertex Goods,10,0.0,0.07,11.74,40.0,41.0,33,1222.65,150.0,P3 - Below reorder point
+INV-0536,PRD-0097,Camping Tent Basic,WH-05,Lotus Supplies,10,0.0,0.06,35.68,82.0,84.0,76,2616.68,180.0,P3 - Below reorder point
+INV-0602,PRD-0114,Desk Lamp Pro,WH-04,Prime Trading Co.,4,0.0,0.02,12.2,6.0,7.0,4,107.52,180.0,P3 - Below reorder point
+INV-0083,PRD-0014,Smartwatch Plus,WH-06,Global Logistics Ltd,47,0.0,0.24,29.19,75.0,83.0,44,6024.04,192.27,P3 - Below reorder point
+INV-0576,PRD-0108,Notebook Pack Pro,WH-02,Apex Manufacturing,38,0.0,0.18,27.49,85.0,90.0,58,5042.52,213.75,P3 - Below reorder point
+INV-0123,PRD-0019,Blender Basic,WH-06,Ardent Goods,5,0.0,0.02,20.08,6.0,7.0,3,49.44,225.0,P3 - Below reorder point
+INV-0570,PRD-0107,Notebook Pack Plus,WH-04,Falcon Manufacturing,5,0.0,0.02,17.02,5.0,6.0,2,179.64,225.0,P3 - Below reorder point
+INV-0261,PRD-0042,T-Shirt Pack Pro,WH-05,Horizon Trading Co.,8,0.0,0.03,12.32,9.0,10.0,3,109.05,240.0,P3 - Below reorder point
+INV-0587,PRD-0112,Desk Lamp Basic,WH-03,Apex Components,11,0.0,0.04,15.39,37.0,38.0,29,841.0,247.5,P3 - Below reorder point
+INV-0575,PRD-0108,Notebook Pack Pro,WH-01,Apex Manufacturing,20,0.0,0.08,27.49,56.0,59.0,42,3651.48,257.14,P3 - Below reorder point
+INV-0612,PRD-0116,Printer Paper Plus,WH-04,Crest Logistics Ltd,15,0.0,0.06,8.64,39.0,40.0,27,1758.78,270.0,P3 - Below reorder point
+INV-0558,PRD-0102,Cycling Helmet Pro,WH-03,Crest Logistics Ltd,10,0.0,0.03,8.64,30.0,31.0,22,2015.2,300.0,P3 - Below reorder point
+INV-0527,PRD-0095,Dumbbell Set Plus,WH-07,Nova Components,7,0.0,0.02,6.29,58.0,59.0,53,1851.82,315.0,P3 - Below reorder point
+INV-0313,PRD-0054,Protein Bars Pro,WH-02,Zenith Industries,60,0.0,0.17,38.58,67.0,74.0,19,91.39,360.0,P3 - Below reorder point
+INV-0468,PRD-0083,Vitamin Pack Plus,WH-01,Sunrise Supplies,4,0.0,0.01,15.23,60.0,61.0,58,1864.12,360.0,P3 - Below reorder point
+INV-0549,PRD-0099,Camping Tent Pro,WH-05,Lotus Partners,4,0.0,0.01,4.13,9.0,10.0,7,95.06,360.0,P3 - Below reorder point
+INV-0445,PRD-0079,Shampoo Basic,WH-06,Vertex Trading Co.,14,0.0,0.03,11.36,49.0,50.0,37,259.0,420.0,P3 - Below reorder point
+INV-0077,PRD-0013,Smartwatch Basic,WH-08,Everest Supplies,19,0.0,0.04,7.96,58.0,59.0,42,3087.0,427.5,P3 - Below reorder point
+INV-0398,PRD-0070,Puzzle 1000pc Basic,WH-01,Global Logistics Ltd,46,0.0,0.1,29.19,67.0,70.0,27,433.89,460.0,P3 - Below reorder point
+INV-0319,PRD-0054,Protein Bars Pro,WH-08,Zenith Industries,91,0.0,0.18,38.58,125.0,132.0,47,226.07,511.88,P3 - Below reorder point
+INV-0169,PRD-0027,Vacuum Bottle Pro,WH-06,Apex Manufacturing,23,0.0,0.04,27.49,30.0,32.0,11,574.75,517.5,P3 - Below reorder point
+INV-0048,PRD-0009,Power Bank Pro,WH-05,Prime Goods,21,0.0,0.03,27.64,69.0,70.0,50,7192.0,630.0,P3 - Below reorder point
+INV-0455,PRD-0081,Shampoo Pro,WH-02,Pioneer Partners,19,0.0,0.01,21.31,66.0,67.0,49,1224.51,1710.0,P3 - Below reorder point
+INV-0167,PRD-0027,Vacuum Bottle Pro,WH-04,Apex Manufacturing,29,0.0,0.01,27.49,88.0,89.0,61,3187.25,2610.0,P3 - Below reorder point
+INV-0004,PRD-0001,Headphones Basic,WH-05,Apex Components,10,0.0,0.0,15.39,60.0,60.0,50,1563.0,,P3 - Below reorder point
+INV-0065,PRD-0012,Webcam Pro,WH-03,Ardent Goods,7,0.0,0.0,20.08,88.0,88.0,81,15149.43,,P3 - Below reorder point
+INV-0076,PRD-0013,Smartwatch Basic,WH-07,Everest Supplies,7,0.0,0.0,7.96,129.0,129.0,122,8967.0,,P3 - Below reorder point
+INV-0140,PRD-0023,Cookware Set Plus,WH-04,Falcon Manufacturing,15,0.0,0.0,17.02,20.0,20.0,5,44.4,,P3 - Below reorder point
+INV-0159,PRD-0026,Vacuum Bottle Plus,WH-03,Summit Logistics Ltd,6,0.0,0.0,6.57,51.0,51.0,45,4014.45,,P3 - Below reorder point
+INV-0190,PRD-0030,Knife Set Pro,WH-05,Vertex Goods,10,0.0,0.0,11.74,67.0,67.0,57,2007.54,,P3 - Below reorder point
+INV-0226,PRD-0036,Denim Jeans Pro,WH-04,Ardent Goods,22,0.0,0.0,20.08,26.0,26.0,4,227.04,,P3 - Below reorder point
+INV-0251,PRD-0040,T-Shirt Pack Basic,WH-02,Titan Goods,38,0.0,0.0,32.88,114.0,114.0,76,2244.28,,P3 - Below reorder point
+INV-0291,PRD-0048,Coffee Beans Pro,WH-04,Everest Supplies,22,0.0,0.0,7.96,71.0,71.0,49,687.96,,P3 - Below reorder point
+INV-0327,PRD-0055,Tea Box Basic,WH-08,Nova Manufacturing,4,0.0,0.0,26.56,81.0,81.0,77,1262.8,,P3 - Below reorder point
+INV-0349,PRD-0060,Snack Hamper Pro,WH-01,Orient Industries,2,0.0,0.0,8.43,33.0,33.0,31,772.21,,P3 - Below reorder point
+INV-0360,PRD-0061,Building Blocks Basic,WH-05,Lotus Supplies,5,0.0,0.0,35.68,23.0,23.0,18,457.56,,P3 - Below reorder point
+INV-0361,PRD-0061,Building Blocks Basic,WH-06,Lotus Supplies,12,0.0,0.0,35.68,27.0,27.0,15,381.3,,P3 - Below reorder point
+INV-0402,PRD-0071,Puzzle 1000pc Plus,WH-02,Pioneer Partners,11,0.0,0.0,21.31,68.0,68.0,57,542.07,,P3 - Below reorder point
+INV-0414,PRD-0073,Plush Toy Basic,WH-03,Prime Goods,8,0.0,0.0,27.64,110.0,110.0,102,2449.02,,P3 - Below reorder point
+INV-0469,PRD-0083,Vitamin Pack Plus,WH-02,Sunrise Supplies,17,0.0,0.0,15.23,121.0,121.0,104,3342.56,,P3 - Below reorder point
+INV-0493,PRD-0090,Sunscreen Pro,WH-01,Nova Manufacturing,21,0.0,0.0,26.56,160.0,160.0,139,5209.72,,P3 - Below reorder point
+INV-0495,PRD-0090,Sunscreen Pro,WH-03,Nova Manufacturing,10,0.0,0.0,26.56,61.0,61.0,51,1911.48,,P3 - Below reorder point
+INV-0512,PRD-0093,Yoga Mat Pro,WH-08,Lotus Partners,17,0.0,0.0,4.13,43.0,43.0,26,2144.22,,P3 - Below reorder point
+INV-0537,PRD-0097,Camping Tent Basic,WH-07,Lotus Supplies,12,0.0,0.0,35.68,192.0,192.0,180,6197.4,,P3 - Below reorder point
+INV-0582,PRD-0109,Ergonomic Chair Basic,WH-07,Bluewave Manufacturing,1,0.0,0.0,8.36,42.0,42.0,41,1190.64,,P3 - Below reorder point
+INV-0584,PRD-0110,Ergonomic Chair Plus,WH-02,Sunrise Partners,2,0.0,0.0,24.95,20.0,20.0,18,709.56,,P3 - Below reorder point
+INV-0591,PRD-0112,Desk Lamp Basic,WH-08,Apex Components,8,0.0,0.0,15.39,77.0,77.0,69,2001.0,,P3 - Below reorder point
+INV-0614,PRD-0116,Printer Paper Plus,WH-06,Crest Logistics Ltd,31,0.0,0.0,8.64,44.0,44.0,13,846.82,,P3 - Below reorder point
+INV-0619,PRD-0119,Stapler Set Plus,WH-01,Lotus Partners,37,0.0,0.0,4.13,49.0,49.0,12,405.96,,P3 - Below reorder point

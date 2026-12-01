@@ -1,0 +1,41 @@
+supplier_id,supplier_name,country,promised_lead_time_days,payment_terms_days,iso_certified,registration_date,contact_email
+SUP-001,Apex Manufacturing,Vietnam,27,45,Yes,2019-10-08,sales@apex0.com
+SUP-002,Global Industries,USA,11,60,Yes,2022-03-14,sales@global1.com
+SUP-003,Prime Trading Co.,Germany,12,60,No,2019-07-09,sales@prime2.com
+SUP-004,Sunrise Supplies,Turkey,15,30,Yes,2022-07-23,sales@sunrise3.com
+SUP-005,Bluewave Components,Turkey,12,60,Yes,2022-06-11,sales@bluewave4.com
+SUP-006,Orient Logistics Ltd,Mexico,14,60,Yes,2019-06-18,sales@orient5.com
+SUP-007,Titan Goods,Vietnam,30,30,No,2023-02-23,sales@titan6.com
+SUP-008,Everest Partners,Italy,15,30,Yes,2021-04-11,sales@everest7.com
+SUP-009,Nova Manufacturing,India,26,45,Yes,2023-04-23,sales@nova8.com
+SUP-010,Zenith Industries,Vietnam,33,30,Yes,2019-03-25,sales@zenith9.com
+SUP-011,Ardent Trading Co.,Poland,13,30,Yes,2019-12-25,sales@ardent10.com
+SUP-012,Pioneer Supplies,Brazil,11,30,Yes,2021-09-14,sales@pioneer11.com
+SUP-013,Meridian Components,Italy,10,60,Yes,2020-01-12,sales@meridian12.com
+SUP-014,Crest Logistics Ltd,USA,8,45,Yes,2020-10-21,sales@crest13.com
+SUP-015,Vertex Goods,Italy,11,60,Yes,2022-08-14,sales@vertex14.com
+SUP-016,Lotus Partners,USA,4,60,Yes,2019-10-17,sales@lotus15.com
+SUP-017,Falcon Manufacturing,Poland,11,45,Yes,2022-09-17,sales@falcon16.com
+SUP-018,Summit Industries,Vietnam,27,45,Yes,2019-07-26,sales@summit17.com
+SUP-019,Horizon Trading Co.,Mexico,12,30,Yes,2019-12-17,sales@horizon18.com
+SUP-020,Atlas Supplies,Turkey,18,30,No,2022-03-21,sales@atlas19.com
+SUP-021,Apex Components,Poland,15,45,No,2023-05-06,sales@apex20.com
+SUP-022,Global Logistics Ltd,Taiwan,29,45,Yes,2019-12-08,sales@global21.com
+SUP-023,Prime Goods,India,23,45,Yes,2020-08-22,sales@prime22.com
+SUP-024,Sunrise Partners,Brazil,19,60,No,2024-01-25,sales@sunrise23.com
+SUP-025,Bluewave Manufacturing,USA,8,45,No,2024-06-02,sales@bluewave24.com
+SUP-026,Orient Industries,Germany,8,45,No,2022-03-08,sales@orient25.com
+SUP-027,Titan Trading Co.,Taiwan,31,45,Yes,2021-06-13,sales@titan26.com
+SUP-028,Everest Supplies,USA,7,30,Yes,2020-11-24,sales@everest27.com
+SUP-029,Nova Components,Poland,6,30,Yes,2022-05-09,sales@nova28.com
+SUP-030,Zenith Logistics Ltd,Turkey,16,45,No,2022-03-27,sales@zenith29.com
+SUP-031,Ardent Goods,Turkey,19,30,Yes,2020-08-12,sales@ardent30.com
+SUP-032,Pioneer Partners,India,21,45,Yes,2019-02-15,sales@pioneer31.com
+SUP-033,Meridian Manufacturing,Vietnam,30,60,Yes,2019-10-30,sales@meridian32.com
+SUP-034,Crest Industries,Poland,7,30,Yes,2024-04-01,sales@crest33.com
+SUP-035,Vertex Trading Co.,Mexico,11,30,Yes,2021-04-16,sales@vertex34.com
+SUP-036,Lotus Supplies,China,32,30,No,2021-08-22,sales@lotus35.com
+SUP-037,Falcon Components,Mexico,8,30,No,2021-07-23,sales@falcon36.com
+SUP-038,Summit Logistics Ltd,USA,6,45,No,2023-04-15,sales@summit37.com
+SUP-039,Horizon Goods,Bangladesh,35,45,Yes,2019-05-10,sales@horizon38.com
+SUP-040,Atlas Partners,Germany,11,60,Yes,2019-06-15,sales@atlas39.com

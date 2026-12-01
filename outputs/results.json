@@ -1,0 +1,2511 @@
+{
+ "kpi": {
+  "total_supply_chain_cost": 4011364.5425,
+  "procurement_cost": 2833384.55,
+  "transportation_cost": 784700.98,
+  "warehousing_cost": 184000,
+  "inventory_carrying_cost": 209279.0125,
+  "revenue_delivered": 10183953.1155,
+  "inventory_value": 545945.25,
+  "inventory_turnover": 6.232341955455279,
+  "order_fulfillment_rate": 0.9219405741144872,
+  "unit_fill_rate": 0.9400597043102736,
+  "on_time_delivery_rate": 0.8323289613612195,
+  "avg_delivery_days": 8.163239985820631,
+  "avg_order_to_ship_days": 2.220667948942123,
+  "stockout_rate_orders": 0.044317609535000836,
+  "stockout_rate_inventory": 0.08517350157728706,
+  "warehouse_utilization": 0.8320987654320988,
+  "po_cycle_time_days": 18.396575342465752,
+  "perfect_order_rate": 0.7990907501311418,
+  "cancellation_rate": 0.03966666666666667,
+  "total_orders": 6000,
+  "total_shipments": 5719,
+  "total_pos": 1500
+ },
+ "q1": [
+  {
+   "product_id": "PRD-0019",
+   "product_name": "Blender Basic",
+   "category": "Home & Kitchen",
+   "stockout_orders": 19,
+   "lost_units": 676,
+   "orders": 56,
+   "stockout_rate": 0.339,
+   "warehouses_at_zero": 2
+  },
+  {
+   "product_id": "PRD-0038",
+   "product_name": "Sneakers Plus",
+   "category": "Apparel",
+   "stockout_orders": 9,
+   "lost_units": 55,
+   "orders": 33,
+   "stockout_rate": 0.273,
+   "warehouses_at_zero": 2
+  },
+  {
+   "product_id": "PRD-0009",
+   "product_name": "Power Bank Pro",
+   "category": "Electronics",
+   "stockout_orders": 15,
+   "lost_units": 824,
+   "orders": 57,
+   "stockout_rate": 0.263,
+   "warehouses_at_zero": 4
+  },
+  {
+   "product_id": "PRD-0060",
+   "product_name": "Snack Hamper Pro",
+   "category": "Grocery & Gourmet",
+   "stockout_orders": 11,
+   "lost_units": 191,
+   "orders": 45,
+   "stockout_rate": 0.244,
+   "warehouses_at_zero": 4
+  },
+  {
+   "product_id": "PRD-0113",
+   "product_name": "Desk Lamp Plus",
+   "category": "Office Supplies",
+   "stockout_orders": 13,
+   "lost_units": 292,
+   "orders": 56,
+   "stockout_rate": 0.232,
+   "warehouses_at_zero": 2
+  },
+  {
+   "product_id": "PRD-0080",
+   "product_name": "Shampoo Plus",
+   "category": "Health & Beauty",
+   "stockout_orders": 7,
+   "lost_units": 140,
+   "orders": 33,
+   "stockout_rate": 0.212,
+   "warehouses_at_zero": 3
+  },
+  {
+   "product_id": "PRD-0037",
+   "product_name": "Sneakers Basic",
+   "category": "Apparel",
+   "stockout_orders": 18,
+   "lost_units": 640,
+   "orders": 89,
+   "stockout_rate": 0.202,
+   "warehouses_at_zero": 3
+  },
+  {
+   "product_id": "PRD-0028",
+   "product_name": "Knife Set Basic",
+   "category": "Home & Kitchen",
+   "stockout_orders": 15,
+   "lost_units": 302,
+   "orders": 81,
+   "stockout_rate": 0.185,
+   "warehouses_at_zero": 1
+  },
+  {
+   "product_id": "PRD-0001",
+   "product_name": "Headphones Basic",
+   "category": "Electronics",
+   "stockout_orders": 5,
+   "lost_units": 161,
+   "orders": 27,
+   "stockout_rate": 0.185,
+   "warehouses_at_zero": 2
+  },
+  {
+   "product_id": "PRD-0058",
+   "product_name": "Snack Hamper Basic",
+   "category": "Grocery & Gourmet",
+   "stockout_orders": 5,
+   "lost_units": 127,
+   "orders": 28,
+   "stockout_rate": 0.179,
+   "warehouses_at_zero": 1
+  }
+ ],
+ "supplier_scores": [
+  {
+   "supplier_id": "SUP-017",
+   "pos": 41,
+   "on_time_rate": 0.415,
+   "avg_delay_days": 6.024,
+   "qty_ordered": 1643,
+   "qty_received": 1628,
+   "defects": 107,
+   "fill_rate": 0.991,
+   "defect_rate": 0.066,
+   "supplier_name": "Falcon Manufacturing",
+   "country": "Poland",
+   "promised_lead_time_days": 11,
+   "lead_adherence": 0.452,
+   "score": 51.209,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-037",
+   "pos": 56,
+   "on_time_rate": 0.518,
+   "avg_delay_days": 5.5,
+   "qty_ordered": 2306,
+   "qty_received": 2271,
+   "defects": 150,
+   "fill_rate": 0.985,
+   "defect_rate": 0.066,
+   "supplier_name": "Falcon Components",
+   "country": "Mexico",
+   "promised_lead_time_days": 8,
+   "lead_adherence": 0.312,
+   "score": 53.721,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-010",
+   "pos": 12,
+   "on_time_rate": 0.417,
+   "avg_delay_days": 5.583,
+   "qty_ordered": 499,
+   "qty_received": 488,
+   "defects": 27,
+   "fill_rate": 0.978,
+   "defect_rate": 0.055,
+   "supplier_name": "Zenith Industries",
+   "country": "Vietnam",
+   "promised_lead_time_days": 33,
+   "lead_adherence": 0.831,
+   "score": 57.936,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-036",
+   "pos": 77,
+   "on_time_rate": 0.481,
+   "avg_delay_days": 3.675,
+   "qty_ordered": 3292,
+   "qty_received": 3238,
+   "defects": 201,
+   "fill_rate": 0.984,
+   "defect_rate": 0.062,
+   "supplier_name": "Lotus Supplies",
+   "country": "China",
+   "promised_lead_time_days": 32,
+   "lead_adherence": 0.885,
+   "score": 59.122,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-024",
+   "pos": 19,
+   "on_time_rate": 0.421,
+   "avg_delay_days": 5.947,
+   "qty_ordered": 773,
+   "qty_received": 740,
+   "defects": 29,
+   "fill_rate": 0.957,
+   "defect_rate": 0.039,
+   "supplier_name": "Sunrise Partners",
+   "country": "Brazil",
+   "promised_lead_time_days": 19,
+   "lead_adherence": 0.687,
+   "score": 61.101,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-023",
+   "pos": 67,
+   "on_time_rate": 0.552,
+   "avg_delay_days": 4.642,
+   "qty_ordered": 6533,
+   "qty_received": 6514,
+   "defects": 395,
+   "fill_rate": 0.997,
+   "defect_rate": 0.061,
+   "supplier_name": "Prime Goods",
+   "country": "India",
+   "promised_lead_time_days": 23,
+   "lead_adherence": 0.798,
+   "score": 61.822,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-018",
+   "pos": 20,
+   "on_time_rate": 0.65,
+   "avg_delay_days": 3.1,
+   "qty_ordered": 840,
+   "qty_received": 840,
+   "defects": 57,
+   "fill_rate": 1.0,
+   "defect_rate": 0.068,
+   "supplier_name": "Summit Industries",
+   "country": "Vietnam",
+   "promised_lead_time_days": 27,
+   "lead_adherence": 0.885,
+   "score": 64.495,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-007",
+   "pos": 17,
+   "on_time_rate": 0.765,
+   "avg_delay_days": 2.882,
+   "qty_ordered": 680,
+   "qty_received": 653,
+   "defects": 42,
+   "fill_rate": 0.96,
+   "defect_rate": 0.064,
+   "supplier_name": "Titan Goods",
+   "country": "Vietnam",
+   "promised_lead_time_days": 30,
+   "lead_adherence": 0.904,
+   "score": 69.538,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-040",
+   "pos": 29,
+   "on_time_rate": 0.828,
+   "avg_delay_days": 0.69,
+   "qty_ordered": 1160,
+   "qty_received": 1160,
+   "defects": 33,
+   "fill_rate": 1.0,
+   "defect_rate": 0.028,
+   "supplier_name": "Atlas Partners",
+   "country": "Germany",
+   "promised_lead_time_days": 11,
+   "lead_adherence": 0.937,
+   "score": 83.942,
+   "tier": "Acceptable"
+  },
+  {
+   "supplier_id": "SUP-038",
+   "pos": 51,
+   "on_time_rate": 0.824,
+   "avg_delay_days": 0.569,
+   "qty_ordered": 2141,
+   "qty_received": 2141,
+   "defects": 54,
+   "fill_rate": 1.0,
+   "defect_rate": 0.025,
+   "supplier_name": "Summit Logistics Ltd",
+   "country": "USA",
+   "promised_lead_time_days": 6,
+   "lead_adherence": 0.905,
+   "score": 84.427,
+   "tier": "Acceptable"
+  },
+  {
+   "supplier_id": "SUP-009",
+   "pos": 36,
+   "on_time_rate": 0.806,
+   "avg_delay_days": 0.556,
+   "qty_ordered": 2473,
+   "qty_received": 2471,
+   "defects": 57,
+   "fill_rate": 0.999,
+   "defect_rate": 0.023,
+   "supplier_name": "Nova Manufacturing",
+   "country": "India",
+   "promised_lead_time_days": 26,
+   "lead_adherence": 0.979,
+   "score": 85.072,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-019",
+   "pos": 34,
+   "on_time_rate": 0.794,
+   "avg_delay_days": 0.324,
+   "qty_ordered": 1417,
+   "qty_received": 1417,
+   "defects": 28,
+   "fill_rate": 1.0,
+   "defect_rate": 0.02,
+   "supplier_name": "Horizon Trading Co.",
+   "country": "Mexico",
+   "promised_lead_time_days": 12,
+   "lead_adherence": 0.973,
+   "score": 85.567,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-014",
+   "pos": 50,
+   "on_time_rate": 0.72,
+   "avg_delay_days": 0.64,
+   "qty_ordered": 2320,
+   "qty_received": 2280,
+   "defects": 14,
+   "fill_rate": 0.983,
+   "defect_rate": 0.006,
+   "supplier_name": "Crest Logistics Ltd",
+   "country": "USA",
+   "promised_lead_time_days": 8,
+   "lead_adherence": 0.92,
+   "score": 85.813,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-022",
+   "pos": 37,
+   "on_time_rate": 0.865,
+   "avg_delay_days": 0.189,
+   "qty_ordered": 2403,
+   "qty_received": 2388,
+   "defects": 67,
+   "fill_rate": 0.994,
+   "defect_rate": 0.028,
+   "supplier_name": "Global Logistics Ltd",
+   "country": "Taiwan",
+   "promised_lead_time_days": 29,
+   "lead_adherence": 0.993,
+   "score": 85.987,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-031",
+   "pos": 96,
+   "on_time_rate": 0.771,
+   "avg_delay_days": 1.083,
+   "qty_ordered": 4508,
+   "qty_received": 4501,
+   "defects": 63,
+   "fill_rate": 0.998,
+   "defect_rate": 0.014,
+   "supplier_name": "Ardent Goods",
+   "country": "Turkey",
+   "promised_lead_time_days": 19,
+   "lead_adherence": 0.943,
+   "score": 86.033,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-028",
+   "pos": 26,
+   "on_time_rate": 0.769,
+   "avg_delay_days": 0.962,
+   "qty_ordered": 1119,
+   "qty_received": 1109,
+   "defects": 10,
+   "fill_rate": 0.991,
+   "defect_rate": 0.009,
+   "supplier_name": "Everest Supplies",
+   "country": "USA",
+   "promised_lead_time_days": 7,
+   "lead_adherence": 0.863,
+   "score": 86.512,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-001",
+   "pos": 43,
+   "on_time_rate": 0.791,
+   "avg_delay_days": 0.488,
+   "qty_ordered": 2009,
+   "qty_received": 1993,
+   "defects": 30,
+   "fill_rate": 0.992,
+   "defect_rate": 0.015,
+   "supplier_name": "Apex Manufacturing",
+   "country": "Vietnam",
+   "promised_lead_time_days": 27,
+   "lead_adherence": 0.982,
+   "score": 86.772,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-032",
+   "pos": 32,
+   "on_time_rate": 0.906,
+   "avg_delay_days": 0.312,
+   "qty_ordered": 1280,
+   "qty_received": 1274,
+   "defects": 33,
+   "fill_rate": 0.995,
+   "defect_rate": 0.026,
+   "supplier_name": "Pioneer Partners",
+   "country": "India",
+   "promised_lead_time_days": 21,
+   "lead_adherence": 0.985,
+   "score": 88.237,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-015",
+   "pos": 27,
+   "on_time_rate": 0.778,
+   "avg_delay_days": 0.741,
+   "qty_ordered": 1084,
+   "qty_received": 1082,
+   "defects": 6,
+   "fill_rate": 0.998,
+   "defect_rate": 0.006,
+   "supplier_name": "Vertex Goods",
+   "country": "Italy",
+   "promised_lead_time_days": 11,
+   "lead_adherence": 0.933,
+   "score": 88.737,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-035",
+   "pos": 45,
+   "on_time_rate": 0.889,
+   "avg_delay_days": 0.356,
+   "qty_ordered": 1812,
+   "qty_received": 1812,
+   "defects": 39,
+   "fill_rate": 1.0,
+   "defect_rate": 0.022,
+   "supplier_name": "Vertex Trading Co.",
+   "country": "Mexico",
+   "promised_lead_time_days": 11,
+   "lead_adherence": 0.968,
+   "score": 88.775,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-034",
+   "pos": 29,
+   "on_time_rate": 0.931,
+   "avg_delay_days": 0.172,
+   "qty_ordered": 1160,
+   "qty_received": 1155,
+   "defects": 29,
+   "fill_rate": 0.996,
+   "defect_rate": 0.025,
+   "supplier_name": "Crest Industries",
+   "country": "Poland",
+   "promised_lead_time_days": 7,
+   "lead_adherence": 0.975,
+   "score": 89.376,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-029",
+   "pos": 38,
+   "on_time_rate": 0.947,
+   "avg_delay_days": 0.289,
+   "qty_ordered": 2749,
+   "qty_received": 2749,
+   "defects": 64,
+   "fill_rate": 1.0,
+   "defect_rate": 0.023,
+   "supplier_name": "Nova Components",
+   "country": "Poland",
+   "promised_lead_time_days": 6,
+   "lead_adherence": 0.952,
+   "score": 90.428,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-026",
+   "pos": 51,
+   "on_time_rate": 0.843,
+   "avg_delay_days": 0.431,
+   "qty_ordered": 2052,
+   "qty_received": 2044,
+   "defects": 17,
+   "fill_rate": 0.996,
+   "defect_rate": 0.008,
+   "supplier_name": "Orient Industries",
+   "country": "Germany",
+   "promised_lead_time_days": 8,
+   "lead_adherence": 0.946,
+   "score": 90.613,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-011",
+   "pos": 35,
+   "on_time_rate": 0.914,
+   "avg_delay_days": 0.257,
+   "qty_ordered": 1412,
+   "qty_received": 1412,
+   "defects": 25,
+   "fill_rate": 1.0,
+   "defect_rate": 0.018,
+   "supplier_name": "Ardent Trading Co.",
+   "country": "Poland",
+   "promised_lead_time_days": 13,
+   "lead_adherence": 0.98,
+   "score": 91.062,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-008",
+   "pos": 47,
+   "on_time_rate": 0.936,
+   "avg_delay_days": 0.298,
+   "qty_ordered": 1888,
+   "qty_received": 1883,
+   "defects": 33,
+   "fill_rate": 0.997,
+   "defect_rate": 0.018,
+   "supplier_name": "Everest Partners",
+   "country": "Italy",
+   "promised_lead_time_days": 15,
+   "lead_adherence": 0.98,
+   "score": 91.938,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-006",
+   "pos": 17,
+   "on_time_rate": 1.0,
+   "avg_delay_days": 0.0,
+   "qty_ordered": 680,
+   "qty_received": 680,
+   "defects": 18,
+   "fill_rate": 1.0,
+   "defect_rate": 0.026,
+   "supplier_name": "Orient Logistics Ltd",
+   "country": "Mexico",
+   "promised_lead_time_days": 14,
+   "lead_adherence": 1.0,
+   "score": 92.059,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-021",
+   "pos": 114,
+   "on_time_rate": 0.895,
+   "avg_delay_days": 0.395,
+   "qty_ordered": 4901,
+   "qty_received": 4873,
+   "defects": 50,
+   "fill_rate": 0.994,
+   "defect_rate": 0.01,
+   "supplier_name": "Apex Components",
+   "country": "Poland",
+   "promised_lead_time_days": 15,
+   "lead_adherence": 0.974,
+   "score": 92.334,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-005",
+   "pos": 15,
+   "on_time_rate": 0.933,
+   "avg_delay_days": 0.133,
+   "qty_ordered": 600,
+   "qty_received": 594,
+   "defects": 9,
+   "fill_rate": 0.99,
+   "defect_rate": 0.015,
+   "supplier_name": "Bluewave Components",
+   "country": "Turkey",
+   "promised_lead_time_days": 12,
+   "lead_adherence": 0.989,
+   "score": 92.477,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-039",
+   "pos": 2,
+   "on_time_rate": 1.0,
+   "avg_delay_days": 0.0,
+   "qty_ordered": 80,
+   "qty_received": 80,
+   "defects": 2,
+   "fill_rate": 1.0,
+   "defect_rate": 0.025,
+   "supplier_name": "Horizon Goods",
+   "country": "Bangladesh",
+   "promised_lead_time_days": 35,
+   "lead_adherence": 1.0,
+   "score": 92.5,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-003",
+   "pos": 25,
+   "on_time_rate": 0.92,
+   "avg_delay_days": 0.2,
+   "qty_ordered": 1199,
+   "qty_received": 1199,
+   "defects": 16,
+   "fill_rate": 1.0,
+   "defect_rate": 0.013,
+   "supplier_name": "Prime Trading Co.",
+   "country": "Germany",
+   "promised_lead_time_days": 12,
+   "lead_adherence": 0.983,
+   "score": 92.63,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-004",
+   "pos": 30,
+   "on_time_rate": 0.867,
+   "avg_delay_days": 0.233,
+   "qty_ordered": 1200,
+   "qty_received": 1198,
+   "defects": 7,
+   "fill_rate": 0.998,
+   "defect_rate": 0.006,
+   "supplier_name": "Sunrise Supplies",
+   "country": "Turkey",
+   "promised_lead_time_days": 15,
+   "lead_adherence": 0.984,
+   "score": 92.725,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-025",
+   "pos": 22,
+   "on_time_rate": 0.909,
+   "avg_delay_days": 0.364,
+   "qty_ordered": 977,
+   "qty_received": 977,
+   "defects": 10,
+   "fill_rate": 1.0,
+   "defect_rate": 0.01,
+   "supplier_name": "Bluewave Manufacturing",
+   "country": "USA",
+   "promised_lead_time_days": 8,
+   "lead_adherence": 0.955,
+   "score": 92.838,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-030",
+   "pos": 53,
+   "on_time_rate": 0.962,
+   "avg_delay_days": 0.113,
+   "qty_ordered": 2358,
+   "qty_received": 2352,
+   "defects": 36,
+   "fill_rate": 0.997,
+   "defect_rate": 0.015,
+   "supplier_name": "Zenith Logistics Ltd",
+   "country": "Turkey",
+   "promised_lead_time_days": 16,
+   "lead_adherence": 0.993,
+   "score": 93.777,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-002",
+   "pos": 46,
+   "on_time_rate": 0.891,
+   "avg_delay_days": 0.239,
+   "qty_ordered": 2012,
+   "qty_received": 2012,
+   "defects": 10,
+   "fill_rate": 1.0,
+   "defect_rate": 0.005,
+   "supplier_name": "Global Industries",
+   "country": "USA",
+   "promised_lead_time_days": 11,
+   "lead_adherence": 0.978,
+   "score": 93.944,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-033",
+   "pos": 17,
+   "on_time_rate": 0.941,
+   "avg_delay_days": 0.235,
+   "qty_ordered": 697,
+   "qty_received": 692,
+   "defects": 6,
+   "fill_rate": 0.993,
+   "defect_rate": 0.009,
+   "supplier_name": "Meridian Manufacturing",
+   "country": "Vietnam",
+   "promised_lead_time_days": 30,
+   "lead_adherence": 0.992,
+   "score": 94.824,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-027",
+   "pos": 20,
+   "on_time_rate": 0.95,
+   "avg_delay_days": 0.2,
+   "qty_ordered": 806,
+   "qty_received": 794,
+   "defects": 7,
+   "fill_rate": 0.985,
+   "defect_rate": 0.009,
+   "supplier_name": "Titan Trading Co.",
+   "country": "Taiwan",
+   "promised_lead_time_days": 31,
+   "lead_adherence": 0.994,
+   "score": 94.993,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-016",
+   "pos": 84,
+   "on_time_rate": 0.952,
+   "avg_delay_days": 0.131,
+   "qty_ordered": 3373,
+   "qty_received": 3363,
+   "defects": 16,
+   "fill_rate": 0.997,
+   "defect_rate": 0.005,
+   "supplier_name": "Lotus Partners",
+   "country": "USA",
+   "promised_lead_time_days": 4,
+   "lead_adherence": 0.967,
+   "score": 96.281,
+   "tier": "Preferred"
+  }
+ ],
+ "q2": [
+  {
+   "supplier_id": "SUP-017",
+   "pos": 41,
+   "on_time_rate": 0.415,
+   "avg_delay_days": 6.024,
+   "qty_ordered": 1643,
+   "qty_received": 1628,
+   "defects": 107,
+   "fill_rate": 0.991,
+   "defect_rate": 0.066,
+   "supplier_name": "Falcon Manufacturing",
+   "country": "Poland",
+   "promised_lead_time_days": 11,
+   "lead_adherence": 0.452,
+   "score": 51.209,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-024",
+   "pos": 19,
+   "on_time_rate": 0.421,
+   "avg_delay_days": 5.947,
+   "qty_ordered": 773,
+   "qty_received": 740,
+   "defects": 29,
+   "fill_rate": 0.957,
+   "defect_rate": 0.039,
+   "supplier_name": "Sunrise Partners",
+   "country": "Brazil",
+   "promised_lead_time_days": 19,
+   "lead_adherence": 0.687,
+   "score": 61.101,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-010",
+   "pos": 12,
+   "on_time_rate": 0.417,
+   "avg_delay_days": 5.583,
+   "qty_ordered": 499,
+   "qty_received": 488,
+   "defects": 27,
+   "fill_rate": 0.978,
+   "defect_rate": 0.055,
+   "supplier_name": "Zenith Industries",
+   "country": "Vietnam",
+   "promised_lead_time_days": 33,
+   "lead_adherence": 0.831,
+   "score": 57.936,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-037",
+   "pos": 56,
+   "on_time_rate": 0.518,
+   "avg_delay_days": 5.5,
+   "qty_ordered": 2306,
+   "qty_received": 2271,
+   "defects": 150,
+   "fill_rate": 0.985,
+   "defect_rate": 0.066,
+   "supplier_name": "Falcon Components",
+   "country": "Mexico",
+   "promised_lead_time_days": 8,
+   "lead_adherence": 0.312,
+   "score": 53.721,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-023",
+   "pos": 67,
+   "on_time_rate": 0.552,
+   "avg_delay_days": 4.642,
+   "qty_ordered": 6533,
+   "qty_received": 6514,
+   "defects": 395,
+   "fill_rate": 0.997,
+   "defect_rate": 0.061,
+   "supplier_name": "Prime Goods",
+   "country": "India",
+   "promised_lead_time_days": 23,
+   "lead_adherence": 0.798,
+   "score": 61.822,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-036",
+   "pos": 77,
+   "on_time_rate": 0.481,
+   "avg_delay_days": 3.675,
+   "qty_ordered": 3292,
+   "qty_received": 3238,
+   "defects": 201,
+   "fill_rate": 0.984,
+   "defect_rate": 0.062,
+   "supplier_name": "Lotus Supplies",
+   "country": "China",
+   "promised_lead_time_days": 32,
+   "lead_adherence": 0.885,
+   "score": 59.122,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-018",
+   "pos": 20,
+   "on_time_rate": 0.65,
+   "avg_delay_days": 3.1,
+   "qty_ordered": 840,
+   "qty_received": 840,
+   "defects": 57,
+   "fill_rate": 1.0,
+   "defect_rate": 0.068,
+   "supplier_name": "Summit Industries",
+   "country": "Vietnam",
+   "promised_lead_time_days": 27,
+   "lead_adherence": 0.885,
+   "score": 64.495,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-007",
+   "pos": 17,
+   "on_time_rate": 0.765,
+   "avg_delay_days": 2.882,
+   "qty_ordered": 680,
+   "qty_received": 653,
+   "defects": 42,
+   "fill_rate": 0.96,
+   "defect_rate": 0.064,
+   "supplier_name": "Titan Goods",
+   "country": "Vietnam",
+   "promised_lead_time_days": 30,
+   "lead_adherence": 0.904,
+   "score": 69.538,
+   "tier": "At Risk"
+  },
+  {
+   "supplier_id": "SUP-031",
+   "pos": 96,
+   "on_time_rate": 0.771,
+   "avg_delay_days": 1.083,
+   "qty_ordered": 4508,
+   "qty_received": 4501,
+   "defects": 63,
+   "fill_rate": 0.998,
+   "defect_rate": 0.014,
+   "supplier_name": "Ardent Goods",
+   "country": "Turkey",
+   "promised_lead_time_days": 19,
+   "lead_adherence": 0.943,
+   "score": 86.033,
+   "tier": "Preferred"
+  },
+  {
+   "supplier_id": "SUP-028",
+   "pos": 26,
+   "on_time_rate": 0.769,
+   "avg_delay_days": 0.962,
+   "qty_ordered": 1119,
+   "qty_received": 1109,
+   "defects": 10,
+   "fill_rate": 0.991,
+   "defect_rate": 0.009,
+   "supplier_name": "Everest Supplies",
+   "country": "USA",
+   "promised_lead_time_days": 7,
+   "lead_adherence": 0.863,
+   "score": 86.512,
+   "tier": "Preferred"
+  }
+ ],
+ "q3": [
+  {
+   "warehouse_id": "WH-01",
+   "warehouse_name": "Chicago Hub",
+   "region": "North America",
+   "stock_on_hand": 2229,
+   "capacity_units": 2400,
+   "utilization": 0.929,
+   "status": "Critical"
+  },
+  {
+   "warehouse_id": "WH-02",
+   "warehouse_name": "Dallas Hub",
+   "region": "North America",
+   "stock_on_hand": 2097,
+   "capacity_units": 2200,
+   "utilization": 0.953,
+   "status": "Critical"
+  },
+  {
+   "warehouse_id": "WH-03",
+   "warehouse_name": "Rotterdam DC",
+   "region": "Europe",
+   "stock_on_hand": 1612,
+   "capacity_units": 2300,
+   "utilization": 0.701,
+   "status": "Healthy"
+  },
+  {
+   "warehouse_id": "WH-04",
+   "warehouse_name": "Frankfurt DC",
+   "region": "Europe",
+   "stock_on_hand": 2221,
+   "capacity_units": 2600,
+   "utilization": 0.854,
+   "status": "Watch"
+  },
+  {
+   "warehouse_id": "WH-05",
+   "warehouse_name": "Singapore DC",
+   "region": "Asia Pacific",
+   "stock_on_hand": 999,
+   "capacity_units": 1100,
+   "utilization": 0.908,
+   "status": "Critical"
+  },
+  {
+   "warehouse_id": "WH-06",
+   "warehouse_name": "Mumbai DC",
+   "region": "Asia Pacific",
+   "stock_on_hand": 1296,
+   "capacity_units": 1400,
+   "utilization": 0.926,
+   "status": "Critical"
+  },
+  {
+   "warehouse_id": "WH-07",
+   "warehouse_name": "Sydney DC",
+   "region": "Asia Pacific",
+   "stock_on_hand": 1206,
+   "capacity_units": 1900,
+   "utilization": 0.635,
+   "status": "Healthy"
+  },
+  {
+   "warehouse_id": "WH-08",
+   "warehouse_name": "Sao Paulo DC",
+   "region": "Latin America",
+   "stock_on_hand": 1820,
+   "capacity_units": 2300,
+   "utilization": 0.791,
+   "status": "Watch"
+  }
+ ],
+ "q4": {
+  "avg_order_to_ship_days": 2.220667948942123,
+  "avg_order_to_delivery_days": 8.163239985820631,
+  "stockout_order_ship_days": 4.145374449339207,
+  "normal_order_ship_days": 2.1411143481427533
+ },
+ "q4_wh": {
+  "WH-01": 2.55,
+  "WH-02": 2.62,
+  "WH-03": 1.97,
+  "WH-04": 1.93,
+  "WH-05": 1.96,
+  "WH-06": 2.63,
+  "WH-07": 1.94,
+  "WH-08": 1.94
+ },
+ "q5": [
+  {
+   "transport_mode": "Air",
+   "shipments": 1268,
+   "total_cost": 498143.48,
+   "avg_cost": 392.858,
+   "weight": 67698.3,
+   "avg_days": 6.427,
+   "otd": 0.858,
+   "cost_per_kg": 7.358
+  },
+  {
+   "transport_mode": "Sea",
+   "shipments": 290,
+   "total_cost": 38399.07,
+   "avg_cost": 132.411,
+   "weight": 18731.6,
+   "avg_days": 24.44,
+   "otd": 0.727,
+   "cost_per_kg": 2.05
+  },
+  {
+   "transport_mode": "Road",
+   "shipments": 3357,
+   "total_cost": 204044.77,
+   "avg_cost": 60.782,
+   "weight": 199860.0,
+   "avg_days": 7.594,
+   "otd": 0.834,
+   "cost_per_kg": 1.021
+  },
+  {
+   "transport_mode": "Rail",
+   "shipments": 804,
+   "total_cost": 44113.66,
+   "avg_cost": 54.868,
+   "weight": 51332.5,
+   "avg_days": 7.654,
+   "otd": 0.819,
+   "cost_per_kg": 0.859
+  }
+ ],
+ "carriers": [
+  {
+   "carrier": "TransCont",
+   "shipments": 978,
+   "otd": 0.78
+  },
+  {
+   "carrier": "OceanLink",
+   "shipments": 985,
+   "otd": 0.808
+  },
+  {
+   "carrier": "BlueLine Logistics",
+   "shipments": 918,
+   "otd": 0.829
+  },
+  {
+   "carrier": "GlobeExpress",
+   "shipments": 929,
+   "otd": 0.851
+  },
+  {
+   "carrier": "SwiftFreight",
+   "shipments": 970,
+   "otd": 0.862
+  },
+  {
+   "carrier": "AirPrime",
+   "shipments": 862,
+   "otd": 0.869
+  }
+ ],
+ "delay_causes": [
+  {
+   "delay_reason": "Warehouse Dispatch Delay",
+   "shipments": 544,
+   "avg_days_late": 1.35
+  },
+  {
+   "delay_reason": "Address/Recipient Issue",
+   "shipments": 88,
+   "avg_days_late": 3.02
+  },
+  {
+   "delay_reason": "Weather",
+   "shipments": 81,
+   "avg_days_late": 3.09
+  },
+  {
+   "delay_reason": "Carrier Capacity",
+   "shipments": 79,
+   "avg_days_late": 2.86
+  },
+  {
+   "delay_reason": "Vehicle Breakdown",
+   "shipments": 78,
+   "avg_days_late": 3.19
+  },
+  {
+   "delay_reason": "Peak Season Volume",
+   "shipments": 38,
+   "avg_days_late": 2.95
+  },
+  {
+   "delay_reason": "Customs Clearance",
+   "shipments": 19,
+   "avg_days_late": 3.16
+  },
+  {
+   "delay_reason": "Port Congestion",
+   "shipments": 19,
+   "avg_days_late": 4.53
+  }
+ ],
+ "q6_top": [
+  {
+   "product_id": "PRD-0109",
+   "cogs": 13503.6,
+   "stock_value": 29.04,
+   "product_name": "Ergonomic Chair Basic",
+   "category": "Office Supplies",
+   "turnover": 242.61,
+   "days_of_inventory": 1.5
+  },
+  {
+   "product_id": "PRD-0005",
+   "cogs": 43956.9,
+   "stock_value": 152.1,
+   "product_name": "Smart Speaker Plus",
+   "category": "Electronics",
+   "turnover": 150.78,
+   "days_of_inventory": 2.42
+  },
+  {
+   "product_id": "PRD-0060",
+   "cogs": 18881.78,
+   "stock_value": 149.46,
+   "product_name": "Snack Hamper Pro",
+   "category": "Grocery & Gourmet",
+   "turnover": 65.91,
+   "days_of_inventory": 5.54
+  },
+  {
+   "product_id": "PRD-0028",
+   "cogs": 64804.74,
+   "stock_value": 732.06,
+   "product_name": "Knife Set Basic",
+   "category": "Home & Kitchen",
+   "turnover": 46.19,
+   "days_of_inventory": 7.9
+  },
+  {
+   "product_id": "PRD-0101",
+   "cogs": 7832.24,
+   "stock_value": 88.6,
+   "product_name": "Cycling Helmet Plus",
+   "category": "Sports & Outdoors",
+   "turnover": 46.12,
+   "days_of_inventory": 7.91
+  },
+  {
+   "product_id": "PRD-0092",
+   "cogs": 10358.31,
+   "stock_value": 143.12,
+   "product_name": "Yoga Mat Plus",
+   "category": "Sports & Outdoors",
+   "turnover": 37.76,
+   "days_of_inventory": 9.67
+  },
+  {
+   "product_id": "PRD-0110",
+   "cogs": 34374.24,
+   "stock_value": 512.46,
+   "product_name": "Ergonomic Chair Plus",
+   "category": "Office Supplies",
+   "turnover": 35.0,
+   "days_of_inventory": 10.43
+  },
+  {
+   "product_id": "PRD-0038",
+   "cogs": 19173.05,
+   "stock_value": 294.97,
+   "product_name": "Sneakers Plus",
+   "category": "Apparel",
+   "turnover": 33.91,
+   "days_of_inventory": 10.76
+  },
+  {
+   "product_id": "PRD-0057",
+   "cogs": 5906.88,
+   "stock_value": 100.8,
+   "product_name": "Tea Box Pro",
+   "category": "Grocery & Gourmet",
+   "turnover": 30.57,
+   "days_of_inventory": 11.94
+  },
+  {
+   "product_id": "PRD-0021",
+   "cogs": 41348.66,
+   "stock_value": 741.68,
+   "product_name": "Blender Pro",
+   "category": "Home & Kitchen",
+   "turnover": 29.09,
+   "days_of_inventory": 12.55
+  }
+ ],
+ "q6_bottom": [
+  {
+   "product_id": "PRD-0027",
+   "cogs": 168297.25,
+   "stock_value": 22572.0,
+   "product_name": "Vacuum Bottle Pro",
+   "category": "Home & Kitchen",
+   "turnover": 3.89,
+   "days_of_inventory": 93.83
+  },
+  {
+   "product_id": "PRD-0061",
+   "cogs": 31775.0,
+   "stock_value": 4524.76,
+   "product_name": "Building Blocks Basic",
+   "category": "Toys & Games",
+   "turnover": 3.66,
+   "days_of_inventory": 99.62
+  },
+  {
+   "product_id": "PRD-0045",
+   "cogs": 8217.3,
+   "stock_value": 1223.04,
+   "product_name": "Hoodie Pro",
+   "category": "Apparel",
+   "turnover": 3.51,
+   "days_of_inventory": 104.12
+  },
+  {
+   "product_id": "PRD-0054",
+   "cogs": 11654.63,
+   "stock_value": 1760.46,
+   "product_name": "Protein Bars Pro",
+   "category": "Grocery & Gourmet",
+   "turnover": 3.45,
+   "days_of_inventory": 105.67
+  },
+  {
+   "product_id": "PRD-0100",
+   "cogs": 1857.55,
+   "stock_value": 281.3,
+   "product_name": "Cycling Helmet Basic",
+   "category": "Sports & Outdoors",
+   "turnover": 3.45,
+   "days_of_inventory": 105.94
+  },
+  {
+   "product_id": "PRD-0016",
+   "cogs": 75075.06,
+   "stock_value": 12156.9,
+   "product_name": "Air Fryer Basic",
+   "category": "Home & Kitchen",
+   "turnover": 3.22,
+   "days_of_inventory": 113.28
+  },
+  {
+   "product_id": "PRD-0077",
+   "cogs": 29647.31,
+   "stock_value": 4814.26,
+   "product_name": "Face Serum Plus",
+   "category": "Health & Beauty",
+   "turnover": 3.21,
+   "days_of_inventory": 113.6
+  },
+  {
+   "product_id": "PRD-0070",
+   "cogs": 7472.55,
+   "stock_value": 1221.32,
+   "product_name": "Puzzle 1000pc Basic",
+   "category": "Toys & Games",
+   "turnover": 3.19,
+   "days_of_inventory": 114.34
+  },
+  {
+   "product_id": "PRD-0097",
+   "cogs": 30539.41,
+   "stock_value": 5577.66,
+   "product_name": "Camping Tent Basic",
+   "category": "Sports & Outdoors",
+   "turnover": 2.86,
+   "days_of_inventory": 127.77
+  },
+  {
+   "product_id": "PRD-0076",
+   "cogs": 5654.1,
+   "stock_value": 1166.91,
+   "product_name": "Face Serum Basic",
+   "category": "Health & Beauty",
+   "turnover": 2.53,
+   "days_of_inventory": 144.38
+  }
+ ],
+ "turnover_by_category": [
+  {
+   "category": "Apparel",
+   "cogs": 547529.41,
+   "sv": 35492.15,
+   "turnover": 8.05
+  },
+  {
+   "category": "Electronics",
+   "cogs": 2103151.74,
+   "sv": 154348.38,
+   "turnover": 7.11
+  },
+  {
+   "category": "Grocery & Gourmet",
+   "cogs": 275010.66,
+   "sv": 20746.05,
+   "turnover": 6.92
+  },
+  {
+   "category": "Health & Beauty",
+   "cogs": 215018.25,
+   "sv": 20415.32,
+   "turnover": 5.5
+  },
+  {
+   "category": "Home & Kitchen",
+   "cogs": 1645660.99,
+   "sv": 179342.94,
+   "turnover": 4.79
+  },
+  {
+   "category": "Office Supplies",
+   "cogs": 759120.01,
+   "sv": 52364.2,
+   "turnover": 7.56
+  },
+  {
+   "category": "Sports & Outdoors",
+   "cogs": 650078.06,
+   "sv": 57190.16,
+   "turnover": 5.93
+  },
+  {
+   "category": "Toys & Games",
+   "cogs": 289667.97,
+   "sv": 26046.05,
+   "turnover": 5.8
+  }
+ ],
+ "q7": {
+  "delayed_shipments": 946,
+  "delayed_order_value": 1753291.9900000002,
+  "delay_penalty_cost": 70131.67960000002,
+  "excess_inventory_units": 2766,
+  "excess_inventory_value": 108840.81,
+  "excess_carrying_cost": 41722.3105,
+  "stockout_lost_revenue": 304686.905,
+  "inventory_rows_overstocked": 112
+ },
+ "q8_summary": {
+  "lines_to_reorder": 303,
+  "total_units": 21061,
+  "total_cost": 925451.22,
+  "p1": 35,
+  "p2": 33
+ },
+ "q8_top": [
+  {
+   "inventory_id": "INV-0023",
+   "product_id": "PRD-0005",
+   "product_name": "Smart Speaker Plus",
+   "warehouse_id": "WH-01",
+   "supplier_name": "Ardent Trading Co.",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 3.13,
+   "lead_time": 13.26,
+   "calc_safety_stock": 71.0,
+   "calc_reorder_point": 113.0,
+   "reorder_qty": 207,
+   "reorder_cost": 15742.35,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0025",
+   "product_id": "PRD-0005",
+   "product_name": "Smart Speaker Plus",
+   "warehouse_id": "WH-08",
+   "supplier_name": "Ardent Trading Co.",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.22,
+   "lead_time": 13.26,
+   "calc_safety_stock": 18.0,
+   "calc_reorder_point": 21.0,
+   "reorder_qty": 28,
+   "reorder_cost": 2129.4,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0045",
+   "product_id": "PRD-0009",
+   "product_name": "Power Bank Pro",
+   "warehouse_id": "WH-02",
+   "supplier_name": "Prime Goods",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.11,
+   "lead_time": 27.64,
+   "calc_safety_stock": 30.0,
+   "calc_reorder_point": 34.0,
+   "reorder_qty": 38,
+   "reorder_cost": 5465.92,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0050",
+   "product_id": "PRD-0009",
+   "product_name": "Power Bank Pro",
+   "warehouse_id": "WH-07",
+   "supplier_name": "Prime Goods",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.83,
+   "lead_time": 27.64,
+   "calc_safety_stock": 48.0,
+   "calc_reorder_point": 72.0,
+   "reorder_qty": 97,
+   "reorder_cost": 13952.48,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0121",
+   "product_id": "PRD-0019",
+   "product_name": "Blender Basic",
+   "warehouse_id": "WH-04",
+   "supplier_name": "Ardent Goods",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.17,
+   "lead_time": 20.08,
+   "calc_safety_stock": 28.0,
+   "calc_reorder_point": 32.0,
+   "reorder_qty": 37,
+   "reorder_cost": 609.76,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0124",
+   "product_id": "PRD-0019",
+   "product_name": "Blender Basic",
+   "warehouse_id": "WH-08",
+   "supplier_name": "Ardent Goods",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.69,
+   "lead_time": 20.08,
+   "calc_safety_stock": 42.0,
+   "calc_reorder_point": 56.0,
+   "reorder_qty": 77,
+   "reorder_cost": 1268.96,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0148",
+   "product_id": "PRD-0024",
+   "product_name": "Cookware Set Pro",
+   "warehouse_id": "WH-06",
+   "supplier_name": "Falcon Components",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 1.02,
+   "lead_time": 13.5,
+   "calc_safety_stock": 42.0,
+   "calc_reorder_point": 56.0,
+   "reorder_qty": 87,
+   "reorder_cost": 2423.82,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0152",
+   "product_id": "PRD-0025",
+   "product_name": "Vacuum Bottle Basic",
+   "warehouse_id": "WH-04",
+   "supplier_name": "Apex Components",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 2.26,
+   "lead_time": 15.39,
+   "calc_safety_stock": 93.0,
+   "calc_reorder_point": 128.0,
+   "reorder_qty": 196,
+   "reorder_cost": 13972.84,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0176",
+   "product_id": "PRD-0028",
+   "product_name": "Knife Set Basic",
+   "warehouse_id": "WH-05",
+   "supplier_name": "Global Industries",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.06,
+   "lead_time": 11.24,
+   "calc_safety_stock": 8.0,
+   "calc_reorder_point": 9.0,
+   "reorder_qty": 11,
+   "reorder_cost": 383.46,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0200",
+   "product_id": "PRD-0032",
+   "product_name": "Jacket Plus",
+   "warehouse_id": "WH-01",
+   "supplier_name": "Summit Industries",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.08,
+   "lead_time": 30.1,
+   "calc_safety_stock": 0.0,
+   "calc_reorder_point": 3.0,
+   "reorder_qty": 6,
+   "reorder_cost": 107.64,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0231",
+   "product_id": "PRD-0037",
+   "product_name": "Sneakers Basic",
+   "warehouse_id": "WH-02",
+   "supplier_name": "Lotus Supplies",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.4,
+   "lead_time": 35.68,
+   "calc_safety_stock": 41.0,
+   "calc_reorder_point": 56.0,
+   "reorder_qty": 68,
+   "reorder_cost": 2750.6,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0232",
+   "product_id": "PRD-0037",
+   "product_name": "Sneakers Basic",
+   "warehouse_id": "WH-03",
+   "supplier_name": "Lotus Supplies",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 1.06,
+   "lead_time": 35.68,
+   "calc_safety_stock": 99.0,
+   "calc_reorder_point": 137.0,
+   "reorder_qty": 169,
+   "reorder_cost": 6836.05,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0325",
+   "product_id": "PRD-0055",
+   "product_name": "Tea Box Basic",
+   "warehouse_id": "WH-06",
+   "supplier_name": "Nova Manufacturing",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.16,
+   "lead_time": 26.56,
+   "calc_safety_stock": 27.0,
+   "calc_reorder_point": 32.0,
+   "reorder_qty": 37,
+   "reorder_cost": 606.8,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0337",
+   "product_id": "PRD-0058",
+   "product_name": "Snack Hamper Basic",
+   "warehouse_id": "WH-01",
+   "supplier_name": "Lotus Supplies",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.01,
+   "lead_time": 35.68,
+   "calc_safety_stock": 22.0,
+   "calc_reorder_point": 23.0,
+   "reorder_qty": 24,
+   "reorder_cost": 370.8,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  },
+  {
+   "inventory_id": "INV-0353",
+   "product_id": "PRD-0060",
+   "product_name": "Snack Hamper Pro",
+   "warehouse_id": "WH-06",
+   "supplier_name": "Orient Industries",
+   "stock_on_hand": 0,
+   "open_po_qty": 0.0,
+   "avg_daily_demand": 0.03,
+   "lead_time": 8.43,
+   "calc_safety_stock": 28.0,
+   "calc_reorder_point": 29.0,
+   "reorder_qty": 30,
+   "reorder_cost": 747.3,
+   "days_of_cover": 0.0,
+   "priority": "P1 - Stocked out"
+  }
+ ],
+ "backtest": [
+  {
+   "category": "Apparel",
+   "mape_ridge": 0.267,
+   "mape_naive": 0.395
+  },
+  {
+   "category": "Electronics",
+   "mape_ridge": 0.431,
+   "mape_naive": 0.293
+  },
+  {
+   "category": "Grocery & Gourmet",
+   "mape_ridge": 0.29,
+   "mape_naive": 0.27
+  },
+  {
+   "category": "Health & Beauty",
+   "mape_ridge": 0.298,
+   "mape_naive": 0.262
+  },
+  {
+   "category": "Home & Kitchen",
+   "mape_ridge": 0.148,
+   "mape_naive": 0.263
+  },
+  {
+   "category": "Office Supplies",
+   "mape_ridge": 0.217,
+   "mape_naive": 0.16
+  },
+  {
+   "category": "Sports & Outdoors",
+   "mape_ridge": 0.248,
+   "mape_naive": 0.397
+  },
+  {
+   "category": "Toys & Games",
+   "mape_ridge": 0.102,
+   "mape_naive": 0.325
+  }
+ ],
+ "backtest_total": {
+  "mape_total": 0.09598260694216754,
+  "mape_category_avg": 0.2501479826765887,
+  "mape_naive_avg": 0.2957859186163772
+ },
+ "forecast_category": {
+  "2026-12-01": {
+   "Apparel": 951.0,
+   "Electronics": 1222.0,
+   "Grocery & Gourmet": 1623.0,
+   "Health & Beauty": 490.0,
+   "Home & Kitchen": 2556.0,
+   "Office Supplies": 898.0,
+   "Sports & Outdoors": 1091.0,
+   "Toys & Games": 1236.0,
+   "TOTAL": 10067.0
+  },
+  "2027-01-01": {
+   "Apparel": 871.0,
+   "Electronics": 1186.0,
+   "Grocery & Gourmet": 1478.0,
+   "Health & Beauty": 612.0,
+   "Home & Kitchen": 2496.0,
+   "Office Supplies": 1327.0,
+   "Sports & Outdoors": 948.0,
+   "Toys & Games": 425.0,
+   "TOTAL": 9343.0
+  },
+  "2027-02-01": {
+   "Apparel": 528.0,
+   "Electronics": 814.0,
+   "Grocery & Gourmet": 1601.0,
+   "Health & Beauty": 522.0,
+   "Home & Kitchen": 2261.0,
+   "Office Supplies": 938.0,
+   "Sports & Outdoors": 812.0,
+   "Toys & Games": 932.0,
+   "TOTAL": 8408.0
+  }
+ },
+ "monthly_units": {
+  "2025-01-01": 6525.0,
+  "2025-02-01": 5330.0,
+  "2025-03-01": 7104.0,
+  "2025-04-01": 5060.0,
+  "2025-05-01": 6432.0,
+  "2025-06-01": 5306.0,
+  "2025-07-01": 6594.0,
+  "2025-08-01": 6763.0,
+  "2025-09-01": 5874.0,
+  "2025-10-01": 5499.0,
+  "2025-11-01": 7284.0,
+  "2025-12-01": 9803.0,
+  "2026-01-01": 8157.0,
+  "2026-02-01": 6512.0,
+  "2026-03-01": 6518.0,
+  "2026-04-01": 7703.0,
+  "2026-05-01": 7348.0,
+  "2026-06-01": 7632.0,
+  "2026-07-01": 7945.0,
+  "2026-08-01": 8168.0,
+  "2026-09-01": 6863.0,
+  "2026-10-01": 7349.0,
+  "2026-11-01": 10600.0
+ },
+ "monthly_units_cat": {
+  "2025-01-01": {
+   "Apparel": 1084.0,
+   "Electronics": 1153.0,
+   "Grocery & Gourmet": 516.0,
+   "Health & Beauty": 569.0,
+   "Home & Kitchen": 1745.0,
+   "Office Supplies": 659.0,
+   "Sports & Outdoors": 624.0,
+   "Toys & Games": 175.0
+  },
+  "2025-02-01": {
+   "Apparel": 368.0,
+   "Electronics": 635.0,
+   "Grocery & Gourmet": 922.0,
+   "Health & Beauty": 580.0,
+   "Home & Kitchen": 1435.0,
+   "Office Supplies": 311.0,
+   "Sports & Outdoors": 592.0,
+   "Toys & Games": 487.0
+  },
+  "2025-03-01": {
+   "Apparel": 1133.0,
+   "Electronics": 908.0,
+   "Grocery & Gourmet": 964.0,
+   "Health & Beauty": 389.0,
+   "Home & Kitchen": 1475.0,
+   "Office Supplies": 1277.0,
+   "Sports & Outdoors": 528.0,
+   "Toys & Games": 430.0
+  },
+  "2025-04-01": {
+   "Apparel": 741.0,
+   "Electronics": 690.0,
+   "Grocery & Gourmet": 372.0,
+   "Health & Beauty": 210.0,
+   "Home & Kitchen": 1799.0,
+   "Office Supplies": 632.0,
+   "Sports & Outdoors": 396.0,
+   "Toys & Games": 220.0
+  },
+  "2025-05-01": {
+   "Apparel": 575.0,
+   "Electronics": 710.0,
+   "Grocery & Gourmet": 706.0,
+   "Health & Beauty": 476.0,
+   "Home & Kitchen": 2333.0,
+   "Office Supplies": 488.0,
+   "Sports & Outdoors": 611.0,
+   "Toys & Games": 533.0
+  },
+  "2025-06-01": {
+   "Apparel": 522.0,
+   "Electronics": 714.0,
+   "Grocery & Gourmet": 765.0,
+   "Health & Beauty": 277.0,
+   "Home & Kitchen": 1774.0,
+   "Office Supplies": 367.0,
+   "Sports & Outdoors": 665.0,
+   "Toys & Games": 222.0
+  },
+  "2025-07-01": {
+   "Apparel": 1113.0,
+   "Electronics": 968.0,
+   "Grocery & Gourmet": 633.0,
+   "Health & Beauty": 288.0,
+   "Home & Kitchen": 1425.0,
+   "Office Supplies": 960.0,
+   "Sports & Outdoors": 642.0,
+   "Toys & Games": 565.0
+  },
+  "2025-08-01": {
+   "Apparel": 932.0,
+   "Electronics": 890.0,
+   "Grocery & Gourmet": 816.0,
+   "Health & Beauty": 262.0,
+   "Home & Kitchen": 1744.0,
+   "Office Supplies": 982.0,
+   "Sports & Outdoors": 740.0,
+   "Toys & Games": 397.0
+  },
+  "2025-09-01": {
+   "Apparel": 867.0,
+   "Electronics": 708.0,
+   "Grocery & Gourmet": 457.0,
+   "Health & Beauty": 342.0,
+   "Home & Kitchen": 1263.0,
+   "Office Supplies": 813.0,
+   "Sports & Outdoors": 256.0,
+   "Toys & Games": 1168.0
+  },
+  "2025-10-01": {
+   "Apparel": 649.0,
+   "Electronics": 825.0,
+   "Grocery & Gourmet": 623.0,
+   "Health & Beauty": 457.0,
+   "Home & Kitchen": 1458.0,
+   "Office Supplies": 639.0,
+   "Sports & Outdoors": 470.0,
+   "Toys & Games": 378.0
+  },
+  "2025-11-01": {
+   "Apparel": 1220.0,
+   "Electronics": 1778.0,
+   "Grocery & Gourmet": 830.0,
+   "Health & Beauty": 285.0,
+   "Home & Kitchen": 1474.0,
+   "Office Supplies": 753.0,
+   "Sports & Outdoors": 362.0,
+   "Toys & Games": 582.0
+  },
+  "2025-12-01": {
+   "Apparel": 1097.0,
+   "Electronics": 1317.0,
+   "Grocery & Gourmet": 1385.0,
+   "Health & Beauty": 411.0,
+   "Home & Kitchen": 2394.0,
+   "Office Supplies": 593.0,
+   "Sports & Outdoors": 1129.0,
+   "Toys & Games": 1477.0
+  },
+  "2026-01-01": {
+   "Apparel": 710.0,
+   "Electronics": 1030.0,
+   "Grocery & Gourmet": 1439.0,
+   "Health & Beauty": 462.0,
+   "Home & Kitchen": 2151.0,
+   "Office Supplies": 1417.0,
+   "Sports & Outdoors": 744.0,
+   "Toys & Games": 204.0
+  },
+  "2026-02-01": {
+   "Apparel": 465.0,
+   "Electronics": 600.0,
+   "Grocery & Gourmet": 990.0,
+   "Health & Beauty": 276.0,
+   "Home & Kitchen": 1914.0,
+   "Office Supplies": 1033.0,
+   "Sports & Outdoors": 483.0,
+   "Toys & Games": 751.0
+  },
+  "2026-03-01": {
+   "Apparel": 375.0,
+   "Electronics": 890.0,
+   "Grocery & Gourmet": 966.0,
+   "Health & Beauty": 176.0,
+   "Home & Kitchen": 2079.0,
+   "Office Supplies": 889.0,
+   "Sports & Outdoors": 481.0,
+   "Toys & Games": 662.0
+  },
+  "2026-04-01": {
+   "Apparel": 781.0,
+   "Electronics": 1042.0,
+   "Grocery & Gourmet": 958.0,
+   "Health & Beauty": 769.0,
+   "Home & Kitchen": 2265.0,
+   "Office Supplies": 776.0,
+   "Sports & Outdoors": 539.0,
+   "Toys & Games": 573.0
+  },
+  "2026-05-01": {
+   "Apparel": 1187.0,
+   "Electronics": 987.0,
+   "Grocery & Gourmet": 1316.0,
+   "Health & Beauty": 896.0,
+   "Home & Kitchen": 1378.0,
+   "Office Supplies": 459.0,
+   "Sports & Outdoors": 823.0,
+   "Toys & Games": 302.0
+  },
+  "2026-06-01": {
+   "Apparel": 1070.0,
+   "Electronics": 870.0,
+   "Grocery & Gourmet": 888.0,
+   "Health & Beauty": 661.0,
+   "Home & Kitchen": 1989.0,
+   "Office Supplies": 514.0,
+   "Sports & Outdoors": 775.0,
+   "Toys & Games": 865.0
+  },
+  "2026-07-01": {
+   "Apparel": 987.0,
+   "Electronics": 989.0,
+   "Grocery & Gourmet": 1163.0,
+   "Health & Beauty": 85.0,
+   "Home & Kitchen": 2016.0,
+   "Office Supplies": 1194.0,
+   "Sports & Outdoors": 1051.0,
+   "Toys & Games": 460.0
+  },
+  "2026-08-01": {
+   "Apparel": 660.0,
+   "Electronics": 1038.0,
+   "Grocery & Gourmet": 1086.0,
+   "Health & Beauty": 716.0,
+   "Home & Kitchen": 2022.0,
+   "Office Supplies": 1532.0,
+   "Sports & Outdoors": 710.0,
+   "Toys & Games": 404.0
+  },
+  "2026-09-01": {
+   "Apparel": 594.0,
+   "Electronics": 574.0,
+   "Grocery & Gourmet": 1028.0,
+   "Health & Beauty": 530.0,
+   "Home & Kitchen": 1852.0,
+   "Office Supplies": 789.0,
+   "Sports & Outdoors": 551.0,
+   "Toys & Games": 945.0
+  },
+  "2026-10-01": {
+   "Apparel": 1167.0,
+   "Electronics": 737.0,
+   "Grocery & Gourmet": 880.0,
+   "Health & Beauty": 505.0,
+   "Home & Kitchen": 1830.0,
+   "Office Supplies": 776.0,
+   "Sports & Outdoors": 807.0,
+   "Toys & Games": 647.0
+  },
+  "2026-11-01": {
+   "Apparel": 967.0,
+   "Electronics": 2293.0,
+   "Grocery & Gourmet": 878.0,
+   "Health & Beauty": 709.0,
+   "Home & Kitchen": 2909.0,
+   "Office Supplies": 1137.0,
+   "Sports & Outdoors": 838.0,
+   "Toys & Games": 869.0
+  }
+ },
+ "sku_forecast_top": [
+  {
+   "category": "Home & Kitchen",
+   "product_id": "PRD-0017",
+   "product_name": "Air Fryer Plus",
+   "quantity": 6744,
+   "share": 0.5,
+   "fc_2026_12": 1366.1,
+   "fc_2027_01": 1334.0,
+   "fc_2027_02": 1208.4,
+   "fc_3m_units": 3908.6,
+   "stock_on_hand": 2875.0,
+   "projected_gap_units": 1034.0,
+   "unit_cost": 33.7,
+   "gap_cost": 34887.2
+  },
+  {
+   "category": "Grocery & Gourmet",
+   "product_id": "PRD-0055",
+   "product_name": "Tea Box Basic",
+   "quantity": 1812,
+   "share": 0.3,
+   "fc_2026_12": 496.5,
+   "fc_2027_01": 452.2,
+   "fc_2027_02": 489.8,
+   "fc_3m_units": 1438.5,
+   "stock_on_hand": 494.0,
+   "projected_gap_units": 944.0,
+   "unit_cost": 16.4,
+   "gap_cost": 15481.6
+  },
+  {
+   "category": "Sports & Outdoors",
+   "product_id": "PRD-0095",
+   "product_name": "Dumbbell Set Plus",
+   "quantity": 1802,
+   "share": 0.4,
+   "fc_2026_12": 415.5,
+   "fc_2027_01": 361.0,
+   "fc_2027_02": 309.2,
+   "fc_3m_units": 1085.7,
+   "stock_on_hand": 248.0,
+   "projected_gap_units": 838.0,
+   "unit_cost": 34.9,
+   "gap_cost": 29279.7
+  },
+  {
+   "category": "Electronics",
+   "product_id": "PRD-0014",
+   "product_name": "Smartwatch Plus",
+   "quantity": 1590,
+   "share": 0.2,
+   "fc_2026_12": 298.9,
+   "fc_2027_01": 290.1,
+   "fc_2027_02": 199.1,
+   "fc_3m_units": 788.0,
+   "stock_on_hand": 463.0,
+   "projected_gap_units": 325.0,
+   "unit_cost": 136.9,
+   "gap_cost": 44495.8
+  },
+  {
+   "category": "Office Supplies",
+   "product_id": "PRD-0120",
+   "product_name": "Stapler Set Pro",
+   "quantity": 1356,
+   "share": 0.2,
+   "fc_2026_12": 204.9,
+   "fc_2027_01": 302.8,
+   "fc_2027_02": 214.1,
+   "fc_3m_units": 721.8,
+   "stock_on_hand": 224.0,
+   "projected_gap_units": 498.0,
+   "unit_cost": 5.2,
+   "gap_cost": 2564.7
+  },
+  {
+   "category": "Grocery & Gourmet",
+   "product_id": "PRD-0054",
+   "product_name": "Protein Bars Pro",
+   "quantity": 864,
+   "share": 0.1,
+   "fc_2026_12": 236.8,
+   "fc_2027_01": 215.6,
+   "fc_2027_02": 233.5,
+   "fc_3m_units": 685.9,
+   "stock_on_hand": 366.0,
+   "projected_gap_units": 320.0,
+   "unit_cost": 4.8,
+   "gap_cost": 1539.2
+  },
+  {
+   "category": "Grocery & Gourmet",
+   "product_id": "PRD-0056",
+   "product_name": "Tea Box Plus",
+   "quantity": 854,
+   "share": 0.1,
+   "fc_2026_12": 234.0,
+   "fc_2027_01": 213.1,
+   "fc_2027_02": 230.8,
+   "fc_3m_units": 678.0,
+   "stock_on_hand": 233.0,
+   "projected_gap_units": 445.0,
+   "unit_cost": 9.4,
+   "gap_cost": 4205.2
+  },
+  {
+   "category": "Toys & Games",
+   "product_id": "PRD-0065",
+   "product_name": "Board Game Plus",
+   "quantity": 1040,
+   "share": 0.2,
+   "fc_2026_12": 306.8,
+   "fc_2027_01": 105.5,
+   "fc_2027_02": 231.3,
+   "fc_3m_units": 643.6,
+   "stock_on_hand": 156.0,
+   "projected_gap_units": 488.0,
+   "unit_cost": 15.3,
+   "gap_cost": 7451.8
+  },
+  {
+   "category": "Home & Kitchen",
+   "product_id": "PRD-0027",
+   "product_name": "Vacuum Bottle Pro",
+   "quantity": 1102,
+   "share": 0.1,
+   "fc_2026_12": 223.2,
+   "fc_2027_01": 218.0,
+   "fc_2027_02": 197.5,
+   "fc_3m_units": 638.7,
+   "stock_on_hand": 432.0,
+   "projected_gap_units": 207.0,
+   "unit_cost": 52.2,
+   "gap_cost": 10815.8
+  },
+  {
+   "category": "Grocery & Gourmet",
+   "product_id": "PRD-0050",
+   "product_name": "Olive Oil Plus",
+   "quantity": 621,
+   "share": 0.1,
+   "fc_2026_12": 170.2,
+   "fc_2027_01": 155.0,
+   "fc_2027_02": 167.9,
+   "fc_3m_units": 493.0,
+   "stock_on_hand": 140.0,
+   "projected_gap_units": 353.0,
+   "unit_cost": 16.7,
+   "gap_cost": 5888.0
+  },
+  {
+   "category": "Office Supplies",
+   "product_id": "PRD-0116",
+   "product_name": "Printer Paper Plus",
+   "quantity": 892,
+   "share": 0.2,
+   "fc_2026_12": 134.8,
+   "fc_2027_01": 199.2,
+   "fc_2027_02": 140.8,
+   "fc_3m_units": 474.8,
+   "stock_on_hand": 214.0,
+   "projected_gap_units": 261.0,
+   "unit_cost": 65.1,
+   "gap_cost": 17001.5
+  },
+  {
+   "category": "Apparel",
+   "product_id": "PRD-0037",
+   "product_name": "Sneakers Basic",
+   "quantity": 1040,
+   "share": 0.2,
+   "fc_2026_12": 181.6,
+   "fc_2027_01": 166.4,
+   "fc_2027_02": 100.8,
+   "fc_3m_units": 448.9,
+   "stock_on_hand": 57.0,
+   "projected_gap_units": 392.0,
+   "unit_cost": 40.4,
+   "gap_cost": 15856.4
+  },
+  {
+   "category": "Home & Kitchen",
+   "product_id": "PRD-0016",
+   "product_name": "Air Fryer Basic",
+   "quantity": 721,
+   "share": 0.1,
+   "fc_2026_12": 146.1,
+   "fc_2027_01": 142.6,
+   "fc_2027_02": 129.2,
+   "fc_3m_units": 417.9,
+   "stock_on_hand": 490.0,
+   "projected_gap_units": 0.0,
+   "unit_cost": 24.8,
+   "gap_cost": 0.0
+  },
+  {
+   "category": "Home & Kitchen",
+   "product_id": "PRD-0020",
+   "product_name": "Blender Plus",
+   "quantity": 673,
+   "share": 0.1,
+   "fc_2026_12": 136.3,
+   "fc_2027_01": 133.1,
+   "fc_2027_02": 120.6,
+   "fc_3m_units": 390.0,
+   "stock_on_hand": 133.0,
+   "projected_gap_units": 257.0,
+   "unit_cost": 37.9,
+   "gap_cost": 9745.4
+  },
+  {
+   "category": "Office Supplies",
+   "product_id": "PRD-0107",
+   "product_name": "Notebook Pack Plus",
+   "quantity": 728,
+   "share": 0.1,
+   "fc_2026_12": 110.0,
+   "fc_2027_01": 162.6,
+   "fc_2027_02": 114.9,
+   "fc_3m_units": 387.5,
+   "stock_on_hand": 167.0,
+   "projected_gap_units": 221.0,
+   "unit_cost": 89.8,
+   "gap_cost": 19850.2
+  }
+ ],
+ "forecast_gap": {
+  "units": 14752.0,
+  "cost": 563286.17
+ },
+ "monthly_revenue": {
+  "2025-01-01": [
+   490098.517,
+   225
+  ],
+  "2025-02-01": [
+   315141.9725,
+   185
+  ],
+  "2025-03-01": [
+   404877.31,
+   219
+  ],
+  "2025-04-01": [
+   307966.3535,
+   209
+  ],
+  "2025-05-01": [
+   426911.5765,
+   216
+  ],
+  "2025-06-01": [
+   335889.533,
+   191
+  ],
+  "2025-07-01": [
+   424920.4895,
+   227
+  ],
+  "2025-08-01": [
+   394404.908,
+   240
+  ],
+  "2025-09-01": [
+   358803.116,
+   230
+  ],
+  "2025-10-01": [
+   352804.852,
+   218
+  ],
+  "2025-11-01": [
+   497441.414,
+   275
+  ],
+  "2025-12-01": [
+   652590.7695,
+   323
+  ],
+  "2026-01-01": [
+   492781.5595,
+   256
+  ],
+  "2026-02-01": [
+   408848.35599999997,
+   225
+  ],
+  "2026-03-01": [
+   397286.888,
+   236
+  ],
+  "2026-04-01": [
+   469777.3175,
+   259
+  ],
+  "2026-05-01": [
+   430852.49,
+   266
+  ],
+  "2026-06-01": [
+   437147.9725,
+   259
+  ],
+  "2026-07-01": [
+   482278.2605,
+   284
+  ],
+  "2026-08-01": [
+   551782.829,
+   296
+  ],
+  "2026-09-01": [
+   405897.5955,
+   257
+  ],
+  "2026-10-01": [
+   460320.406,
+   287
+  ],
+  "2026-11-01": [
+   685128.6295,
+   336
+  ]
+ },
+ "revenue_by_region": {
+  "Asia Pacific": 2917479.0,
+  "Europe": 2662276.0,
+  "Latin America": 1010194.0,
+  "North America": 3594004.0
+ },
+ "order_status_mix": {
+  "Delivered": 5642,
+  "Cancelled": 238,
+  "In Transit": 77,
+  "Processing": 43
+ },
+ "cancel_reasons": {
+  "Duplicate Order": 58,
+  "Payment Failed": 53,
+  "Delivery Too Slow": 47,
+  "Customer Request": 43,
+  "Out of Stock": 37
+ },
+ "inventory_status": {
+  "Healthy": 352,
+  "Below reorder point": 116,
+  "Overstock": 112,
+  "Stocked out": 54
+ },
+ "inventory_status_value": {
+  "Below reorder point": 29474.0,
+  "Healthy": 300309.0,
+  "Overstock": 216162.0,
+  "Stocked out": 0.0
+ },
+ "cost_breakdown": {
+  "Procurement": 2833384.55,
+  "Transportation": 784700.98,
+  "Warehousing": 184000,
+  "Carrying": 209279.0125
+ },
+ "category_summary": [
+  {
+   "category": "Apparel",
+   "units": 19264,
+   "orders": 662
+  },
+  {
+   "category": "Electronics",
+   "units": 22346,
+   "orders": 802
+  },
+  {
+   "category": "Grocery & Gourmet",
+   "units": 20581,
+   "orders": 684
+  },
+  {
+   "category": "Health & Beauty",
+   "units": 10331,
+   "orders": 432
+  },
+  {
+   "category": "Home & Kitchen",
+   "units": 42724,
+   "orders": 1488
+  },
+  {
+   "category": "Office Supplies",
+   "units": 18990,
+   "orders": 690
+  },
+  {
+   "category": "Sports & Outdoors",
+   "units": 14817,
+   "orders": 550
+  },
+  {
+   "category": "Toys & Games",
+   "units": 13316,
+   "orders": 454
+  }
+ ],
+ "wh_summary": [
+  {
+   "warehouse_id": "WH-01",
+   "warehouse_name": "Chicago Hub",
+   "region": "North America",
+   "stock_on_hand": 2229,
+   "capacity_units": 2400,
+   "utilization": 0.929,
+   "status": "Critical",
+   "avg_processing_days": 2.553
+  },
+  {
+   "warehouse_id": "WH-02",
+   "warehouse_name": "Dallas Hub",
+   "region": "North America",
+   "stock_on_hand": 2097,
+   "capacity_units": 2200,
+   "utilization": 0.953,
+   "status": "Critical",
+   "avg_processing_days": 2.621
+  },
+  {
+   "warehouse_id": "WH-03",
+   "warehouse_name": "Rotterdam DC",
+   "region": "Europe",
+   "stock_on_hand": 1612,
+   "capacity_units": 2300,
+   "utilization": 0.701,
+   "status": "Healthy",
+   "avg_processing_days": 1.972
+  },
+  {
+   "warehouse_id": "WH-04",
+   "warehouse_name": "Frankfurt DC",
+   "region": "Europe",
+   "stock_on_hand": 2221,
+   "capacity_units": 2600,
+   "utilization": 0.854,
+   "status": "Watch",
+   "avg_processing_days": 1.93
+  },
+  {
+   "warehouse_id": "WH-05",
+   "warehouse_name": "Singapore DC",
+   "region": "Asia Pacific",
+   "stock_on_hand": 999,
+   "capacity_units": 1100,
+   "utilization": 0.908,
+   "status": "Critical",
+   "avg_processing_days": 1.959
+  },
+  {
+   "warehouse_id": "WH-06",
+   "warehouse_name": "Mumbai DC",
+   "region": "Asia Pacific",
+   "stock_on_hand": 1296,
+   "capacity_units": 1400,
+   "utilization": 0.926,
+   "status": "Critical",
+   "avg_processing_days": 2.634
+  },
+  {
+   "warehouse_id": "WH-07",
+   "warehouse_name": "Sydney DC",
+   "region": "Asia Pacific",
+   "stock_on_hand": 1206,
+   "capacity_units": 1900,
+   "utilization": 0.635,
+   "status": "Healthy",
+   "avg_processing_days": 1.935
+  },
+  {
+   "warehouse_id": "WH-08",
+   "warehouse_name": "Sao Paulo DC",
+   "region": "Latin America",
+   "stock_on_hand": 1820,
+   "capacity_units": 2300,
+   "utilization": 0.791,
+   "status": "Watch",
+   "avg_processing_days": 1.936
+  }
+ ],
+ "mode_delay": {
+  "Air": 0.142,
+  "Rail": 0.181,
+  "Road": 0.166,
+  "Sea": 0.273
+ },
+ "otd_trend": {
+  "2025-01-01": 0.8530805687203792,
+  "2025-02-01": 0.8162162162162162,
+  "2025-03-01": 0.8356807511737089,
+  "2025-04-01": 0.8066037735849056,
+  "2025-05-01": 0.8272727272727273,
+  "2025-06-01": 0.8333333333333334,
+  "2025-07-01": 0.8571428571428571,
+  "2025-08-01": 0.8244897959183674,
+  "2025-09-01": 0.8245614035087719,
+  "2025-10-01": 0.8634361233480177,
+  "2025-11-01": 0.8288973384030418,
+  "2025-12-01": 0.7770700636942676,
+  "2026-01-01": 0.8314606741573034,
+  "2026-02-01": 0.8565217391304348,
+  "2026-03-01": 0.8173913043478261,
+  "2026-04-01": 0.8015267175572519,
+  "2026-05-01": 0.8631178707224335,
+  "2026-06-01": 0.8446969696969697,
+  "2026-07-01": 0.8442028985507246,
+  "2026-08-01": 0.8327868852459016,
+  "2026-09-01": 0.8408163265306122,
+  "2026-10-01": 0.8586206896551725,
+  "2026-11-01": 0.8162544169611308
+ },
+ "savings": {
+  "reduce_cross_region_fulfilment": 53355.3425,
+  "shift_30pct_air_to_sea": 43015.93948427256,
+  "fix_excess_inventory": 25033.3863,
+  "swap_at_risk_suppliers": 13997.6278,
+  "reduce_delay_penalties": 28052.67184000001,
+  "cut_stockout_revenue_loss": 31992.125025,
+  "total": 195447.0929492726
+ },
+ "cross_region_share": 0.09582094771813254
+}
